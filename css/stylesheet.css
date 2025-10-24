@@ -11,6 +11,7 @@
 /* Page Layout */
 body{
   margin: 0;
+  user-select: none;
 }
 
 .vbox{
@@ -67,10 +68,10 @@ nav{
   top: 0;
   left: 0;
   width: 100%;
-  background-color: rgb(255, 255, 255);
   z-index: 100;
   height: 75px;
-
+  /* background-color: rgb(255, 255, 255); */
+  background-color: rgb(5, 155, 5);
 }
 
 nav a{
@@ -79,24 +80,37 @@ nav a{
   align-items: center;
   text-decoration: none;
   transition: all 0.5s ease;
-  color: rgb(5, 155, 5);
   font-weight: 600;
-}
-
-nav a:hover{
+  /* color: rgb(5, 155, 5); */
   color: white;
-  background-color: rgb(5, 155, 5);
+  text-transform: uppercase;
 }
 
-.titleText{
-  text-align: center;
+nav a:hover:not(#navLogo){
+  /* color: white;
+  background-color: rgb(5, 155, 5); */
+  color: rgb(5, 155, 5);;
+  background-color: white;
+}
+
+#navLogo{
   font-family: "Diskoteque";
-  color: rgb(5, 155, 5);
-  /* color: rgb(190, 187, 5); */
+  flex: 2;
+  font-size: 2em;
+  font-weight: 100;
+}
+
+#navLogo:hover{
+  border-bottom: 5px solid gold;
+  box-shadow: 0px 2px gold;
+  color: gold;
 }
 
 #mainTitle{
+  text-align: center;
+  font-family: "Diskoteque";
   font-size: 8em;
+  color: rgb(5, 155, 5);
   /* background-color: rgba(0, 0, 0, 0.9);
   border-radius: 20%; */
   flex: 0;
@@ -119,5 +133,6 @@ h2 {
      1px -1px 3px black,
     -1px  1px 3px black,
      1px  1px 3px black;
+  text-decoration: underline;
 
 }
