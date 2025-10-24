@@ -12,6 +12,7 @@
 body{
   margin: 0;
   user-select: none;
+  background-color: gold;
 }
 
 .vbox{
@@ -136,4 +137,9 @@ h2 {
      1px  1px 3px black;
   text-decoration: underline;
 
+}
+
+#tutorialSec{
+  min-height: 150vh;
+  background: linear-gradient(155deg, white 50%, gold 50%, gold 85%, white 85%);
 }
