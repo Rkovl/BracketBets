@@ -14,9 +14,8 @@ query EntrantsByVideogameInTournament($tourneySlug: String) {
         nodes {
           id
           name
-          skill
-          seeds {
-            seedNum
+          standing {
+            placement
           }
         }
       }
@@ -26,7 +25,7 @@ query EntrantsByVideogameInTournament($tourneySlug: String) {
 `
 
 const variables = {
-    tourneySlug: "snk-world-championship-2025"
+    tourneySlug: "theodasium-2025-ssbu"
 }
 
 const headers = {
