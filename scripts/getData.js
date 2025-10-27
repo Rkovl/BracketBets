@@ -25,17 +25,8 @@ query EntrantsByVideogameInTournament($tourneySlug: String) {
 }
 `
 
-const tourneyIds = {
-    "1": "snk-world-championship-2025",
-    "2": "port-priority-9-10",
-    "3": "frosty-faustings-xviii-2026",
-    "4": "tekken-world-tour-2025-global-finals",
-    "5": "genesis-x3",
-    "6": "takedown-2025",
-}
-
 const variables = {
-    tourneySlug: ""
+    tourneySlug: "snk-world-championship-2025"
 }
 
 const headers = {
@@ -43,26 +34,15 @@ const headers = {
 }
 
 async function callApi() {
-    const combinedResponses = {}
 
-    for (const id of Object.values(tourneyIds)) {
-        variables.tourneySlug = id;
+    const response = await fetch(address, {
+        method: 'POST',
+        headers,
+        body: JSON.stringify({query, variables})
+    })
+    const data = await response.json();
 
-        fetch(address, {
-            method: 'POST',
-            body: JSON.stringify({query, variables}),
-            headers: headers
-        })
-            .then(res => res.json())
-            .then(data => {
-                combinedResponses[id] = data;
-            })
-            .catch(err => console.log(err));
-
-        await sleep(1000);
-    }
-
-    fs.writeFile("tournamentEventPlayers.json", JSON.stringify(combinedResponses, null, 2), (err) => {
+    fs.writeFile("../data/data.json", JSON.stringify(data, null, 2), (err) => {
         if (err) {
             console.log(err);
         } else {
@@ -70,8 +50,4 @@ async function callApi() {
         }
     })
 }
-callApi()
-
-function sleep(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-}
+callApi();
