@@ -1,0 +1,4315 @@
+{
+  "snk-world-championship-2025": {
+    "data": {
+      "tournament": {
+        "id": 828147,
+        "name": "SNK World Championship 2025",
+        "endAt": 1762124400,
+        "events": [
+          {
+            "id": 1457418,
+            "name": "FATAL FURY: City of the Wolves (Last Chance Qualifiers)",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21675337,
+                  "name": "TxC|Iris | HawaiiMonkey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21670960,
+                  "name": "Gomess",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21670065,
+                  "name": "Tenebro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21664459,
+                  "name": "Yesports | RB",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21662986,
+                  "name": "Brant_xinzhi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21659593,
+                  "name": "Ryuki",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21655690,
+                  "name": "DJM | Bonbei",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21650976,
+                  "name": "SaiyanLoco",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21650191,
+                  "name": "GCB| | Kojackkira",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21649919,
+                  "name": "CDM | Johny",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21647850,
+                  "name": "LATEENX | rogueyoshi.com/coaching",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21647129,
+                  "name": "Floridian Demon",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21645684,
+                  "name": "dinotail",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21640761,
+                  "name": "Gelsk",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21639477,
+                  "name": "Neutral",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21637547,
+                  "name": "DXRacer | Diez",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21630763,
+                  "name": "Pangma-",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21625556,
+                  "name": "cato",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21618842,
+                  "name": "Toph The Goat",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21616490,
+                  "name": "Cujo Kate",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21609128,
+                  "name": "ONIC | NYChrisG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21607014,
+                  "name": "dmelton_",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21603916,
+                  "name": "White-AshX",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21590015,
+                  "name": "DENIS",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21585138,
+                  "name": "MDC | Kbzon",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21582115,
+                  "name": "Ladewaybac",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21581242,
+                  "name": "Arlo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21578151,
+                  "name": "DKBL | ssleevess",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21577874,
+                  "name": "Bloo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21573648,
+                  "name": "Falcons | Sai",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21569544,
+                  "name": "Condéscending",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21564235,
+                  "name": "El Rosa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21561985,
+                  "name": "Chato",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21558274,
+                  "name": "Grrikísimo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21549209,
+                  "name": "SANWA | Harumy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21548220,
+                  "name": "Phantasma | Nivek",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21547341,
+                  "name": "Gop | Pochopin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21545583,
+                  "name": "AG | AS | Reynald",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21543458,
+                  "name": "Crazy Salvi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21533360,
+                  "name": "SNK_Terry",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21528092,
+                  "name": "Scumbag",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21526590,
+                  "name": "GHZ | Matharazo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21526033,
+                  "name": "BS MDC Koopatj",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21524262,
+                  "name": "kousei",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21523960,
+                  "name": "yankho",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514937,
+                  "name": "Shisui.",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514522,
+                  "name": "LAGr | GOONZ | Argen",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21502248,
+                  "name": "PAG | Virgo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21499756,
+                  "name": "Layec",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21487662,
+                  "name": "CB | crispybiscuit",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21485225,
+                  "name": "Jack.PE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21482680,
+                  "name": "DATA | BigBates",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21477208,
+                  "name": "Xerker",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21475862,
+                  "name": "DATA | Dirty Llama",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21472392,
+                  "name": "mcslanty",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21472251,
+                  "name": "elvega76",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469429,
+                  "name": "エムジマ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469407,
+                  "name": "Just A Storm",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469384,
+                  "name": "EGO | Hishow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21465128,
+                  "name": "Falcon | Ghirlanda",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21458361,
+                  "name": "Saki",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21457174,
+                  "name": "chico1988x",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21454575,
+                  "name": "PretzTrigger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21451674,
+                  "name": "ATG | ATG_SCUFFY",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448440,
+                  "name": "Rated R",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448355,
+                  "name": "TopoMaligno",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448356,
+                  "name": "Ronsvain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21436566,
+                  "name": "VenomAshura",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21433008,
+                  "name": "ShrimpPaste1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21430170,
+                  "name": "50ada",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21429998,
+                  "name": "SharkUrien",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21429217,
+                  "name": "KCO | Pedro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21426281,
+                  "name": "OME | Snackcakes",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21425957,
+                  "name": "RKG | Abbey Street",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21421806,
+                  "name": "Manss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420409,
+                  "name": "TxC | Psycho Witch",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21419999,
+                  "name": "DATA | SEÑOR  KRAKEN",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21418745,
+                  "name": "BestBuyB",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21416896,
+                  "name": "Dinasty | Mikelou",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21416739,
+                  "name": "Dinasty | Gummy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414812,
+                  "name": "MDL/LOA | werorock21",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414666,
+                  "name": "Falcons | Tamago",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21413774,
+                  "name": "Seis mx",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21411584,
+                  "name": "Dragon Empr",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21410919,
+                  "name": "ViolentKain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21405417,
+                  "name": "Daniel GAROU",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21387417,
+                  "name": "NoizyChild",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21385144,
+                  "name": "WVUNC | Jr3650sp",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21383582,
+                  "name": "Evil",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21383210,
+                  "name": "KR-Realkim",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374714,
+                  "name": "BBL | ProdiiJey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374025,
+                  "name": "Lacid",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374000,
+                  "name": "CDM | TBH 3.0 | Dany_KoF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21372083,
+                  "name": "SolidGNYC",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21366767,
+                  "name": "TABONEK",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21362803,
+                  "name": "Call Me G",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21354315,
+                  "name": "Tiger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21353625,
+                  "name": "GHZ/UF | Manu KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21348804,
+                  "name": "MDC | TBH 3.0 | Juan KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21348459,
+                  "name": "Cyborg",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21347601,
+                  "name": "Scrub-MDC | RocklandKyo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21346617,
+                  "name": "GR | SCV | Earthstray",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345742,
+                  "name": "小路KOG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345195,
+                  "name": "HYDRIX | abao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21343606,
+                  "name": "Mugen",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21340590,
+                  "name": "SXC/ | ADN-KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21336843,
+                  "name": "Coach",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21335413,
+                  "name": "KR | PAKO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21334413,
+                  "name": "MsTricky",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21332294,
+                  "name": "Kanme | Tao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21330324,
+                  "name": "KCO | Cruz",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21329541,
+                  "name": "Durham FGC TO | Saisyu Kusanagi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21327993,
+                  "name": "Ivantheguide",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21326830,
+                  "name": "EDLN | BlackEndGalaxy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21326531,
+                  "name": "Pog",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324880,
+                  "name": "Coach Steve",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324657,
+                  "name": "[CDM]- | RINO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324496,
+                  "name": "bar_barXII",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324420,
+                  "name": "CheeseCakeIsAPie",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324297,
+                  "name": "PHS | Juices",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324073,
+                  "name": "TakiTonfa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21323752,
+                  "name": "CR | Madkof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21323715,
+                  "name": "AR|NV | Snoopy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21323356,
+                  "name": "MXWLL",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21323209,
+                  "name": "Wero Asamiya",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21322344,
+                  "name": "PerfectLegend",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21322148,
+                  "name": "Comitê | PiterErn",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21322040,
+                  "name": "Qiuqiu",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21321503,
+                  "name": "2HeadedBoy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320977,
+                  "name": "Comitê | Lauyagami",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320957,
+                  "name": "Mr | Peng",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320912,
+                  "name": "purifyws",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320219,
+                  "name": "EDLN | JDE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319631,
+                  "name": "Sedition | Poderoso",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319439,
+                  "name": "GinEntonics",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319385,
+                  "name": "Chino Funkey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319033,
+                  "name": "CDM | TBH3.0 | UREZS",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318776,
+                  "name": "Note",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318747,
+                  "name": "Alliance | 2eZ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318619,
+                  "name": "Starks",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318453,
+                  "name": "TBH3.0 Kardoid",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318299,
+                  "name": "BBC | Bio",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318047,
+                  "name": "Captain Player 1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318043,
+                  "name": "DaRealSteven",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317996,
+                  "name": "Sorrow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317970,
+                  "name": "Lanimal",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317837,
+                  "name": "HologramMikeRoss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317777,
+                  "name": "Roger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317765,
+                  "name": "DeadlyRave-Neo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317753,
+                  "name": "Falcons | SHADOW X",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317737,
+                  "name": "TL | Kenshin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317598,
+                  "name": "CDM | Akt2k",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317561,
+                  "name": "KPB | Rage",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317489,
+                  "name": "S8UL | Yurikov",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317482,
+                  "name": "Green Lantern R",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317370,
+                  "name": "Crum",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317348,
+                  "name": "frionel",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317338,
+                  "name": "E.ST.A|AVA|MDC | Memo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317318,
+                  "name": "KPB | Rodimus Prime",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317311,
+                  "name": "林憲明 | ＴＡＭＮ!",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317178,
+                  "name": "Geburah",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317174,
+                  "name": "CoreValues",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317134,
+                  "name": "Khriz",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317081,
+                  "name": "Px-LM3",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317070,
+                  "name": "AE/TBH3.0 | Alb3rt0",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317061,
+                  "name": "Carlospiunx1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317036,
+                  "name": "Luiskof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317027,
+                  "name": "Alex Smith",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316984,
+                  "name": "masao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316969,
+                  "name": "JustoMania",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316952,
+                  "name": "Stillshadow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316948,
+                  "name": "PF420",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316918,
+                  "name": "Terrence",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316915,
+                  "name": "DATA | Chuy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316875,
+                  "name": "Phanpy Bogard",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316866,
+                  "name": "TZong",
+                  "skill": null,
+                  "seeds": null
+                }
+              ]
+            }
+          },
+          {
+            "id": 1457421,
+            "name": "ART OF FIGHTING 3",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21674916,
+                  "name": "Qiuqiu",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21670067,
+                  "name": "Tenebro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21662987,
+                  "name": "Brant_xinzhi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21660617,
+                  "name": "LUCY | sou",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21651289,
+                  "name": "Toph The Goat",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21649921,
+                  "name": "CDM | Johny",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21648549,
+                  "name": "Lazaflame",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21647843,
+                  "name": "Kajoq",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21647131,
+                  "name": "Floridian Demon",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21642440,
+                  "name": "Gold Kami",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21640764,
+                  "name": "Gelsk",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21639478,
+                  "name": "Neutral",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21637548,
+                  "name": "DXRacer | Diez",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21619708,
+                  "name": "thetyleromari",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21613078,
+                  "name": "CaptainSmoKe",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21606640,
+                  "name": "RR | JojoKujo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21592047,
+                  "name": "Kingly",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21569547,
+                  "name": "Condéscending",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21564237,
+                  "name": "El Rosa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21549212,
+                  "name": "SANWA | Harumy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21548223,
+                  "name": "Phantasma | Nivek",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21545584,
+                  "name": "AG | AS | Reynald",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21536964,
+                  "name": "COMMONSENSE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21526591,
+                  "name": "GHZ | Matharazo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21516097,
+                  "name": "Ole Anti",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21515182,
+                  "name": "Darclyte",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514524,
+                  "name": "LAGr | GOONZ | Argen",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21503330,
+                  "name": "Maki",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21502251,
+                  "name": "PAG | Virgo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21498181,
+                  "name": "Lichmassacre",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21489690,
+                  "name": "Baberuthless",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21479870,
+                  "name": "WATANABE SHACHOU",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21475863,
+                  "name": "DATA | Dirty Llama",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21475858,
+                  "name": "TA | SHAKIRA",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21471853,
+                  "name": "H-DOPE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21471851,
+                  "name": "K-TOP",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469409,
+                  "name": "Just A Storm",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469386,
+                  "name": "EGO | Hishow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21465621,
+                  "name": "PF420",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21465129,
+                  "name": "Falcon | Ghirlanda",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21462108,
+                  "name": "mto1175",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21454576,
+                  "name": "PretzTrigger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21451676,
+                  "name": "ATG | ATG_SCUFFY",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21450883,
+                  "name": "Wero Asamiya",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21449577,
+                  "name": "PerfectLegend",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448361,
+                  "name": "Ronsvain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21436567,
+                  "name": "VenomAshura",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21433011,
+                  "name": "ShrimpPaste1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21432720,
+                  "name": "Rick Yasuda",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21431772,
+                  "name": "Redzeroo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21427685,
+                  "name": "TABONEK",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21425959,
+                  "name": "RKG | Abbey Street",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21423597,
+                  "name": "Risky Sweep",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21421809,
+                  "name": "Manss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420436,
+                  "name": "ViolentKain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420412,
+                  "name": "TxC | Psycho Witch",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420002,
+                  "name": "DATA | SEÑOR  KRAKEN",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21418747,
+                  "name": "BestBuyB",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414669,
+                  "name": "Falcons | Tamago",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414627,
+                  "name": "らんすRance",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21413777,
+                  "name": "Seis mx",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21411586,
+                  "name": "Dragon Empr",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21411459,
+                  "name": "NICEBALL",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21406226,
+                  "name": "T1 | ZJZ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21405420,
+                  "name": "Daniel GAROU",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21403415,
+                  "name": "VIT | CientifiKOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21400973,
+                  "name": "MsTricky",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21396919,
+                  "name": "エムジマ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21385053,
+                  "name": "Falcons | xyzzy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21383583,
+                  "name": "Evil",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21382945,
+                  "name": "Drewtorious",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374026,
+                  "name": "Lacid",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21372086,
+                  "name": "SolidGNYC",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21362804,
+                  "name": "Call Me G",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21353718,
+                  "name": "Neopenny",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21348805,
+                  "name": "MDC | TBH 3.0 | Juan KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21347603,
+                  "name": "Scrub-MDC | RocklandKyo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21346620,
+                  "name": "GR | SCV | Earthstray",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345744,
+                  "name": "小路KOG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345198,
+                  "name": "HYDRIX | abao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21340591,
+                  "name": "SXC/ | ADN-KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21337659,
+                  "name": "xt | xtreed2022",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21337409,
+                  "name": "ユウ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21336845,
+                  "name": "Coach",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21330325,
+                  "name": "KCO | Cruz",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21329544,
+                  "name": "Durham FGC TO | Saisyu Kusanagi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21329393,
+                  "name": "waterdotjpeg",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21327136,
+                  "name": "Instinct",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21326533,
+                  "name": "Pog",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21325732,
+                  "name": "ACG | ArcadeGameCalifornia",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21325465,
+                  "name": "KOREA | STRAWBERRY",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324537,
+                  "name": "Rickstah",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324187,
+                  "name": "Kor_Saito",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324075,
+                  "name": "TakiTonfa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21323753,
+                  "name": "CR | Madkof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21322149,
+                  "name": "Comitê | PiterErn",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320960,
+                  "name": "Mr | Peng",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320915,
+                  "name": "purifyws",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319712,
+                  "name": "WBG | Diaphone",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319635,
+                  "name": "Sedition | Poderoso",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318749,
+                  "name": "Alliance | 2eZ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318681,
+                  "name": "アンノウン",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318620,
+                  "name": "Starks",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318507,
+                  "name": "DreamStation64",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317975,
+                  "name": "EDLN | Ultimaleo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317925,
+                  "name": "NerdJosh",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317838,
+                  "name": "HologramMikeRoss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317819,
+                  "name": "MightyMar",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317780,
+                  "name": "Roger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317767,
+                  "name": "DeadlyRave-Neo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317756,
+                  "name": "Falcons | SHADOW X",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317741,
+                  "name": "TL | Kenshin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317564,
+                  "name": "KPB | Rage",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317484,
+                  "name": "Green Lantern R",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317471,
+                  "name": "Dai",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317434,
+                  "name": "Xwires | DCB | LATEENX",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317351,
+                  "name": "frionel",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317313,
+                  "name": "林憲明 | ＴＡＭＮ!",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317221,
+                  "name": "MDJS-E | FReZZer",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317177,
+                  "name": "CoreValues",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317137,
+                  "name": "Khriz",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317118,
+                  "name": "ぐっぴー",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317084,
+                  "name": "Px-LM3",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317073,
+                  "name": "AE/TBH3.0 | Alb3rt0",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317039,
+                  "name": "Luiskof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317026,
+                  "name": "Falcons|mok",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317005,
+                  "name": "REJECT | SCORE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316985,
+                  "name": "masao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316983,
+                  "name": "Falcons | Kindevu",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316953,
+                  "name": "Stillshadow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316947,
+                  "name": "DFM/PWS | GO1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316877,
+                  "name": "Phanpy Bogard",
+                  "skill": null,
+                  "seeds": null
+                }
+              ]
+            }
+          },
+          {
+            "id": 1457419,
+            "name": "THE KING OF FIGHTERS XV (Last Chance Qualifier)",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21676105,
+                  "name": "T-Wong",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21675338,
+                  "name": "TxC|Iris | HawaiiMonkey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21673243,
+                  "name": "EXMapleSyrup",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21670066,
+                  "name": "Tenebro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21668807,
+                  "name": "Grrikísimo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21664460,
+                  "name": "Yesports | RB",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21650094,
+                  "name": "POONGKO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21649920,
+                  "name": "CDM | Johny",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21649888,
+                  "name": "K2",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21645685,
+                  "name": "dinotail",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21643272,
+                  "name": "Laggia",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21640762,
+                  "name": "Gelsk",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21639063,
+                  "name": "koukou",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21638301,
+                  "name": "SOJO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21638182,
+                  "name": "OME | Solivagant",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21638169,
+                  "name": "OME | Necco",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21625557,
+                  "name": "cato",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21609129,
+                  "name": "ONIC | NYChrisG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21603917,
+                  "name": "White-AshX",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21585139,
+                  "name": "MDC | Kbzon",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21573649,
+                  "name": "Falcons | Sai",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21569545,
+                  "name": "Condéscending",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21564236,
+                  "name": "El Rosa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21560650,
+                  "name": "VE | Agent Uno",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21559110,
+                  "name": "CRMZN007",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21549210,
+                  "name": "SANWA | Harumy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21547342,
+                  "name": "Gop | Pochopin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21543459,
+                  "name": "Crazy Salvi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21523961,
+                  "name": "yankho",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21519801,
+                  "name": "Baha_Zero",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21519246,
+                  "name": "OME | Xinpaii",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514938,
+                  "name": "Shisui.",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21502249,
+                  "name": "PAG | Virgo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21477209,
+                  "name": "Xerker",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21472393,
+                  "name": "mcslanty",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21472252,
+                  "name": "elvega76",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448357,
+                  "name": "Ronsvain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448358,
+                  "name": "TopoMaligno",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21438568,
+                  "name": "MDM | XenoZama2709",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21433009,
+                  "name": "ShrimpPaste1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21431771,
+                  "name": "Redzeroo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21422757,
+                  "name": "MORTAL_ZUBAT",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21421807,
+                  "name": "Manss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420410,
+                  "name": "TxC | Psycho Witch",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420000,
+                  "name": "DATA | SEÑOR  KRAKEN",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21416740,
+                  "name": "Dinasty | Gummy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414813,
+                  "name": "MDL/LOA | werorock21",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414509,
+                  "name": "Dragon Empr",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21413775,
+                  "name": "Seis mx",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21405418,
+                  "name": "Daniel GAROU",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21403413,
+                  "name": "VIT | CientifiKOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21397089,
+                  "name": "Shakugan",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21385145,
+                  "name": "WVUNC | Jr3650sp",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21376364,
+                  "name": "Rome_Himself",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374715,
+                  "name": "BBL | ProdiiJey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21374001,
+                  "name": "CDM | TBH 3.0 | Dany_KoF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21372084,
+                  "name": "SolidGNYC",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21366768,
+                  "name": "TABONEK",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21362599,
+                  "name": "Carlospiunx1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21353717,
+                  "name": "Neopenny",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21353626,
+                  "name": "GHZ/UF | Manu KOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21352847,
+                  "name": "Brant_xinzhi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21348460,
+                  "name": "Cyborg",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21346618,
+                  "name": "GR | SCV | Earthstray",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345196,
+                  "name": "HYDRIX | abao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21337851,
+                  "name": "/^.e.^\\ | GRAB y TRAP",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21334414,
+                  "name": "MsTricky",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21332295,
+                  "name": "Kanme | Tao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21329542,
+                  "name": "Durham FGC TO | Saisyu Kusanagi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21326532,
+                  "name": "Pog",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324421,
+                  "name": "CheeseCakeIsAPie",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21321504,
+                  "name": "2HeadedBoy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320958,
+                  "name": "Mr | Peng",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320913,
+                  "name": "purifyws",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319633,
+                  "name": "Sedition | Poderoso",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319386,
+                  "name": "Chino Funkey",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319034,
+                  "name": "CDM | TBH3.0 | UREZS",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318454,
+                  "name": "TBH3.0 Kardoid",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318397,
+                  "name": "Comitê |JF | KAISER666",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318300,
+                  "name": "BBC | Bio",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317778,
+                  "name": "Roger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317754,
+                  "name": "Falcons | SHADOW X",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317738,
+                  "name": "TL | Kenshin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317599,
+                  "name": "CDM | Akt2k",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317562,
+                  "name": "KPB | Rage",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317490,
+                  "name": "S8UL | Yurikov",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317349,
+                  "name": "frionel",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317339,
+                  "name": "E.ST.A|AVA|MDC | Memo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317319,
+                  "name": "KPB | Rodimus Prime",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317312,
+                  "name": "林憲明 | ＴＡＭＮ!",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317219,
+                  "name": "MDJS-E | FReZZer",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317179,
+                  "name": "Geburah",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317175,
+                  "name": "CoreValues",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317135,
+                  "name": "Khriz",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317082,
+                  "name": "Px-LM3",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317075,
+                  "name": "zhiro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317071,
+                  "name": "AE/TBH3.0 | Alb3rt0",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317037,
+                  "name": "Luiskof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317019,
+                  "name": "DATA| | HBHollaback",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317004,
+                  "name": "REJECT | SCORE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316997,
+                  "name": "UF | Silvera",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316949,
+                  "name": "PF420",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316931,
+                  "name": "Marik Maki",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316927,
+                  "name": "Zohma",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316916,
+                  "name": "DATA | Chuy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316901,
+                  "name": "KPB | Kujaku Raioh",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316879,
+                  "name": "OrochiClark Man of Still",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316876,
+                  "name": "Phanpy Bogard",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316870,
+                  "name": "DATA | Executor",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316867,
+                  "name": "TZong",
+                  "skill": null,
+                  "seeds": null
+                }
+              ]
+            }
+          },
+          {
+            "id": 1457420,
+            "name": "SAMURAI SHODOWN (Last Chance Qualifier)",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21674917,
+                  "name": "Qiuqiu",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21673244,
+                  "name": "EXMapleSyrup",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21670961,
+                  "name": "Gomess",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21664461,
+                  "name": "Yesports | RB",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21662985,
+                  "name": "Brant_xinzhi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21660616,
+                  "name": "LUCY | sou",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21650093,
+                  "name": "POONGKO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21647130,
+                  "name": "Floridian Demon",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21641105,
+                  "name": "Painbot",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21640763,
+                  "name": "Gelsk",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21638302,
+                  "name": "SOJO",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21624568,
+                  "name": "DS | Silvagamess",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21624356,
+                  "name": "@SILVAGAMES123 | Didimokof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21609130,
+                  "name": "ONIC | NYChrisG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21601194,
+                  "name": "西のユウ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21569546,
+                  "name": "Condéscending",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21568962,
+                  "name": "bubba000",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21558921,
+                  "name": "Healing Vision",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21558275,
+                  "name": "Grrikísimo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21556571,
+                  "name": "HEYGERALD!",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21555201,
+                  "name": "hazywoods",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21553670,
+                  "name": "RRE FCE | BBoySonicX",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21549211,
+                  "name": "SANWA | Harumy",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21536963,
+                  "name": "COMMONSENSE",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21516096,
+                  "name": "Ole Anti",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514814,
+                  "name": "totsubeeki",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21514523,
+                  "name": "LAGr | GOONZ | Argen",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21502250,
+                  "name": "PAG | Virgo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21482681,
+                  "name": "DATA | BigBates",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21477210,
+                  "name": "Xerker",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21476011,
+                  "name": "YIG | Daigo2",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21475857,
+                  "name": "TA | SHAKIRA",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21472253,
+                  "name": "elvega76",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469408,
+                  "name": "Just A Storm",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21469385,
+                  "name": "EGO | Hishow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21462106,
+                  "name": "mto1175",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21451675,
+                  "name": "ATG | ATG_SCUFFY",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21450884,
+                  "name": "Wero Asamiya",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21449579,
+                  "name": "PerfectLegend",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448359,
+                  "name": "Ronsvain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21448360,
+                  "name": "TopoMaligno",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21433010,
+                  "name": "ShrimpPaste1",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21431788,
+                  "name": "Gorro",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21428479,
+                  "name": "royalpsycho",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21423596,
+                  "name": "Risky Sweep",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21421808,
+                  "name": "Manss",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420437,
+                  "name": "ViolentKain",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420411,
+                  "name": "TxC | Psycho Witch",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21420001,
+                  "name": "DATA | SEÑOR  KRAKEN",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21414814,
+                  "name": "MDL/LOA | werorock21",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21413776,
+                  "name": "Seis mx",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21411585,
+                  "name": "Dragon Empr",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21406225,
+                  "name": "T1 | ZJZ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21405419,
+                  "name": "Daniel GAROU",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21403414,
+                  "name": "VIT | CientifiKOF",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21396918,
+                  "name": "エムジマ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21387418,
+                  "name": "NoizyChild",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21376365,
+                  "name": "Rome_Himself",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21372085,
+                  "name": "SolidGNYC",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21366769,
+                  "name": "TABONEK",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21363928,
+                  "name": "おっくん Okkun",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21356508,
+                  "name": "Tchako",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21347602,
+                  "name": "Scrub-MDC | RocklandKyo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21346619,
+                  "name": "GR | SCV | Earthstray",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345743,
+                  "name": "小路KOG",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21345197,
+                  "name": "HYDRIX | abao",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21337408,
+                  "name": "ユウ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21336844,
+                  "name": "Coach",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21329543,
+                  "name": "Durham FGC TO | Saisyu Kusanagi",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21327135,
+                  "name": "Instinct",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21324074,
+                  "name": "TakiTonfa",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320959,
+                  "name": "Mr | Peng",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21320914,
+                  "name": "purifyws",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21319634,
+                  "name": "Sedition | Poderoso",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318748,
+                  "name": "Alliance | 2eZ",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21318385,
+                  "name": "AndyOCR",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317997,
+                  "name": "Sorrow",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317779,
+                  "name": "Roger",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317766,
+                  "name": "DeadlyRave-Neo",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317755,
+                  "name": "Falcons | SHADOW X",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317740,
+                  "name": "TL | Kenshin",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317563,
+                  "name": "KPB | Rage",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317483,
+                  "name": "Green Lantern R",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317479,
+                  "name": "Dai",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317432,
+                  "name": "Xwires | DCB | LATEENX",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317350,
+                  "name": "frionel",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317220,
+                  "name": "MDJS-E | FReZZer",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317176,
+                  "name": "CoreValues",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317083,
+                  "name": "Px-LM3",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317072,
+                  "name": "AE/TBH3.0 | Alb3rt0",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317038,
+                  "name": "Luiskof",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21317021,
+                  "name": "DTN | Ghost The Trinity",
+                  "skill": null,
+                  "seeds": null
+                },
+                {
+                  "id": 21316950,
+                  "name": "PF420",
+                  "skill": null,
+                  "seeds": null
+                }
+              ]
+            }
+          },
+          {
+            "id": 1486764,
+            "name": "Championship Bracket - FATAL FURY: City of the Wolves",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21625816,
+                  "name": "LCQ 5 FATAL FURY",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 28
+                    }
+                  ]
+                },
+                {
+                  "id": 21625813,
+                  "name": "LCQ 4 FATAL FURY",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 15
+                    }
+                  ]
+                },
+                {
+                  "id": 21625809,
+                  "name": "LCQ 3 FATAL FURY",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 31
+                    }
+                  ]
+                },
+                {
+                  "id": 21625805,
+                  "name": "LCQ 2 FATAL FURY",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 13
+                    }
+                  ]
+                },
+                {
+                  "id": 21625803,
+                  "name": "LCQ 1 FATAL FURY",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 25
+                    }
+                  ]
+                },
+                {
+                  "id": 21613284,
+                  "name": "ZEDI | Lokof",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 22
+                    }
+                  ]
+                },
+                {
+                  "id": 21613259,
+                  "name": "Comitê |JF | KAISER666",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 23
+                    }
+                  ]
+                },
+                {
+                  "id": 21613251,
+                  "name": "REJECT | SCORE",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 12
+                    }
+                  ]
+                },
+                {
+                  "id": 21613242,
+                  "name": "K-TOP",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 1
+                    }
+                  ]
+                },
+                {
+                  "id": 21613233,
+                  "name": "SN | SoSickNASHFAN",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 24
+                    }
+                  ]
+                },
+                {
+                  "id": 21613228,
+                  "name": "VIT | CientifiKOF",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 17
+                    }
+                  ]
+                },
+                {
+                  "id": 21613224,
+                  "name": "Dai",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 5
+                    }
+                  ]
+                },
+                {
+                  "id": 21613196,
+                  "name": "Laggia",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 14
+                    }
+                  ]
+                },
+                {
+                  "id": 21613189,
+                  "name": "MDJS-E | FReZZer",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 27
+                    }
+                  ]
+                },
+                {
+                  "id": 21613173,
+                  "name": "WBG | Diaphone",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 4
+                    }
+                  ]
+                },
+                {
+                  "id": 21613167,
+                  "name": "mi2ha4",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 29
+                    }
+                  ]
+                },
+                {
+                  "id": 21613159,
+                  "name": "Falcons|mok",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 26
+                    }
+                  ]
+                },
+                {
+                  "id": 21613137,
+                  "name": "Falcons | AbuOmar",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 18
+                    }
+                  ]
+                },
+                {
+                  "id": 21613116,
+                  "name": "POONGKO",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 30
+                    }
+                  ]
+                },
+                {
+                  "id": 21613068,
+                  "name": "Falcons | Kindevu",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 11
+                    }
+                  ]
+                },
+                {
+                  "id": 21613043,
+                  "name": "@SILVAGAMES123 | Didimokof",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 16
+                    }
+                  ]
+                },
+                {
+                  "id": 21613036,
+                  "name": "H-DOPE",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 32
+                    }
+                  ]
+                },
+                {
+                  "id": 21613011,
+                  "name": "Falcons ET",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 7
+                    }
+                  ]
+                },
+                {
+                  "id": 21613008,
+                  "name": "GOGO | Dany \"El Maza\"",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 3
+                    }
+                  ]
+                },
+                {
+                  "id": 21612997,
+                  "name": "Falcons | xyzzy",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 6
+                    }
+                  ]
+                },
+                {
+                  "id": 21612983,
+                  "name": "GHZ | TheGio",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 19
+                    }
+                  ]
+                },
+                {
+                  "id": 21612967,
+                  "name": "SS熊本 | Nemo",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 2
+                    }
+                  ]
+                },
+                {
+                  "id": 21612954,
+                  "name": "NAVI | | DarkAngel",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 8
+                    }
+                  ]
+                },
+                {
+                  "id": 21612935,
+                  "name": "T1 | ZJZ",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 9
+                    }
+                  ]
+                },
+                {
+                  "id": 21612924,
+                  "name": "DFM/PWS | GO1",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 20
+                    }
+                  ]
+                },
+                {
+                  "id": 21612919,
+                  "name": "CAG | Fenritti",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 21
+                    }
+                  ]
+                },
+                {
+                  "id": 21612897,
+                  "name": "FALCONS | xiaohai",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 10
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": 1486765,
+            "name": "Championship Bracket - The King of Fighters XV",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21625797,
+                  "name": "LCQ 4 KOFXV",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 11
+                    }
+                  ]
+                },
+                {
+                  "id": 21625796,
+                  "name": "LCQ 3 KOFXV",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 23
+                    }
+                  ]
+                },
+                {
+                  "id": 21625794,
+                  "name": "LCQ 2 KOFXV",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 25
+                    }
+                  ]
+                },
+                {
+                  "id": 21625792,
+                  "name": "LCQ 1 KOFXV",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 22
+                    }
+                  ]
+                },
+                {
+                  "id": 21620461,
+                  "name": "Pangma-",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 21
+                    }
+                  ]
+                },
+                {
+                  "id": 21613547,
+                  "name": "Falcons ET",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 12
+                    }
+                  ]
+                },
+                {
+                  "id": 21613524,
+                  "name": "BS MDC Koopatj",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 8
+                    }
+                  ]
+                },
+                {
+                  "id": 21613523,
+                  "name": "Layec",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 19
+                    }
+                  ]
+                },
+                {
+                  "id": 21613515,
+                  "name": "Comitê | PiterErn",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 5
+                    }
+                  ]
+                },
+                {
+                  "id": 21613510,
+                  "name": "SANWA | 少年",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 20
+                    }
+                  ]
+                },
+                {
+                  "id": 21613491,
+                  "name": "777 | daybreak",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 27
+                    }
+                  ]
+                },
+                {
+                  "id": 21613473,
+                  "name": "SXC/ | ADN-KOF",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 7
+                    }
+                  ]
+                },
+                {
+                  "id": 21613459,
+                  "name": "KR | PAKO",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 14
+                    }
+                  ]
+                },
+                {
+                  "id": 21613454,
+                  "name": "Wero Asamiya",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 10
+                    }
+                  ]
+                },
+                {
+                  "id": 21613446,
+                  "name": "T1 | ZJZ",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 31
+                    }
+                  ]
+                },
+                {
+                  "id": 21613442,
+                  "name": "Scrub-MDC | RocklandKyo",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 24
+                    }
+                  ]
+                },
+                {
+                  "id": 21613437,
+                  "name": "SANWA | M'",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 13
+                    }
+                  ]
+                },
+                {
+                  "id": 21613414,
+                  "name": "[CDM]- | RINO",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 2
+                    }
+                  ]
+                },
+                {
+                  "id": 21613413,
+                  "name": "NAVI | | DarkAngel",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 6
+                    }
+                  ]
+                },
+                {
+                  "id": 21613411,
+                  "name": "SharkUrien",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 16
+                    }
+                  ]
+                },
+                {
+                  "id": 21613409,
+                  "name": "Comitê | Lauyagami",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 30
+                    }
+                  ]
+                },
+                {
+                  "id": 21613404,
+                  "name": "MDC | TBH 3.0 | Juan KOF",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 4
+                    }
+                  ]
+                },
+                {
+                  "id": 21613400,
+                  "name": "chawan",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 1
+                    }
+                  ]
+                },
+                {
+                  "id": 21613391,
+                  "name": "Lacid",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 18
+                    }
+                  ]
+                },
+                {
+                  "id": 21613387,
+                  "name": "Falcons | Tamago",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 9
+                    }
+                  ]
+                },
+                {
+                  "id": 21613383,
+                  "name": "GHZ | TheGio",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 15
+                    }
+                  ]
+                },
+                {
+                  "id": 21613346,
+                  "name": "ZEDI | Lokof",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 26
+                    }
+                  ]
+                },
+                {
+                  "id": 21613343,
+                  "name": "bubblan",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 29
+                    }
+                  ]
+                },
+                {
+                  "id": 21613329,
+                  "name": "CR | Madkof",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 28
+                    }
+                  ]
+                },
+                {
+                  "id": 21613325,
+                  "name": "FALCONS | xiaohai",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 17
+                    }
+                  ]
+                },
+                {
+                  "id": 21613316,
+                  "name": "ViolentKain",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 3
+                    }
+                  ]
+                },
+                {
+                  "id": 21613160,
+                  "name": "Falcons|mok",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 32
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "id": 1486766,
+            "name": "Championship Bracket - SAMURAI SHODOWN",
+            "entrants": {
+              "nodes": [
+                {
+                  "id": 21625648,
+                  "name": "LCQ 5 SamSho",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 8
+                    }
+                  ]
+                },
+                {
+                  "id": 21625641,
+                  "name": "LCQ 4 SamSho",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 5
+                    }
+                  ]
+                },
+                {
+                  "id": 21625640,
+                  "name": "LCQ 3 SamSho",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 14
+                    }
+                  ]
+                },
+                {
+                  "id": 21625637,
+                  "name": "LCQ 2 SamSho",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 13
+                    }
+                  ]
+                },
+                {
+                  "id": 21625632,
+                  "name": "LCQ 1 SamSho",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 9
+                    }
+                  ]
+                },
+                {
+                  "id": 21613748,
+                  "name": "Maki",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 12
+                    }
+                  ]
+                },
+                {
+                  "id": 21613743,
+                  "name": "らんすRance",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 1
+                    }
+                  ]
+                },
+                {
+                  "id": 21613713,
+                  "name": "NICEBALL",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 16
+                    }
+                  ]
+                },
+                {
+                  "id": 21613699,
+                  "name": "いわよう",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 2
+                    }
+                  ]
+                },
+                {
+                  "id": 21613666,
+                  "name": "K2",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 3
+                    }
+                  ]
+                },
+                {
+                  "id": 21613660,
+                  "name": "WATANABE SHACHOU",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 6
+                    }
+                  ]
+                },
+                {
+                  "id": 21613651,
+                  "name": "DG | CIPHER",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 10
+                    }
+                  ]
+                },
+                {
+                  "id": 21613635,
+                  "name": "Kanme | Tao",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 11
+                    }
+                  ]
+                },
+                {
+                  "id": 21613610,
+                  "name": "REJECT | SCORE",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 7
+                    }
+                  ]
+                },
+                {
+                  "id": 21613608,
+                  "name": "まさとん",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 4
+                    }
+                  ]
+                },
+                {
+                  "id": 21613591,
+                  "name": "ぐっぴー",
+                  "skill": null,
+                  "seeds": [
+                    {
+                      "seedNum": 15
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cacheControl": {
+        "version": 1,
+        "hints": [
+          {
+            "path": [
+              "tournament"
+            ],
+            "maxAge": 300,
+            "scope": "PRIVATE"
+          }
+        ]
+      },
+      "queryComplexity": 88
+    },
+    "actionRecords": []
+  },
+  "port-priority-9-10": {
+    "errors": [
+      {
+        "message": "Your query complexity is too high. A maximum of 1000 objects may be returned by each request. (actual: 1137)"
+      }
+    ],
+    "actionRecords": []
+  },
+  "frosty-faustings-xviii-2026": {
+    "data": {
+      "tournament": {
+        "id": 824681,
+        "name": "Frosty Faustings XVIII 2026",
+        "endAt": 1770004800,
+        "events": [
+          {
+            "id": 1463500,
+            "name": "2XKO Duos special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463503,
+            "name": "Guilty Gear Strive 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463512,
+            "name": "Street Fighter 6 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450920,
+            "name": "2XKO mixed mode (singles and duos)",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450930,
+            "name": "Blazblue: Central Fiction",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450934,
+            "name": "Capcom vs. SNK 2",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450941,
+            "name": "Chicago's Mystery Tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450952,
+            "name": "Fatal Fury: City of the Wolves",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450953,
+            "name": "Granblue Fantasy Versus: Rising (Arc World Tour qualifier)",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450966,
+            "name": "Guilty Gear XX Accent Core +R",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450955,
+            "name": "Guilty Gear: Strive (Arc World Tour qualifier)",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450987,
+            "name": "Marvel Vs. Capcom 2",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450995,
+            "name": "Melty Blood Actress Again Current Code",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450996,
+            "name": "Melty Blood: Type Lumina",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450997,
+            "name": "Mortal Kombat 1",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451001,
+            "name": "Skullgirls: 2nd Encore",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451002,
+            "name": "Street Fighter 6",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451003,
+            "name": "Street Fighter III: 3rd Strike",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451006,
+            "name": "Super Smash Bros. Ultimate",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451028,
+            "name": "Tekken 8",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451030,
+            "name": "The King of Fighters XV",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451032,
+            "name": "Ultimate Marvel vs. Capcom 3",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451036,
+            "name": "Under Night In-Birth II Sys:Celes (Arc World Tour qualifier)",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451038,
+            "name": "Vampire Savior",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451039,
+            "name": "Virtua Fighter 5 R.E.V.O. World Stage",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463511,
+            "name": "Rivals of Aether II Doubles special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450943,
+            "name": "Dragon Ball FighterZ",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450957,
+            "name": "Guilty Gear Xrd REV2",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1450967,
+            "name": "Hunter x Hunter: Nen x Impact",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451000,
+            "name": "Rivals of Aether II",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1451026,
+            "name": "Super Street Fighter II Turbo",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463516,
+            "name": "Super Smash Ultimate Doubles special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463502,
+            "name": "Granblue Fantasy Versus: Rising 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463509,
+            "name": "Guilty Gear XX Accent Core +R 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463505,
+            "name": "Guilty Gear Xrd REV2 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463517,
+            "name": "Tekken 8 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1463520,
+            "name": "Under Night In-Birth II Sys:Celes 2v2 Waseda special team tournament",
+            "entrants": {
+              "nodes": []
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cacheControl": {
+        "version": 1,
+        "hints": [
+          {
+            "path": [
+              "tournament"
+            ],
+            "maxAge": 300,
+            "scope": "PRIVATE"
+          }
+        ]
+      },
+      "queryComplexity": 38
+    },
+    "actionRecords": []
+  },
+  "tekken-world-tour-2025-global-finals": {
+    "data": {
+      "tournament": {
+        "id": 830777,
+        "name": "TEKKEN World Tour 2025 Global Finals",
+        "endAt": 1769983200,
+        "events": [
+          {
+            "id": 1465400,
+            "name": "TEKKEN World Tour 2025: Global Leaderboard Groups Stage",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1465420,
+            "name": "TEKKEN World Tour 2025: Global Leaderboard Groups Stage II",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1465401,
+            "name": "TEKKEN World Tour 2025: Regional Leaderboard Groups Stage",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1467355,
+            "name": "TEKKEN World Tour 2025:  Last Chance Qualifier",
+            "entrants": {
+              "nodes": []
+            }
+          },
+          {
+            "id": 1465428,
+            "name": "TEKKEN World Tour 2025 Global Finals (Top 20)",
+            "entrants": {
+              "nodes": []
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cacheControl": {
+        "version": 1,
+        "hints": [
+          {
+            "path": [
+              "tournament"
+            ],
+            "maxAge": 300,
+            "scope": "PRIVATE"
+          }
+        ]
+      },
+      "queryComplexity": 6
+    },
+    "actionRecords": []
+  },
+  "genesis-x3": {
+    "errors": [
+      {
+        "message": "Your query complexity is too high. A maximum of 1000 objects may be returned by each request. (actual: 1024)"
+      }
+    ],
+    "actionRecords": []
+  }
+}
