@@ -1,52 +1,129 @@
 const fs = require('fs');
 
-const address = "https://api.start.gg/gql/alpha";
-const query = `
-query EntrantsByVideogameInTournament($tourneySlug: String) {
-  tournament(slug: $tourneySlug) {
-    id
-    name
-    endAt
-    events {
-      id
-      name
-      entrants(query: { perPage: 512, page: 1 }) {
-        nodes {
-          id
-          name
-          standing {
-            placement
-          }
-        }
-      }
-    }
-  }
-}
-`
-
-const variables = {
-    tourneySlug: "theodasium-2025-ssbu"
-}
+const API_URL = "https://api.start.gg/gql/alpha";
+const OUTPUT_FILE = "../data/data.json";
 
 const headers = {
+    "Content-Type": "application/json",
     "Authorization": "Bearer 2a1b0d42f83925b5059df670f93a3497"
+};
+
+const queries = {
+    entrants: `
+        query EntrantsByVideogameInTournament($entrantsSlug: String, $page: Int!) {
+          tournament(slug: $entrantsSlug) {
+            id
+            name
+            endAt
+            events(limit: 1) {
+              id
+              name
+              entrants(query: { perPage: 512, page: $page}) {
+                nodes {
+                  id
+                  name
+                  standing {
+                    placement
+                  }
+                }
+              }
+            }
+          }
+        }`,
+    tournament: `
+        query EntrantsByVideogameInTournament($tournamentSlug: String) {
+          tournament(slug: $tournamentSlug) {
+            id
+            slug
+            endAt
+          }
+        }`
+};
+
+const entrantsVariables = {
+    entrantsSlug: ""
+};
+
+const tournamentVariables = {
+    tournamentSlug: "theodasium-2025-ssbu"
 }
 
-async function callApi() {
+/**
+ * Queries the start.gg API, and writes the results to the output file
+ * @returns {Promise<void>}
+ */
+async function getEntrantsData() {
+    let allEntrants = [];
+    let tournamentInfo = null;
+    let currentPage = 1;
+    let hasMorePages = true;
 
-    const response = await fetch(address, {
+    while (hasMorePages) {
+        console.log(`Fetching page #${currentPage} of entrants`);
+
+        const response = await fetch(API_URL, {
+            method: 'POST',
+            headers,
+            body: JSON.stringify({
+                query: queries.entrants,
+                variables: { ...entrantsVariables, page: currentPage }
+            })
+        });
+
+        const data = await response.json();
+        const tournament = data.data?.tournament;
+        const event = tournament?.events?.[0];
+        const entrants = event?.entrants?.nodes;
+
+        if (currentPage === 1) {
+            tournamentInfo = {
+                tournamentName: tournament?.name,
+                tournamentId: tournament?.id,
+                endAt: tournament?.endAt,
+                eventId: event?.id,
+            };
+        }
+
+        console.log(`Received ${entrants.length} entrants`);
+        allEntrants.push(...entrants);
+
+        if (entrants.length < 512) {
+            hasMorePages = false;
+        } else {
+            currentPage++;
+        }
+    }
+
+    const outputData = {
+        tournament: tournamentInfo,
+        entrants: allEntrants
+    };
+
+    fs.writeFile(OUTPUT_FILE, JSON.stringify(outputData, null, 2), (err) => {
+        if (err) console.log(err);
+        else console.log(`File successfully written`);
+    });
+}
+
+
+async function getTournament() {
+    const response = await fetch(API_URL, {
         method: 'POST',
         headers,
-        body: JSON.stringify({query, variables})
+        body: JSON.stringify({
+            query: queries.tournament,
+            variables: tournamentVariables
+        })
     })
+
     const data = await response.json();
 
-    fs.writeFile("../data/data.json", JSON.stringify(data, null, 2), (err) => {
-        if (err) {
-            console.log(err);
-        } else {
-            console.log("File successfully written");
-        }
-    })
+    return data?.data?.tournament?.slug;
 }
-callApi();
+
+async function main() {
+    entrantsVariables.entrantsSlug = await getTournament();
+    await getEntrantsData();
+}
+
+main();
