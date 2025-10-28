@@ -196,5 +196,6 @@ h2 {
 }
 #playerList > *:hover,
 #playerList > *:focus {
-  box-shadow: inset 0 0 0 0.2em gold;
+  background-color: gold;
+  color: black;
 }
