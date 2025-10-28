@@ -3,8 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/stylesheet.css">
 </head>
 <body>
+    <nav class="hbox">
+        <div class="edgePadding"></div>
+        <div class="hbox">
+            <a href="../index.html" id="navLogo">Bracket Bets</a>
+            <a href="./tournament.html">Place Bets</a>
+            <div></div>
+            <div></div>
+            <a href="">Login</a>
+        </div>
+        <div class="edgePadding"></div>
+    </nav>
+    <div id="overlay" onclick="handleOverlayClick(event)">
+        <div class="overlay-content">
+            <button id="closeOverlay" onclick="closeOverlay()">×</button>
+            <input type="text" id="searchInput" placeholder="Search names..." />
+            <div id="playerList">
+                <button></button>
+            </div>
+        </div>
+    </div>
+    <section class="hbox">
+        <div class="edgePadding"></div>
+        <div class="vbox">
+            <div style="padding-top: 150px; text-align: center;" class="edgePadding">
+                <h1>Tournament</h1>
+                <h3 id="tournamentName"></h3>
+                <h4 id="eventName"></h4>
+            </div>
+            <div id="tournamentBody">
+                
+            </div>
+        </div>
+        <div class="edgePadding"></div>
+    </section>
+
     <script src="../../scripts/fetchData.js" defer></script>
 </body>
 </html>
