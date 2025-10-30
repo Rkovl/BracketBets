@@ -54,13 +54,7 @@ const dataLoaded = () => {
     playersArray.forEach(player => {
         playerList.innerHTML += `<button>${player.name}</button>`
     });
-    let loop;
-    if(playersArray.length > 100){
-        loop = 16;
-    }
-    else{
-        loop = 8;
-    }
+    let loop = playersArray.length < 8 ? playersArray.length : 8;
     let innerHTMLString = "";
     for (let i = -1; i < loop-1; i++) {
       const group = bracketMath(i);           
