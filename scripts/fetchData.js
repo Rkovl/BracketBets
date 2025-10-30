@@ -22,6 +22,30 @@ fetch("../../data/data.json")
     // });
 });
 
+function bracketMath(n){
+  return Math.floor(Math.log2(n + 1)) + 1;
+}
+
+const namingScheme = {
+  0: "First Place!",
+  1: "Second Place!",
+  2: "Third Place!",
+  3: "Fourth Place!",
+  4: "5th-8th",
+  5: "5th-8th",
+  6: "5th-8th",
+  7: "5th-8th",
+  8: "9th-16th",
+  9: "9th-16th",
+  10: "9th-16th",
+  11: "9th-16th",
+  12: "9th-16th",
+  13: "9th-16th",
+  14: "9th-16th",
+  15: "9th-16th"
+};
+
+
 const dataLoaded = () => {
     document.getElementById("tournamentName").innerHTML = tournamentName;
     document.getElementById("eventName").innerHTML = eventName;
@@ -37,15 +61,35 @@ const dataLoaded = () => {
     else{
         loop = 8;
     }
-    for (let i = 0; i < loop; i++) {
-        tourBody.innerHTML += `<button onclick="openOverlay()">open</button>`;
-        
+    let innerHTMLString = "";
+    for (let i = -1; i < loop-1; i++) {
+      const group = bracketMath(i);           
+      const nextGroup = bracketMath(i + 1);   
+      console.log(`i: ${i+1}, group: ${group}, nextGroup: ${nextGroup}`);
+
+      if (bracketMath(i - 1) !== group) {
+        innerHTMLString += `<div class="hbox">`;
+      }
+
+
+      innerHTMLString += `<button id='buttonPlace${i+1}' onclick="openOverlay(event)">${namingScheme[i+1]}</button>`;
+
+
+      if (nextGroup !== group) {
+        innerHTMLString += `</div>`;
+      }
+      
+      if(i == -1 || i==0 || i == 2 || i == 6 || i == 14){
+        innerHTMLString += `<div class="edgePadding"></div>`;
+      }
     }
+    tourBody.innerHTML += innerHTMLString;
 }
 
-function openOverlay() {
+function openOverlay(event) {
   document.getElementById("overlay").style.display = "flex";
-
+  console.log(event);
+  
 }
 
 function closeOverlay() {
