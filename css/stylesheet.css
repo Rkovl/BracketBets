@@ -144,19 +144,27 @@ nav a:hover:not(#navLogo){
 
 }
 
-h2 {
+#tagLine{
   color: white;
   font-family: 'Open Sans', sans-serif;
   text-align: center;
-  font-size: 2em;
+  font-size: 2.5em;
+  font-weight: 800;
+  letter-spacing: 3px;
+  width: 500px;
+  margin: auto;
   text-shadow:
     -1px -1px 3px black,
      1px -1px 3px black,
     -1px  1px 3px black,
      1px  1px 3px black;
-  text-decoration: underline;
+  /* text-decoration: underline; */
 
 }
+/* 
+#tagLine span{
+  text-decoration: double underline;
+} */
 
 #tutorialSec{
   min-height: 150vh;
