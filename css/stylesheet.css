@@ -70,9 +70,28 @@ nav{
   left: 0;
   width: 100%;
   z-index: 100;
-  height: 75px;
+  height: 80px;
   /* background-color: rgb(255, 255, 255); */
   background-color: rgb(5, 155, 5);
+}
+
+#navContainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+}
+
+#navItemsRight{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#navLogo{
+  font-family: "Diskoteque";
+  font-size: 2em;
+  font-weight: 100;
 }
 
 nav a{
@@ -81,11 +100,17 @@ nav a{
   align-items: center;
   text-align: center;
   text-decoration: none;
-  transition: all 0.5s ease;
+  transition: all 0.3s ease;
   font-weight: 600;
   /* color: rgb(5, 155, 5); */
   color: white;
   text-transform: uppercase;
+}
+nav a:not(#navLogo){
+  height: 50px;
+  width: 150px;
+  /* border: 2px solid white; */
+  border-radius: 10px;
 }
 
 nav a:hover:not(#navLogo){
@@ -95,12 +120,6 @@ nav a:hover:not(#navLogo){
   background-color: white;
 }
 
-#navLogo{
-  font-family: "Diskoteque";
-  flex: 2;
-  font-size: 2em;
-  font-weight: 100;
-}
 
 #navLogo:hover{
   border-bottom: 5px solid gold;
