@@ -58,7 +58,7 @@ const dataLoaded = () => {
       }
 
 
-      innerHTMLString += `<button id='buttonPlace${i+1}' onclick="openOverlay(event)">${namingScheme[i+1]}</button>`;
+      innerHTMLString += `<input id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="${namingScheme[i+1]}"></input>`;
 
 
       if (nextGroup !== group) {
