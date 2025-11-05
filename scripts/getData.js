@@ -81,6 +81,7 @@ async function getEntrantsData() {
                 tournamentId: tournament?.id,
                 endAt: tournament?.endAt,
                 eventId: event?.id,
+                eventName: event?.name
             };
         }
 

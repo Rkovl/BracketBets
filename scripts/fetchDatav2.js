@@ -8,7 +8,7 @@ fetch("../../data/data.json")
 
     //console.log(data.data.tournament.events[0].entrants.nodes);
     tournamentName = data.tournament.tournamentName;
-    eventName = data.tournament.tournamentName;
+    eventName = data.tournament.eventName;
     playersArray = data.entrants;
     playersArray.forEach(element => {
        console.log("Name: "+element.name+" Placement: "+element.standing.placement);
