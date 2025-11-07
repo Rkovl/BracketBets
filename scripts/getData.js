@@ -19,7 +19,7 @@ const queries = {
               id
               name
               entrants(query: { perPage: 512, page: $page}) {
-                nodes {
+                nodes{
                   id
                   name
                   standing {
@@ -73,7 +73,7 @@ async function getEntrantsData() {
         const data = await response.json();
         const tournament = data.data?.tournament;
         const event = tournament?.events?.[0];
-        const entrants = event?.entrants?.nodes;
+        let entrants = event?.entrants?.nodes;
 
         if (currentPage === 1) {
             tournamentInfo = {
@@ -86,6 +86,7 @@ async function getEntrantsData() {
         }
 
         console.log(`Received ${entrants.length} entrants`);
+        entrants = filterTop16(entrants);
         allEntrants.push(...entrants);
 
         if (entrants.length < 512) {
@@ -102,7 +103,7 @@ async function getEntrantsData() {
 
     fs.writeFile(OUTPUT_FILE, JSON.stringify(outputData, null, 2), (err) => {
         if (err) console.log(err);
-        else console.log(`File successfully written`);
+        else console.log(`File successfully written with ${allEntrants.length} entrants`);
     });
 }
 
@@ -120,6 +121,10 @@ async function getTournament() {
     const data = await response.json();
 
     return data?.data?.tournament?.slug;
+}
+
+function filterTop16(entrants) {
+    return entrants.filter(entrant => entrant.standing?.placement <= 16)
 }
 
 async function main() {
