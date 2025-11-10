@@ -1,4 +1,5 @@
 const fs = require('fs');
+const cd = require("./customDate.js");
 
 const API_URL = "https://api.start.gg/gql/alpha";
 const OUTPUT_FILE = "../data/data.json";
@@ -81,7 +82,8 @@ async function getEntrantsData() {
                 tournamentId: tournament?.id,
                 endAt: tournament?.endAt,
                 eventId: event?.id,
-                eventName: event?.name
+                eventName: event?.name,
+                dateRetrieved: cd.getCurrentDate(),
             };
         }
 
