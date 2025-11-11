@@ -13,15 +13,11 @@ class CustomDate {
 
     }
 
-    static compareDate(date) {
+    static compareDateToToday(date) {
         const today = this.getCurrentDate();
         return today === date;
     }
 
-    static writeDate(date, file) {
-        fs.readFile(file, "utf8", (err, data) => {
-        })
-    }
 }
 
 module.exports = CustomDate;

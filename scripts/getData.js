@@ -31,12 +31,22 @@ const queries = {
             }
           }
         }`,
-    tournament: `
-        query EntrantsByVideogameInTournament($tournamentSlug: String) {
-          tournament(slug: $tournamentSlug) {
-            id
-            slug
-            endAt
+    tournaments: `
+        query CompletedTournaments($page: Int!, $perPage: Int!) {
+            tournaments(query: {
+            perPage: $perPage,
+            page: $page,
+            filter: {
+              past: true
+            }
+            }) {
+            nodes {
+              slug
+            }
+            pageInfo {
+              page
+              totalPages
+            }
           }
         }`
 };
@@ -53,7 +63,7 @@ const tournamentVariables = {
  * Queries the start.gg API, and writes the results to the output file
  * @returns {Promise<void>}
  */
-async function getEntrantsData() {
+async function writeEntrantsData() {
     let allEntrants = [];
     let tournamentInfo = null;
     let currentPage = 1;
@@ -109,29 +119,63 @@ async function getEntrantsData() {
     });
 }
 
-
-async function getTournament() {
-    const response = await fetch(API_URL, {
-        method: 'POST',
-        headers,
-        body: JSON.stringify({
-            query: queries.tournament,
-            variables: tournamentVariables
-        })
-    })
-
-    const data = await response.json();
-
-    return data?.data?.tournament?.slug;
-}
-
 function filterTop16(entrants) {
     return entrants.filter(entrant => entrant.standing?.placement <= 16)
 }
 
-async function main() {
-    entrantsVariables.entrantsSlug = await getTournament();
-    await getEntrantsData();
+function ifNewDay() {
+    fs.readFile(OUTPUT_FILE, (err, data) => {
+        const time = data.tournament?.dateRetrieved;
+        if(cd.compareDateToToday(time)) {
+            console.log("yes")
+        } else {
+            console.log("no")
+        }
+    })
 }
 
-main();
+async function getNewTournament() {
+    let tournaments = [];
+    let currentPage = 1;
+    let perPage = 128;
+    let pageLimit = 15;
+    let hasMorePages = true;
+
+    while(hasMorePages && currentPage <= pageLimit) {
+        console.log(`Fetching page #${currentPage} of tournaments`);
+
+        const response = await fetch(API_URL, {
+            method: 'POST',
+            headers,
+            body: JSON.stringify({
+                query: queries.tournaments,
+                variables: {page: currentPage, perPage}
+            })
+        });
+
+        const json = await response.json();
+
+        if (!json.data || !json.data.tournaments) {
+            console.warn("No tournaments found or reached end of pages:", JSON.stringify(json.errors || json, null, 2));
+            break;
+        }
+
+        tournaments.push(...json.data.tournaments.nodes);
+
+        const {page, totalPages} = json.data.tournaments.pageInfo;
+        hasMorePages = page < totalPages;
+        currentPage++;
+    }
+
+    const randomSlug = tournaments[Math.floor(Math.random() * tournaments.length)];
+    console.log(randomSlug);
+}
+
+// async function main() {
+//     entrantsVariables.entrantsSlug = await getTournament();
+//     await writeEntrantsData();
+// }
+//
+// main();
+
+getNewTournament();
