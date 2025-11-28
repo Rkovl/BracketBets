@@ -7,6 +7,8 @@
     <link rel="preload" href="../public/fonts/Diskoteque.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
+    <div id="backround">
+    </div>
     <nav class="hbox">
         <div class="edgePadding"></div>
         <div id="navContainer">
@@ -30,18 +32,35 @@
     <section class="hbox">
         <div class="edgePadding"></div>
         <div class="vbox">
-            <div style="padding-top: 150px; text-align: center;" class="edgePadding">
-                <h1>Tournament</h1>
+            <div id="eventDisplay">
+                <h1>Make Your Prediction</h1>
+                <h2>Tournament Name Here</h2>
                 <h3 id="tournamentName"></h3>
-                <h4 id="eventName"></h4>
             </div>
             <form id="tournamentBody" class="vbox">
-                
+                <div>
+                    <h2>TOP 4 PREDICTIONS</h2>
+                    <div class="inputGrid">
+
+                    </div>
+                </div>
+                <div>
+                    <h2>REMAINING TOP 8</h2>
+                    <div class="inputGrid"></div>
+                </div>
+                <button id="submitButton" type="submit">SUBMIT PREDICTION</button>
             </form>
         </div>
         <div class="edgePadding"></div>
     </section>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+    $(window).scroll(function() {
+      const scrollPercent = $(window).scrollTop() / ($(document).height() - $(window).height());
+      const rotation = scrollPercent * -180;
+      $('#backround').css('--rotation', `${rotation}deg`);
+    });
+    </script>
     <script src="../../scripts/fetchData.js" defer></script>
 </body>
 </html>

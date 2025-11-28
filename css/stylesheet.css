@@ -1,3 +1,20 @@
+:root {
+  --green: rgb(5, 155, 5);
+  --gold: gold;
+
+  --warmgold:#FFC107;
+  --warmwhite:#E8E8E8;
+  --warmgreen:rgb(34, 139, 34);
+
+  --mutedgold: #C9A961;
+  --mutedwhite: #FAFAF8;
+  --mutedgreen: rgb(60, 130, 60);
+
+  --richgold:#DAA520;
+  --richwhite:#FFFEF7;
+  --richgreen:rgb(41, 120, 41);
+}
+
 @font-face {
     font-family: 'Diskoteque';
     src: url('../public/fonts/Diskoteque.woff2') format('woff2');
@@ -5,10 +22,19 @@
     font-style: normal;
     font-display: swap;
 }
+@font-face {
+  src: url("https://www.axis-praxis.org/fonts/webfonts/MetaVariableDemo-Set.woff2")
+    format("woff2");
+  font-family: "Meta";
+  font-style: normal;
+  font-weight: normal;
+}
+@font-face{font-family:'Zeitung Pro Regular'; src:url('/fonts/webfonts/ZeitungProBeta.woff2');}
 *{
-  font-family: 'Open Sans', sans-serif;
+  font-family: 'Meta', sans-serif;
   overscroll-behavior: none;
 }
+
 /* Page Layout */
 body{
   margin: 0;
@@ -18,6 +44,22 @@ body{
         #f5f5f5 30%,
         #e8f5e8 60%,
         #d4edda 100%);
+}
+
+#backround{
+      position: fixed;
+      overflow-x: hidden;
+      top: -100%;
+      left: -100%;
+      width: 300%;
+      height: 300%;
+      z-index: -1;
+      margin: 0;
+      padding: 0;
+      min-height: 300vh;
+      background: linear-gradient(165deg, var(--warmgold) 50%, var(--richwhite) 50%);
+      transform: rotate(var(--rotation, 0deg));
+      transition: transform 0.1s ease-out;
 }
 
 .vbox{
@@ -236,13 +278,20 @@ nav a:hover:not(#navLogo){
   margin-top: 100px; 
   text-align: center;
   flex: 0.25;
-  border: solid 5px gold;
-  background: linear-gradient(175deg, #3ba83b 0%, #0d3d0d 100%);
-
+  /* border: solid 5px gold;
+  background: linear-gradient(175deg, #3ba83b 0%, #0d3d0d 100%); */
   color: white;
   border-radius: 50px;
-
+  text-shadow:
+    -1px -1px 1px black,
+     1px -1px 1px black,
+    -1px  1px 1px black,
+     1px  1px 1px black;
+  font-size: 2em;
+  /* background: linear-gradient(155deg, white 30%, gold 30%, gold 45%, white 45%); */
+  
 }
+
 
 input{
   height: 4em;
@@ -267,10 +316,11 @@ input{
 
 #submitButton{
   height: 4em;
-  width: 6em;
+  min-width: 6em;
+  padding: 10px 20px;
   font-size: 1.5em;
   background-color: gold;
   border: none;
-  border-radius: 10px;
+  border-radius: 20px;
   transition: all 0.4s ease;
 }

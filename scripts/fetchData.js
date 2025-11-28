@@ -1,5 +1,5 @@
 let tournamentName = null;
-let eventName = null;
+
 let playersArray = null;
 
 fetch("../../data/data.json")
@@ -27,10 +27,10 @@ function bracketMath(n){
 }
 
 const namingScheme = {
-  0: "First Place!",
-  1: "Second Place!",
-  2: "Third Place!",
-  3: "Fourth Place!",
+  0: "1st Place",
+  1: "2nd Place",
+  2: "3rd Place",
+  3: "4th Place",
   4: "5th-8th",
   5: "5th-8th",
   6: "5th-8th",
@@ -40,36 +40,26 @@ const namingScheme = {
 
 const dataLoaded = () => {
     document.getElementById("tournamentName").innerHTML = tournamentName;
-    document.getElementById("eventName").innerHTML = eventName;
     let tourBody = document.getElementById("tournamentBody")
     let playerList = document.getElementById("playerList");
     playersArray.forEach(player => {
         playerList.innerHTML += `<button>${player.name}</button>`
     });
     let loop = playersArray.length < 8 ? playersArray.length : 8;
-    let innerHTMLString = "";
-    for (let i = -1; i < loop-1; i++) {
-      const group = bracketMath(i);           
-      const nextGroup = bracketMath(i + 1);   
-      console.log(`i: ${i+1}, group: ${group}, nextGroup: ${nextGroup}`);
-
-      if (bracketMath(i - 1) !== group) {
-        innerHTMLString += `<div class="hbox">`;
+    let inputGrid = document.getElementsByClassName("inputGrid");
+    for (let i = 0; i < loop; i++) {
+      let innerHTMLString = "";
+      innerHTMLString += `<div class="inputContainer">
+      <h3>${namingScheme[i]}</h3>
+      <input id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="Search player name..."></input>
+      </div>`;
+      if (i<4) { 
+        inputGrid[0].innerHTML += innerHTMLString;
       }
-
-
-      innerHTMLString += `<input id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="${namingScheme[i+1]}"></input>`;
-
-
-      if (nextGroup !== group) {
-        innerHTMLString += `</div>`;
-      }
-      
-      if(i == -1 || i==0 || i == 2 || i == 6 || i == 14){
-        innerHTMLString += `<div class="edgePadding"></div>`;
+      else {
+        inputGrid[1].innerHTML += innerHTMLString;
       }
     }
-    tourBody.innerHTML += innerHTMLString;
 }
 
 function openOverlay(event) {
