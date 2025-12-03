@@ -1,6 +1,8 @@
 let tournamentName = null;
 let eventName = null;
-let playersArray = null;
+let playersArray = [];
+
+// $("#playerList").slideUp();
 
 fetch("../../data/data.json")
 .then(response => response.json())
@@ -43,12 +45,13 @@ const dataLoaded = () => {
     let playerList = document.getElementById("playerList");
     let loop = playersArray.length < 8 ? playersArray.length : 8;
     let inputGrid = document.getElementsByClassName("inputGrid");
+    
 
     for (let i = 0; i < loop; i++) {
       let innerHTMLString = "";
-      innerHTMLString += `<div class="inputContainer">
-      <h3>${namingScheme[i]}</h3>
-      <input id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="Search player name..."></input>
+      innerHTMLString += `<div class="inputContainer col-12 col-md-6">
+      <h3 class="fw-semibold">${namingScheme[i]}</h3>
+      <button id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="Search player name...">Search player name...</button>
       </div>`;
       if (i<4) { 
         inputGrid[0].innerHTML += innerHTMLString;
@@ -58,18 +61,23 @@ const dataLoaded = () => {
       }
     }
 
-    let inputContainers = document.getElementsByClassName("inputContainer");
+    // let inputContainers = document.getElementsByClassName("inputContainer");
     playersArray.forEach(player => {
-        // playerList.innerHTML += `<button>${player.name}</button>`
-        inputContainers.forEach(container => {
-          container.innerHTML += `<button>${player.name}</button>`
-        })
+        playerList.innerHTML += `<button onclick="selectPlayer('${player.name}')" class="playerButton">${player.name}</button>`
+        // inputContainers.forEach(container => {
+        //   container.innerHTML += `<button>${player.name}</button>`
+        // })
     });
+    
+    
 }
+
+let activePlacementButton = null;
 
 function openOverlay(event) {
   document.getElementById("overlay").style.display = "flex";
   console.log(event);
+  activePlacementButton = event.target;
   
 }
 
@@ -84,3 +92,46 @@ function handleOverlayClick(event) {
     closeOverlay()
   }
 }
+
+function selectPlayer(playerName) {
+  if (activePlacementButton) {
+    activePlacementButton.innerText = playerName;
+    console.log("#"+activePlacementButton.id);
+    $("#"+activePlacementButton.id).css({
+      background: "#FFB800",
+      color: "black",
+      border: "solid 2px #facf62ff"
+    });
+  }
+}
+
+function positionSearchBox(target) {
+  const offset = target.offset();
+  const height = target.outerHeight();
+ 
+  
+  $("#playerList").css({
+    position: 'absolute',
+    top: offset.top + height + 'px',
+    left: offset.left + 'px'
+  });
+
+}
+
+$(document).on('input', '#searchInput', event => {
+  const searchTerm = event.target.value.toLowerCase();
+  const playerList = document.getElementById("playerList");
+  playerList.innerHTML = "";
+  playersArray.forEach(player => {
+    if (player.name.toLowerCase().includes(searchTerm)) {
+      playerList.innerHTML += `<button onclick="selectPlayer('${player.name}')" class="playerButton">${player.name}</button>`;
+    }
+  });
+})
+// .on('mouseover', '.placementSearch', event => {
+//   positionSearchBox($(event.target));
+//   $("#playerList").slideDown();
+// })
+// .on('mouseleave', '#playerList', event => {
+//   $("#playerList").slideUp();
+// });
