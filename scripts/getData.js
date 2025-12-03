@@ -63,7 +63,7 @@ const tournamentVariables = {
  * Queries the start.gg API, and writes the results to the output file
  * @returns {Promise<void>}
  */
-async function writeEntrantsData() {
+async function writeEntrantsData(tournamentSlug) {
     let allEntrants = [];
     let tournamentInfo = null;
     let currentPage = 1;
@@ -77,7 +77,7 @@ async function writeEntrantsData() {
             headers,
             body: JSON.stringify({
                 query: queries.entrants,
-                variables: { ...entrantsVariables, page: currentPage }
+                variables: { ...tournamentSlug, page: currentPage }
             })
         });
 
@@ -126,11 +126,7 @@ function filterTop16(entrants) {
 function ifNewDay() {
     fs.readFile(OUTPUT_FILE, (err, data) => {
         const time = data.tournament?.dateRetrieved;
-        if(cd.compareDateToToday(time)) {
-            console.log("yes")
-        } else {
-            console.log("no")
-        }
+        return !cd.compareDateToToday(time);
     })
 }
 
@@ -177,5 +173,4 @@ async function getNewTournament() {
 // }
 //
 // main();
-
 getNewTournament();
