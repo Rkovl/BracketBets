@@ -22,6 +22,8 @@
   --nsdark: #253a27;
   --nswhite: #E8E8E8;
   --nsred: #FF4757;
+
+  --googleisass: #42402c;
 }
 
 @font-face {
@@ -68,7 +70,7 @@ body{
       padding: 0;
       min-height: 300vh;
       /* background: linear-gradient(165deg, var(--richwhite2) 50%, var(--richwhite) 50%); */
-      background: linear-gradient(165deg, var(--mutedgold) 50%, var(--richgold) 50%);
+      background: linear-gradient(165deg, var(--googleisass) 50%, var(--richgold) 50%);
 
       transform: rotate(var(--rotation, 0deg));
       transition: transform 0.1s ease-out;
@@ -275,8 +277,8 @@ nav a:hover:not(#navLogo){
   background-color: white;
   border-bottom: 1px solid gold;
   width: 100%;
-  height: 35px;
-  margin-top: 15px;
+  height: 4em;
+  
   transition: all 0.5s ease;
  
 }
@@ -339,6 +341,7 @@ input{
   justify-content: space-between;
   align-items: center;
   text-align: center;
+  
 }
 
 .inputGrid{
@@ -357,4 +360,11 @@ input{
   border: none;
   border-radius: 20px;
   transition: all 0.4s ease;
+}
+
+.placementSearch{
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+  height: 3em;
 }
