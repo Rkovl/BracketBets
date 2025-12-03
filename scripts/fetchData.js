@@ -1,6 +1,7 @@
 let tournamentName = null;
 let eventName = null;
 let playersArray = [];
+let playerDictionary = {};
 
 // $("#playerList").slideUp();
 
@@ -12,14 +13,9 @@ fetch("../../data/data.json")
     eventName = data.tournament.eventName;
 
     playersArray = data.entrants;
-
+    console.log(playersArray);
     dataLoaded();
     
-    // dataArray = data;
-    // data.forEach(element => {
-    //     console.log(element.data.tournament.name);
-        
-    // });
 });
 
 function bracketMath(n){
@@ -67,6 +63,7 @@ const dataLoaded = () => {
         // inputContainers.forEach(container => {
         //   container.innerHTML += `<button>${player.name}</button>`
         // })
+        playerDictionary[player.name] = player.standing.placement;
     });
     
     
@@ -76,17 +73,20 @@ let activePlacementButton = null;
 
 function openOverlay(event) {
   document.getElementById("overlay").style.display = "flex";
-  console.log(event);
   activePlacementButton = event.target;
   
 }
 
 function closeOverlay() {
   document.getElementById("overlay").style.display = "none";
+  $('#searchInput').val('');
+  playersArray.forEach(player => {
+        playerList.innerHTML += `<button onclick="selectPlayer('${player.name}')" class="playerButton">${player.name}</button>`
+    });
 }
 
 function handleOverlayClick(event) {
-  const content = document.querySelector(".overlay-content");
+  const content = document.querySelector(".overlayContent");
 
   if (!content.contains(event.target)) {
     closeOverlay()
@@ -95,8 +95,7 @@ function handleOverlayClick(event) {
 
 function selectPlayer(playerName) {
   if (activePlacementButton) {
-    activePlacementButton.innerText = playerName;
-    console.log("#"+activePlacementButton.id);
+    activePlacementButton.innerHTML = playerName;
     $("#"+activePlacementButton.id).css({
       background: "#FFB800",
       color: "black",
@@ -135,3 +134,50 @@ $(document).on('input', '#searchInput', event => {
 // .on('mouseleave', '#playerList', event => {
 //   $("#playerList").slideUp();
 // });
+
+
+$("#submitButton").click(() => {
+  let points = 0;
+  // console.log($(".placementSearch"));
+  for (let i = 0; i < $(".placementSearch").length; i++) {
+    let player = $(".placementSearch").eq(i);
+    let playerName = player.text();
+    console.log(playerName);
+    let actualPlacement = playerDictionary[playerName];
+    if(i <= 3){
+      if (actualPlacement === i + 1) {
+        points += 10;
+      } else if (Math.abs(actualPlacement - (i + 1)) <= 2) {
+        points += 5;
+      }
+    }
+    else {
+      if (actualPlacement >= 5 && actualPlacement <= 8) {
+        points += 10;
+      }
+    }
+  }
+  savePoints(points);
+});
+
+function savePoints(points) {
+  setCookie("tournamentPoints", points);
+  updatePointsDisplay();
+}
+
+function setCookie(name, value) {
+  document.cookie = `${name}=${value}; path=/`;
+}
+
+function updatePointsDisplay() {
+  const points = getCookie("tournamentPoints") || 0;
+  document.getElementById("pointsDisplay").innerText = `Total Points: ${points}`;
+}
+
+function getCookie(name) {
+  const value = `; ${document.cookie}`;
+  const parts = value.split(`; ${name}=`);
+  if (parts.length === 2) return parts.pop().split(';').shift();
+}
+
+updatePointsDisplay();
