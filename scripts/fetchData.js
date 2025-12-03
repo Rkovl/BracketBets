@@ -41,11 +41,9 @@ const dataLoaded = () => {
     document.getElementById("eventName").innerHTML = eventName;
     let tourBody = document.getElementById("tournamentBody")
     let playerList = document.getElementById("playerList");
-    playersArray.forEach(player => {
-        playerList.innerHTML += `<button>${player.name}</button>`
-    });
     let loop = playersArray.length < 8 ? playersArray.length : 8;
     let inputGrid = document.getElementsByClassName("inputGrid");
+
     for (let i = 0; i < loop; i++) {
       let innerHTMLString = "";
       innerHTMLString += `<div class="inputContainer">
@@ -59,6 +57,14 @@ const dataLoaded = () => {
         inputGrid[1].innerHTML += innerHTMLString;
       }
     }
+
+    let inputContainers = document.getElementsByClassName("inputContainer");
+    playersArray.forEach(player => {
+        // playerList.innerHTML += `<button>${player.name}</button>`
+        inputContainers.forEach(container => {
+          container.innerHTML += `<button>${player.name}</button>`
+        })
+    });
 }
 
 function openOverlay(event) {

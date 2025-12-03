@@ -5,15 +5,37 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bracket Bets</title>
     <link rel="icon" href="./images/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="../css/stylesheet.css">
     <link rel="preload" href="../public/fonts/Diskoteque.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 <body>
     <div id="backroundVideo">
         <video src="./media/Evo 2023_ Street Fighter 6 Finals Intro - .mp4#t=10" autoplay loop muted></video>
         <div id="videoOverlay"></div>
     </div>
-    <nav class="hbox">
+    <main class="d-flex min-vh-100 flex-column">
+        <header class="bg-dark pt-2 pb-2">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-6">
+                        <a class="text-white" href="./index.html" id="navLogo">Bracket Bets</a>
+                    </div>
+                    <div class="col-6 row justify-content-end align-items-center ">
+                        <a class="m-2 col-5 col-lg-3 btn btn-outline-warning" href="./pages/tournament.html">Play The Daily</a>
+                        <a class="m-2 col-5 col-lg-3 btn btn-outline-warning" href="">How To Play</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="flex-grow-1  align-content-center">
+            <h1 id="mainTitle" class="titleText p-5">Bracket Bets</h1>
+            <h2 id="tagLine"><span>Predict.</span> <span>Compete.</span> <span>Conquer.</span></h2>
+        </div>
+    </main>
+
+    <!-- <nav class="hbox">
         <div class="edgePadding"></div>
         <div id="navContainer">
             <a href="./index.html" id="navLogo">Bracket Bets</a>
@@ -34,14 +56,8 @@
             </div>
             <div class="edgePadding"></div>
         </section>
-        <!-- <section id="tutorialSec" class="hbox">
-            <div class="edgePadding"></div>
-            <div class="vbox"></div>
-            <div class="edgePadding"></div>
-        </section> -->
-        <!-- <section>
-            <footer></footer>
-        </section> -->
-    </div> 
+    </div>  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
 </body>
 </html>
