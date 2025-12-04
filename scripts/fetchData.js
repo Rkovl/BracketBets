@@ -188,6 +188,8 @@ $("#submitButton").click(() => {
     }
   }
   savePoints(points);
+  $("#currentWinnings").text(`${points}`);
+  $(".dailyOverlay").css("display", "flex");
   didDaily();
   $('#submitButton').prop('disabled', true);
 });
@@ -215,7 +217,7 @@ function getCookie(name) {
 updatePointsDisplay();
 
 function didDaily(){
-  setCookie("didDaily", "true");
+  setCookie("didDaily", "1");
   setCookie("dailyDate", new Date().toDateString());
 }
 
@@ -237,7 +239,8 @@ function hasDoneDailyToday() {
 }
 
 if (!hasDoneDailyToday()) {
-  setCookie("didDaily", "false");
+  setCookie("didDaily", "");
 } else {
   $('#submitButton').prop('disabled', true);
+  $(".dailyOverlay").css("display", "flex");
 }

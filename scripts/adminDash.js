@@ -125,3 +125,7 @@ function getCookie(name) {
 }
 
 updatePointsDisplay();
+
+function resetDaily(){
+    setCookie("didDaily", "");
+}

@@ -265,6 +265,27 @@ nav a:hover:not(#navLogo){
   padding: 0px;
 }
 
+.dailyOverlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.dailyDisplay{
+  background: white;
+  padding: 20px;
+  padding-top: 35px;
+  border-radius: 8px;
+  width: 400px;
+  max-height: 60vh;
+  overflow-y: scroll;
+  position: relative;
+}
+
 #searchInput {
   width: 100%;
   height: 25px;
