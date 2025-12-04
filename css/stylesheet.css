@@ -326,11 +326,11 @@ nav a:hover:not(#navLogo){
 }
 
 
-input{
+/* input{
   height: 4em;
   width: 100%;
-  /* width: 26em; */
-}
+  /* width: 26em; 
+} */
 
 #tournamentBody{
   gap: 20px;

@@ -171,7 +171,7 @@ function setCookie(name, value) {
 
 function updatePointsDisplay() {
   const points = getCookie("tournamentPoints") || 0;
-  document.getElementById("pointsDisplay").innerText = `Total Points: ${points}`;
+  document.getElementById("pointsDisplay").innerText = `Points: ${points}`;
 }
 
 function getCookie(name) {
