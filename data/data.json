@@ -1,123 +1,123 @@
 {
+  "dateRetrieved": "12/3/2025",
   "tournament": {
-    "tournamentName": "Fight Night #151 (Las Vegas, NV)",
-    "tournamentId": 855455,
-    "endAt": 1764133200,
-    "eventId": 1511041,
-    "eventName": "Super Smash Bros. Ultimate",
-    "dateRetrieved": "12/3/2025"
+    "tournamentName": "Lag Strive League S3 - Fecha 4 (LCQ)",
+    "tournamentId": 836769,
+    "endAt": 1764466200,
+    "eventId": 1474669,
+    "eventName": "Torneo Clasificatorio / LCQ"
   },
   "entrants": [
     {
-      "id": 21969268,
-      "name": "Virtual Smash",
+      "id": 21993167,
+      "name": "WG | Whisp",
       "standing": {
-        "placement": 13
+        "placement": 5
       }
     },
     {
-      "id": 21969135,
-      "name": "Capitancito",
-      "standing": {
-        "placement": 1
-      }
-    },
-    {
-      "id": 21969122,
-      "name": "TwinBladez",
-      "standing": {
-        "placement": 7
-      }
-    },
-    {
-      "id": 21969067,
-      "name": "InsertName9001",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21969033,
-      "name": "PMA | Piranha Will",
-      "standing": {
-        "placement": 7
-      }
-    },
-    {
-      "id": 21969014,
-      "name": "A-Lex",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21968991,
-      "name": "ven",
-      "standing": {
-        "placement": 2
-      }
-    },
-    {
-      "id": 21968932,
-      "name": "Mr.UpAir",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21968914,
-      "name": "LVL UP | SirBucket",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21968905,
-      "name": "Mishunz",
+      "id": 21986689,
+      "name": "INK | linkealo",
       "standing": {
         "placement": 4
       }
     },
     {
-      "id": 21968904,
-      "name": "EGG | Big MiKe",
+      "id": 21994542,
+      "name": "GRP | ALT8 | Hamsterdie",
+      "standing": {
+        "placement": 7
+      }
+    },
+    {
+      "id": 21992742,
+      "name": "INK | smol",
+      "standing": {
+        "placement": 2
+      }
+    },
+    {
+      "id": 21981712,
+      "name": "BBC | BooShy",
+      "standing": {
+        "placement": 1
+      }
+    },
+    {
+      "id": 21979320,
+      "name": "Darkii",
+      "standing": {
+        "placement": 5
+      }
+    },
+    {
+      "id": 21988215,
+      "name": "ALT8 | Kyrura",
       "standing": {
         "placement": 9
       }
     },
     {
-      "id": 21968646,
-      "name": "SAGE MODE | TOMATTOSMASH",
+      "id": 21972445,
+      "name": "ZLG | Jubilado Armado",
       "standing": {
-        "placement": 9
+        "placement": 7
       }
     },
     {
-      "id": 21968535,
-      "name": "sera",
+      "id": 21961135,
+      "name": "IW | chupamafabla",
+      "standing": {
+        "placement": 3
+      }
+    },
+    {
+      "id": 21993183,
+      "name": "VAL | Goldyr",
       "standing": {
         "placement": 13
       }
     },
     {
-      "id": 21968216,
-      "name": "Noki",
+      "id": 21993165,
+      "name": "behoimi",
       "standing": {
-        "placement": 5
+        "placement": 9
       }
     },
     {
-      "id": 21968005,
-      "name": "Guti",
+      "id": 21994948,
+      "name": "Reisakuma",
       "standing": {
-        "placement": 5
+        "placement": 9
       }
     },
     {
-      "id": 21967711,
-      "name": "Juice",
+      "id": 21994836,
+      "name": "GGA | Order Kyo",
       "standing": {
-        "placement": 3
+        "placement": 13
+      }
+    },
+    {
+      "id": 21964500,
+      "name": "TioBruno",
+      "standing": {
+        "placement": 9
+      }
+    },
+    {
+      "id": 21989636,
+      "name": "X7 | Remy",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 21981884,
+      "name": "GGA | Draxzorg",
+      "standing": {
+        "placement": 13
       }
     }
   ]
