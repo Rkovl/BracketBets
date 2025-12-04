@@ -188,6 +188,8 @@ $("#submitButton").click(() => {
     }
   }
   savePoints(points);
+  didDaily();
+  $('#submitButton').prop('disabled', true);
 });
 
 function savePoints(points) {
@@ -214,4 +216,28 @@ updatePointsDisplay();
 
 function didDaily(){
   setCookie("didDaily", "true");
+  setCookie("dailyDate", new Date().toDateString());
+}
+
+function isSameDay(date1, date2) {
+  return date1.getFullYear() === date2.getFullYear() &&
+         date1.getMonth() === date2.getMonth() &&
+         date1.getDate() === date2.getDate();
+}
+
+function hasDoneDailyToday() {
+  const didDaily = getCookie("didDaily");
+  const dailyDate = getCookie("dailyDate");
+  if (didDaily && dailyDate) {
+    const lastDate = new Date(dailyDate);
+    const today = new Date();
+    return isSameDay(lastDate, today);
+  }
+  return false;
+}
+
+if (!hasDoneDailyToday()) {
+  setCookie("didDaily", "false");
+} else {
+  $('#submitButton').prop('disabled', true);
 }
