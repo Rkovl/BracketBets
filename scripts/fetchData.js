@@ -101,21 +101,22 @@ function selectPlayer(playerName) {
       color: "black",
       border: "solid 2px #facf62ff"
     });
+    closeOverlay();
   }
 }
 
-function positionSearchBox(target) {
-  const offset = target.offset();
-  const height = target.outerHeight();
+// function positionSearchBox(target) {
+//   const offset = target.offset();
+//   const height = target.outerHeight();
  
   
-  $("#playerList").css({
-    position: 'absolute',
-    top: offset.top + height + 'px',
-    left: offset.left + 'px'
-  });
+//   $("#playerList").css({
+//     position: 'absolute',
+//     top: offset.top + height + 'px',
+//     left: offset.left + 'px'
+//   });
 
-}
+// }
 
 $(document).on('input', '#searchInput', event => {
   const searchTerm = event.target.value.toLowerCase();
@@ -147,13 +148,42 @@ $("#submitButton").click(() => {
     if(i <= 3){
       if (actualPlacement === i + 1) {
         points += 10;
+        player.css({
+          background: "#4CAF50",
+          color: "white",
+          border: "solid 2px #81C784"
+        });
       } else if (Math.abs(actualPlacement - (i + 1)) <= 2) {
         points += 5;
+        player.css({
+          background: "#a5af4cff",
+          color: "white",
+          border: "solid 2px #c6c781ff"
+        });
+      }
+      else{
+        player.css({
+          background: "#af4c4cff",
+          color: "white",
+          border: "solid 2px #c78181ff"
+        });
       }
     }
     else {
       if (actualPlacement >= 5 && actualPlacement <= 8) {
         points += 10;
+        player.css({
+          background: "#4CAF50",
+          color: "white",
+          border: "solid 2px #81C784"
+        });
+      }
+      else{
+        player.css({
+          background: "#af4c4cff",
+          color: "white",
+          border: "solid 2px #c78181ff"
+        });
       }
     }
   }
