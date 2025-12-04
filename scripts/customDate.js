@@ -8,11 +8,6 @@ class CustomDate {
         return new Date().toLocaleDateString("en-US", {timeZone: "America/Los_Angeles"});
     }
 
-    static addDate() {
-        const date = this.getCurrentDate();
-
-    }
-
     static compareDateToToday(date) {
         const today = this.getCurrentDate();
         return today === date;

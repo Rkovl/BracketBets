@@ -1,121 +1,121 @@
 {
+  "dateRetrieved": "12/3/2025",
   "tournament": {
-    "tournamentName": "Theodasium 2025 SSBU",
-    "tournamentId": 778561,
-    "endAt": 1760889600,
-    "eventId": 1356502,
-    "eventName": "Theodasium ssbu 1v1",
-    "dateRetrieved": "11/10/2025"
+    "tournamentName": "Lag Strive League S3 - Fecha 4 (LCQ)",
+    "tournamentId": 836769,
+    "endAt": 1764466200,
+    "eventId": 1474669,
+    "eventName": "Torneo Clasificatorio / LCQ"
   },
   "entrants": [
     {
-      "id": 21549244,
-      "name": "Aness",
+      "id": 21993167,
+      "name": "WG | Whisp",
       "standing": {
-        "placement": 7
+        "placement": 5
       }
     },
     {
-      "id": 21549239,
-      "name": "ARK | Rulta",
+      "id": 21986689,
+      "name": "INK | linkealo",
       "standing": {
         "placement": 4
       }
     },
     {
-      "id": 21549236,
-      "name": "Owned | Elias",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21549234,
-      "name": "NEP ECR | cherryo",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21549230,
-      "name": "BMS | crêpe salée",
-      "standing": {
-        "placement": 1
-      }
-    },
-    {
-      "id": 21549228,
-      "name": "Raflow",
-      "standing": {
-        "placement": 2
-      }
-    },
-    {
-      "id": 21549223,
-      "name": "Neeroz",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21504405,
-      "name": "Adrian",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21499984,
-      "name": "IZI | Etish",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21443343,
-      "name": "PeW",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21412212,
-      "name": "NP | Yanos",
+      "id": 21994542,
+      "name": "GRP | ALT8 | Hamsterdie",
       "standing": {
         "placement": 7
       }
     },
     {
-      "id": 21384093,
-      "name": "BMS | Ogey",
+      "id": 21992742,
+      "name": "INK | smol",
+      "standing": {
+        "placement": 2
+      }
+    },
+    {
+      "id": 21981712,
+      "name": "BBC | BooShy",
+      "standing": {
+        "placement": 1
+      }
+    },
+    {
+      "id": 21979320,
+      "name": "Darkii",
+      "standing": {
+        "placement": 5
+      }
+    },
+    {
+      "id": 21988215,
+      "name": "ALT8 | Kyrura",
       "standing": {
         "placement": 9
       }
     },
     {
-      "id": 21136471,
-      "name": "ASURA | Mezcaul",
+      "id": 21972445,
+      "name": "ZLG | Jubilado Armado",
       "standing": {
-        "placement": 5
+        "placement": 7
       }
     },
     {
-      "id": 21112602,
-      "name": "BH3 | RyuKai",
+      "id": 21961135,
+      "name": "IW | chupamafabla",
       "standing": {
         "placement": 3
       }
     },
     {
-      "id": 21097848,
-      "name": "GL | NaetorU",
+      "id": 21993183,
+      "name": "VAL | Goldyr",
       "standing": {
-        "placement": 5
+        "placement": 13
       }
     },
     {
-      "id": 20957956,
-      "name": "ATC | MW | Grenitsu",
+      "id": 21993165,
+      "name": "behoimi",
+      "standing": {
+        "placement": 9
+      }
+    },
+    {
+      "id": 21994948,
+      "name": "Reisakuma",
+      "standing": {
+        "placement": 9
+      }
+    },
+    {
+      "id": 21994836,
+      "name": "GGA | Order Kyo",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 21964500,
+      "name": "TioBruno",
+      "standing": {
+        "placement": 9
+      }
+    },
+    {
+      "id": 21989636,
+      "name": "X7 | Remy",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 21981884,
+      "name": "GGA | Draxzorg",
       "standing": {
         "placement": 13
       }
