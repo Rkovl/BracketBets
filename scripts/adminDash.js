@@ -89,33 +89,22 @@ $(document).on('input', '#searchInput', event => {
 //   $("#playerList").slideUp();
 // });
 
-
-$("#submitButton").click(() => {
-  let points = 0;
-  // console.log($(".placementSearch"));
-  for (let i = 0; i < $(".placementSearch").length; i++) {
-    let player = $(".placementSearch").eq(i);
-    let playerName = player.text();
-    console.log(playerName);
-    let actualPlacement = playerDictionary[playerName];
-    if(i <= 3){
-      if (actualPlacement === i + 1) {
-        points += 10;
-      } else if (Math.abs(actualPlacement - (i + 1)) <= 2) {
-        points += 5;
-      }
+$('#customAddBtn').on('click', () => {
+    const customPoints = parseInt($('#customAdd').val());
+    $('#customAdd').val('');
+    if (!isNaN(customPoints)) {
+        savePoints(customPoints);
     }
-    else {
-      if (actualPlacement >= 5 && actualPlacement <= 8) {
-        points += 10;
-      }
-    }
-  }
-  savePoints(points);
 });
 
+function resetPoints() {
+  setCookie("tournamentPoints", 0);
+  updatePointsDisplay();
+}
+
 function savePoints(points) {
-  setCookie("tournamentPoints", points);
+  const currPoints = getCookie("tournamentPoints") || 0;
+  setCookie("tournamentPoints", parseInt(points)+parseInt(currPoints));
   updatePointsDisplay();
 }
 
@@ -125,7 +114,8 @@ function setCookie(name, value) {
 
 function updatePointsDisplay() {
   const points = getCookie("tournamentPoints") || 0;
-  document.getElementById("pointsDisplay").innerText = `Points: ${points}`;
+  $('.pointsValue').text(points);
+  
 }
 
 function getCookie(name) {

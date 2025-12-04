@@ -29,7 +29,8 @@
                     <div class="col-6 col-md-7 row justify-content-end align-items-center  m-0 p-0">
                         <a class="m-2 col-4 col-lg-3 btn btn-outline-warning" href="./tournament.html">Play The Daily</a>
                         <a class="m-2 col-4 col-lg-3 btn btn-outline-warning active" href="#">Admin</a>
-                        <div id="pointsDisplay" class="text-white col-1 col-lg-2 text-end pe-3">0 Points</div>
+                        
+                        <div id="pointsDisplay" class="text-white col-1 col-lg-2 text-end pe-3"><div class="pointsValue">0</div> Points</div>
                     </div>
                 </div>
             </div>
@@ -55,22 +56,22 @@
                         </div>
                     </div>
                     <div class="card">
-                        <h1 class="text-center">Your Points:</h1>
-                        <p class="text-center">0</p>
+                        <h1 id="pointsTitle" class="text-center">Your Points:</h1>
+                        <p id="bigPoints" class="text-center pointsValue">0</p>
                         <div class="card-body">
                             <h5 class="card-title">Modify Points</h5>
                             <div class="mb-3">      
                                 <div class="row row-cols-1 gap-3">
                                     <div class="row row-cols-6 justify-content-between">
-                                        <button class="btn btn-success">+10</button>
-                                        <button class="btn btn-success">+5</button>
-                                        <button class="btn btn-success">+1</button>
-                                        <button class="btn btn-danger">-10</button>
-                                        <button class="btn btn-secondary">Reset Points</button>
+                                        <button class="btn btn-success" onclick="savePoints(10)">+10</button>
+                                        <button class="btn btn-success" onclick="savePoints(5)">+5</button>
+                                        <button class="btn btn-success" onclick="savePoints(1)">+1</button>
+                                        <button class="btn btn-danger" onclick="savePoints(-10)">-10</button>
+                                        <button class="btn btn-secondary" onclick="resetPoints()" >Reset Points</button>
                                     </div>
                                     <div class="row justify-content-center gap-4">
-                                        <input type="number" class="col-2">
-                                        <button class="col-2 btn btn-secondary">Add Custom</button>
+                                        <input id="customAdd" type="number" class="col-2">
+                                        <button id="customAddBtn" class="col-2 btn btn-secondary">Add Custom</button>
                                     </div>
                                 </div>
                                 </div>

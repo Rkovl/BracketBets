@@ -161,7 +161,8 @@ $("#submitButton").click(() => {
 });
 
 function savePoints(points) {
-  setCookie("tournamentPoints", points);
+  const currPoints = getCookie("tournamentPoints") || 0;
+  setCookie("tournamentPoints", parseInt(points)+parseInt(currPoints));
   updatePointsDisplay();
 }
 
