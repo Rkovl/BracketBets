@@ -3,6 +3,7 @@ const cd = require("./customDate.js");
 
 const API_URL = "https://api.start.gg/gql/alpha";
 const OUTPUT_FILE = "../data/data.json";
+const TOURNAMENTS_FILE = "../data/tournaments.json";
 
 const headers = {
     "Content-Type": "application/json",
@@ -51,40 +52,57 @@ const queries = {
         }`
 };
 
-const entrantsVariables = {
-    entrantsSlug: ""
-};
-
-const tournamentVariables = {
-    tournamentSlug: "theodasium-2025-ssbu"
-}
-
 /**
- * Queries the start.gg API, and writes the results to the output file
- * @returns {Promise<void>}
+ * Queries the start.gg API, if data hasn't been updated today, gets a new top-16 list of entrants, if it has,
+ * @returns {Promise<{tournament: null, entrants: *[]}>}
  */
-async function writeEntrantsData(tournamentSlug) {
+async function getEntrants(slug) {
+    try {
+        const raw = await new Promise((resolve, reject) => {
+            fs.readFile(OUTPUT_FILE, 'utf8', (err, data) => {
+                if (err) return reject(err);
+                resolve(data);
+            });
+        });
+
+        const savedData = JSON.parse(raw);
+
+        if (savedData.tournament?.dateRetrieved && cd.compareDateToToday(savedData.tournament.dateRetrieved)) {
+            console.log("Entrants data is up-to-date. Returning today's data.");
+            return savedData;
+        } else {
+            console.log("Entrants data is outdated. Fetching new data...");
+        }
+    } catch (err) {
+        console.log("No existing entrants file or invalid JSON. Fetching new data...");
+    }
+
     let allEntrants = [];
     let tournamentInfo = null;
     let currentPage = 1;
     let hasMorePages = true;
 
     while (hasMorePages) {
-        console.log(`Fetching page #${currentPage} of entrants`);
+        console.log(`Fetching page #${currentPage} of entrants for tournament: ${slug}`);
 
         const response = await fetch(API_URL, {
             method: 'POST',
             headers,
             body: JSON.stringify({
                 query: queries.entrants,
-                variables: { ...tournamentSlug, page: currentPage }
+                variables: { entrantsSlug: slug, page: currentPage }
             })
         });
 
         const data = await response.json();
         const tournament = data.data?.tournament;
         const event = tournament?.events?.[0];
-        let entrants = event?.entrants?.nodes;
+        const entrants = event?.entrants?.nodes;
+
+        if (!event || !entrants) {
+            console.log("No entrants found for: ", slug);
+            break;
+        }
 
         if (currentPage === 1) {
             tournamentInfo = {
@@ -97,25 +115,27 @@ async function writeEntrantsData(tournamentSlug) {
             };
         }
 
-        console.log(`Received ${entrants.length} entrants`);
-        entrants = filterTop16(entrants);
-        allEntrants.push(...entrants);
+        console.log(`Received ${entrants.length} entrants on page ${currentPage}`);
+        const filteredEntrants = filterTop16(entrants);
+        allEntrants.push(...filteredEntrants);
 
-        if (entrants.length < 512) {
-            hasMorePages = false;
-        } else {
-            currentPage++;
-        }
+        hasMorePages = entrants.length === 512;
+        currentPage++;
     }
 
-    const outputData = {
+    return {
         tournament: tournamentInfo,
         entrants: allEntrants
     };
+}
 
-    fs.writeFile(OUTPUT_FILE, JSON.stringify(outputData, null, 2), (err) => {
-        if (err) console.log(err);
-        else console.log(`File successfully written with ${allEntrants.length} entrants`);
+async function writeEntrantsData(outputData) {
+    return new Promise((resolve, reject) => {
+        fs.writeFile(OUTPUT_FILE, JSON.stringify(outputData, null, 2), (err) => {
+            if (err) reject(err);
+            else console.log(`File successfully written with ${outputData.entrants.length} entrants`);
+            resolve();
+        });
     });
 }
 
@@ -123,18 +143,49 @@ function filterTop16(entrants) {
     return entrants.filter(entrant => entrant.standing?.placement <= 16)
 }
 
-function ifNewDay() {
-    fs.readFile(OUTPUT_FILE, (err, data) => {
-        const time = data.tournament?.dateRetrieved;
-        return !cd.compareDateToToday(time);
-    })
-}
+// async function ifNewDay() {
+//     try {
+//         const raw = await new Promise((resolve, reject) => {
+//             fs.readFile(OUTPUT_FILE, 'utf8', (err, data) => {
+//                 if (err) return reject(err);
+//                 resolve(data);
+//             });
+//         });
+//
+//         const json = JSON.parse(raw);
+//         const lastDate = json.tournament?.dateRetrieved;
+//
+//         return !cd.compareDateToToday(lastDate);
+//     } catch (err) {
+//         return true;
+//     }
+// }
 
 async function getNewTournament() {
+    try {
+        const raw = await new Promise((resolve, reject) => {
+            fs.readFile(TOURNAMENTS_FILE, 'utf8', (err, data) => {
+                if (err) return reject(err);
+                resolve(data);
+            });
+        });
+        let data = JSON.parse(raw);
+
+
+        if (data.dateRetrieved && cd.compareDateToToday(data.dateRetrieved)) {
+            console.log("Tournaments list not out of date, returning random tournament");
+            const tournaments = data.tournaments;
+            return tournaments[Math.floor(Math.random() * tournaments.length)].slug;
+        }
+    } catch (err) {
+        console.log(err);
+        console.log("No tournaments file found or invalid, fetching new list...");
+    }
+
     let tournaments = [];
     let currentPage = 1;
-    let perPage = 128;
-    let pageLimit = 15;
+    const perPage = 128;
+    const pageLimit = 15;
     let hasMorePages = true;
 
     while(hasMorePages && currentPage <= pageLimit) {
@@ -145,7 +196,7 @@ async function getNewTournament() {
             headers,
             body: JSON.stringify({
                 query: queries.tournaments,
-                variables: {page: currentPage, perPage}
+                variables: { page: currentPage, perPage }
             })
         });
 
@@ -158,19 +209,44 @@ async function getNewTournament() {
 
         tournaments.push(...json.data.tournaments.nodes);
 
-        const {page, totalPages} = json.data.tournaments.pageInfo;
+        const { page, totalPages } = json.data.tournaments.pageInfo;
         hasMorePages = page < totalPages;
         currentPage++;
     }
 
-    const randomSlug = tournaments[Math.floor(Math.random() * tournaments.length)];
-    console.log(randomSlug);
+    const outputData = {
+        dateRetrieved: cd.getCurrentDate(),
+        tournaments: tournaments
+    };
+
+    try {
+        await writeFile(TOURNAMENTS_FILE, outputData);
+    } catch (err) {
+        console.log(err);
+        return;
+    }
+
+    return tournaments[Math.floor(Math.random() * tournaments.length)].slug;
 }
 
-// async function main() {
-//     entrantsVariables.entrantsSlug = await getTournament();
-//     await writeEntrantsData();
-// }
-//
-// main();
-getNewTournament();
+async function writeFile(file, data) {
+    return new Promise((resolve, reject) => {
+        fs.writeFile(file, JSON.stringify(data, null, 2), (err) => {
+            if (err) reject(err);
+            else console.log(`File ${file} successfully written`);
+            resolve();
+        });
+    });
+}
+
+async function main() {
+    let data;
+    let tournamentSlug;
+    do{
+        console.log("Fetching tournament slug...")
+        tournamentSlug = await getNewTournament();
+        data = await getEntrants(tournamentSlug);
+    } while(data.entrants.length !== 16);
+    await writeEntrantsData(data);
+}
+main();

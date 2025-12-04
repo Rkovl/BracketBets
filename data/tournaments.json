@@ -1,0 +1,5765 @@
+{
+  "dateRetrieved": "12/3/2025",
+  "tournaments": [
+    {
+      "slug": "tournament/p-neke-popoff-160-pissmas-6-pre-local"
+    },
+    {
+      "slug": "tournament/versus-reborn-233"
+    },
+    {
+      "slug": "tournament/midnight-melee-35-1"
+    },
+    {
+      "slug": "tournament/melee-abbey-tavern-122"
+    },
+    {
+      "slug": "tournament/guildhouse-tuesday-82-norcal-2xko-tekken-weekly"
+    },
+    {
+      "slug": "tournament/melee-at-night-877"
+    },
+    {
+      "slug": "tournament/heartmania-8-joying-my-stick-ft-alleymania"
+    },
+    {
+      "slug": "tournament/blasting-off-again-35-1"
+    },
+    {
+      "slug": "tournament/sybre-smackdown-4"
+    },
+    {
+      "slug": "tournament/shark-tank-172-winter-waves"
+    },
+    {
+      "slug": "tournament/the-smash-parade-51-12-02-25"
+    },
+    {
+      "slug": "tournament/tienda-s-tournament-series-60"
+    },
+    {
+      "slug": "tournament/lan-king-weekly-12-2"
+    },
+    {
+      "slug": "tournament/kingsgate-signature-1"
+    },
+    {
+      "slug": "tournament/trey-s-trashcan-melee-rivals-2-december-2nd-2025"
+    },
+    {
+      "slug": "tournament/tatsunical-tournaments-2"
+    },
+    {
+      "slug": "tournament/biwekly-reboot-07-1000-pesos-mexicanos-m-xico-region-lock"
+    },
+    {
+      "slug": "tournament/fight-night-152-las-vegas-nv"
+    },
+    {
+      "slug": "tournament/smash-club-uw-12-2-2025-auld-lang-shine"
+    },
+    {
+      "slug": "tournament/just-kof-93-kofxv-na-online-weekly-crossplay"
+    },
+    {
+      "slug": "tournament/barnyard-brawls-62"
+    },
+    {
+      "slug": "tournament/tntech-smash-club-12-02-2025"
+    },
+    {
+      "slug": "tournament/one-up-fight-night-12-2-25"
+    },
+    {
+      "slug": "tournament/plasma-s-dededetour-7"
+    },
+    {
+      "slug": "tournament/magic-city-smash-141"
+    },
+    {
+      "slug": "tournament/loko-4-2xko-online-tournament-pc"
+    },
+    {
+      "slug": "tournament/tuesday-takedowns-december-2025-monthly"
+    },
+    {
+      "slug": "tournament/gq-presents-gq-wifi-series-2"
+    },
+    {
+      "slug": "tournament/tuesday-s-at-d-b-26"
+    },
+    {
+      "slug": "tournament/100-anything-but-the-3-117"
+    },
+    {
+      "slug": "tournament/game-quest-weekly-90"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-street-fighter-78"
+    },
+    {
+      "slug": "tournament/freaks-denton-196"
+    },
+    {
+      "slug": "tournament/fate-s-domain-revival-57"
+    },
+    {
+      "slug": "tournament/basement-smash-project-melee"
+    },
+    {
+      "slug": "tournament/bracket-about-nothing-91-beginners-only-ggst"
+    },
+    {
+      "slug": "tournament/rematch-competitive-series-tekkers-tuesday-3"
+    },
+    {
+      "slug": "tournament/magic-pixel-weekly-127"
+    },
+    {
+      "slug": "tournament/meteorite-crash"
+    },
+    {
+      "slug": "tournament/100-1v1-tuesday-8pm-est-frostbite-71-1"
+    },
+    {
+      "slug": "tournament/breakout-series-2xko-week-13"
+    },
+    {
+      "slug": "tournament/utk-smash-weekly-68"
+    },
+    {
+      "slug": "tournament/tns-tekken-8-93"
+    },
+    {
+      "slug": "tournament/animario-kart-world-tour-shoto-todoroki"
+    },
+    {
+      "slug": "tournament/waiter-more-tournaments-please-45-isaffc"
+    },
+    {
+      "slug": "tournament/undiscovered-smash-377"
+    },
+    {
+      "slug": "tournament/ggri-24"
+    },
+    {
+      "slug": "tournament/rogue-rumble-156"
+    },
+    {
+      "slug": "tournament/skylab-smash-38-2025-finale"
+    },
+    {
+      "slug": "tournament/astuto-s-argle-bargle-54"
+    },
+    {
+      "slug": "tournament/the-phantom-ike-s-legendary-bout-20"
+    },
+    {
+      "slug": "tournament/super-slam-3"
+    },
+    {
+      "slug": "tournament/dark-matter-33"
+    },
+    {
+      "slug": "tournament/zouffle-vortex-3"
+    },
+    {
+      "slug": "tournament/make-it-click-9"
+    },
+    {
+      "slug": "tournament/freeplay-taunton-5"
+    },
+    {
+      "slug": "tournament/sparring-grounds-106"
+    },
+    {
+      "slug": "tournament/waypoint-warriors-245-1"
+    },
+    {
+      "slug": "tournament/sfu-tuesdays-107-winter-finale"
+    },
+    {
+      "slug": "tournament/the-demon-lobby-season-5-qualifier-16-1"
+    },
+    {
+      "slug": "tournament/weber-state-smash-12-2"
+    },
+    {
+      "slug": "tournament/the-boxing-ring-11"
+    },
+    {
+      "slug": "tournament/shadow-express-7"
+    },
+    {
+      "slug": "tournament/smash-mizzou-172"
+    },
+    {
+      "slug": "tournament/tuesday-night-arena-50-the-arcadian-free-local-pot-bonus"
+    },
+    {
+      "slug": "tournament/tuco-tuesday-vol-13"
+    },
+    {
+      "slug": "tournament/d20-melee-31"
+    },
+    {
+      "slug": "tournament/the-table-3"
+    },
+    {
+      "slug": "tournament/the-midvitational-2-lost-in-the-sauce"
+    },
+    {
+      "slug": "tournament/jeffe-presents-bar-lucci-tournament-159"
+    },
+    {
+      "slug": "tournament/drexel-melee-fall-25-5"
+    },
+    {
+      "slug": "tournament/new-england-rivals-online-weekly-54"
+    },
+    {
+      "slug": "tournament/cosmic-clash-6-3"
+    },
+    {
+      "slug": "tournament/dragons-den-54"
+    },
+    {
+      "slug": "tournament/rpm-69"
+    },
+    {
+      "slug": "tournament/rushdown-355"
+    },
+    {
+      "slug": "tournament/the-cut-194"
+    },
+    {
+      "slug": "tournament/roastfall-44"
+    },
+    {
+      "slug": "tournament/the-factory-17-december-nights-december-fights"
+    },
+    {
+      "slug": "tournament/smash-ultimate-tr-178"
+    },
+    {
+      "slug": "tournament/cooped-up-eavesdrop-brewery-14"
+    },
+    {
+      "slug": "tournament/socasmash-156-myrtle-s-weekly"
+    },
+    {
+      "slug": "tournament/we-tech-those-161"
+    },
+    {
+      "slug": "tournament/run-the-rivals-39-1"
+    },
+    {
+      "slug": "tournament/weekly-ultimate-de-sherbz-225"
+    },
+    {
+      "slug": "tournament/octagon-141"
+    },
+    {
+      "slug": "tournament/leopard-arena-nights-fall-25-closing-night"
+    },
+    {
+      "slug": "tournament/tatsumaki-tuesdays-102"
+    },
+    {
+      "slug": "tournament/name-realized-10"
+    },
+    {
+      "slug": "tournament/umn-smash-club-70"
+    },
+    {
+      "slug": "tournament/buster-out-155-smash-ultimate-weekly-at-refuge-gaming"
+    },
+    {
+      "slug": "tournament/tuesday-night-fights-rec-room-12-2-2025"
+    },
+    {
+      "slug": "tournament/over-drive-thru-162-umvc3"
+    },
+    {
+      "slug": "tournament/cmpg-219-last-of-the-semester"
+    },
+    {
+      "slug": "tournament/sterling-heights-showdown-36"
+    },
+    {
+      "slug": "tournament/hog-dragon-129"
+    },
+    {
+      "slug": "tournament/stardom-5"
+    },
+    {
+      "slug": "tournament/gar-67"
+    },
+    {
+      "slug": "tournament/steel-city-fight-nights-4-sf6-tekken-8-2xko-ggst"
+    },
+    {
+      "slug": "tournament/retro-revival-12-02-25"
+    },
+    {
+      "slug": "tournament/fargo-fight-night-73"
+    },
+    {
+      "slug": "tournament/bg-battlefield-98"
+    },
+    {
+      "slug": "tournament/bair-with-us-17"
+    },
+    {
+      "slug": "tournament/fight-night-141-1"
+    },
+    {
+      "slug": "tournament/smash-the-scene-138-novel-tea-in-oviedo"
+    },
+    {
+      "slug": "tournament/new-game-plus-revival-9-7"
+    },
+    {
+      "slug": "tournament/smash-laboratory-tuesday-week-512"
+    },
+    {
+      "slug": "tournament/tech-chase-tuesday-129"
+    },
+    {
+      "slug": "tournament/arena-shadaloo-pontos-etapa-9"
+    },
+    {
+      "slug": "tournament/postponed-sj-reversal-55-weekly-fighting-game-tournaments-dec-2nd-2025"
+    },
+    {
+      "slug": "tournament/kombat-zone-circuito-das-lendas-2-etapa-final-mk1"
+    },
+    {
+      "slug": "tournament/cfg-tuesday-trials-217-i-m-hungry-for-some-meatcrab"
+    },
+    {
+      "slug": "tournament/spin-to-win-98"
+    },
+    {
+      "slug": "tournament/smash-station-228-swva-circuit-finale-7-lcq"
+    },
+    {
+      "slug": "tournament/coal-week-131"
+    },
+    {
+      "slug": "tournament/trojan-trials-3"
+    },
+    {
+      "slug": "tournament/tech-that-tuesday-43-1"
+    },
+    {
+      "slug": "tournament/more-than-friendlies-268-the-road-to-showtime-2026-begins"
+    },
+    {
+      "slug": "tournament/rapture-60"
+    },
+    {
+      "slug": "tournament/le-hub-207"
+    },
+    {
+      "slug": "tournament/share-stock-savage-25"
+    },
+    {
+      "slug": "tournament/taking-back-tampa-83-1"
+    },
+    {
+      "slug": "tournament/cloud-city-weekly-59"
+    },
+    {
+      "slug": "tournament/le-p-tit-p-nitencier-105"
+    },
+    {
+      "slug": "tournament/the-only-way-is-melee-22"
+    },
+    {
+      "slug": "tournament/king-of-irn-fst-scottish-online-tekken-12"
+    },
+    {
+      "slug": "tournament/rush-duel-dynasty-29"
+    },
+    {
+      "slug": "tournament/ranking-of-kings-20"
+    },
+    {
+      "slug": "tournament/na2-series-sf6-21"
+    },
+    {
+      "slug": "tournament/warpzone-any-22"
+    },
+    {
+      "slug": "tournament/the-smash-sense-119"
+    },
+    {
+      "slug": "tournament/fighthouse-weeklies-141-december-2nd"
+    },
+    {
+      "slug": "tournament/fowl-play-4"
+    },
+    {
+      "slug": "tournament/stock-exchange-93"
+    },
+    {
+      "slug": "tournament/cathedral-clash-49-1"
+    },
+    {
+      "slug": "tournament/wolves-at-the-wallis-75-wolverhampton-ssbu-fgc-weeklies"
+    },
+    {
+      "slug": "tournament/tnj-tuesday-46"
+    },
+    {
+      "slug": "tournament/magna-arena-220"
+    },
+    {
+      "slug": "tournament/fgc-nocturne-melty-blood-type-lumina-26"
+    },
+    {
+      "slug": "tournament/give-er-plenty-2"
+    },
+    {
+      "slug": "tournament/harvest-moon-3"
+    },
+    {
+      "slug": "tournament/lost-level-melee-42"
+    },
+    {
+      "slug": "tournament/hustle-hill-15"
+    },
+    {
+      "slug": "tournament/bagarre-2-bar-103"
+    },
+    {
+      "slug": "tournament/dash-dance-mash-28"
+    },
+    {
+      "slug": "tournament/set-reset-street-fighter-6-56"
+    },
+    {
+      "slug": "tournament/bloom-13-saison-2"
+    },
+    {
+      "slug": "tournament/borderline-smash-49"
+    },
+    {
+      "slug": "tournament/nox-x-mlm-level-up-2"
+    },
+    {
+      "slug": "tournament/ostseeselect-135"
+    },
+    {
+      "slug": "tournament/vesti-air-29"
+    },
+    {
+      "slug": "tournament/teksmash-26"
+    },
+    {
+      "slug": "tournament/big-fish-129"
+    },
+    {
+      "slug": "tournament/shori-tournament-s3-2"
+    },
+    {
+      "slug": "tournament/smash-hannover-weekly-88"
+    },
+    {
+      "slug": "tournament/smash-weekly-im-xperion-44"
+    },
+    {
+      "slug": "tournament/fight-night-weekly-7-super-smash-bros-ulitmate"
+    },
+    {
+      "slug": "tournament/fun-times-19"
+    },
+    {
+      "slug": "tournament/102-shibuya-tatsu"
+    },
+    {
+      "slug": "tournament/coventry-clash-8"
+    },
+    {
+      "slug": "tournament/weeklyvac-252"
+    },
+    {
+      "slug": "tournament/biscuit-crown-27"
+    },
+    {
+      "slug": "tournament/smash-ut-ma-amateur-ii"
+    },
+    {
+      "slug": "tournament/midnight-mashers-229"
+    },
+    {
+      "slug": "tournament/lan-hero-monday-95-clean-plate-feat-fd"
+    },
+    {
+      "slug": "tournament/mccloud-s-melee-co-35-the-thirteenth-year"
+    },
+    {
+      "slug": "tournament/barro-s-beatdown-7"
+    },
+    {
+      "slug": "tournament/pre-register-1"
+    },
+    {
+      "slug": "tournament/the-dome-defiant-fox-3"
+    },
+    {
+      "slug": "tournament/uitimate-pier-pressure-14"
+    },
+    {
+      "slug": "tournament/melee-at-night-876"
+    },
+    {
+      "slug": "tournament/parry-this-2"
+    },
+    {
+      "slug": "tournament/hop-on-rivals-45"
+    },
+    {
+      "slug": "tournament/cheba-hut-post-hacksgiving-depression"
+    },
+    {
+      "slug": "tournament/blasting-off-again-34"
+    },
+    {
+      "slug": "tournament/wgac-118"
+    },
+    {
+      "slug": "tournament/monday-night-melee-12-1-1"
+    },
+    {
+      "slug": "tournament/kavana-game-night-13"
+    },
+    {
+      "slug": "tournament/lunes-miado-1-m2g-online"
+    },
+    {
+      "slug": "tournament/smash-hour-9-21"
+    },
+    {
+      "slug": "tournament/city-of-the-cream-34-fatal-fury-city-of-the-wolves-tournament-ff-cotw-garou"
+    },
+    {
+      "slug": "tournament/microspacing-vancouver-117"
+    },
+    {
+      "slug": "tournament/dead-zone-circuit-frozen-frenzy-season-2-week-4"
+    },
+    {
+      "slug": "tournament/the-replay-runback-109"
+    },
+    {
+      "slug": "tournament/wolverine-smash-biweekly-8"
+    },
+    {
+      "slug": "tournament/flash-cheese-swiss-mbaacc"
+    },
+    {
+      "slug": "tournament/rowdy-s-monday-night-smash-2"
+    },
+    {
+      "slug": "tournament/motivation-academy-sf6-na-117-crossplay-whos-winning-sfl-us"
+    },
+    {
+      "slug": "tournament/zenitsu-agatsuma-infinity-castle-only-tournament"
+    },
+    {
+      "slug": "tournament/the-contract-176"
+    },
+    {
+      "slug": "tournament/jimsville-masher-monday-184"
+    },
+    {
+      "slug": "tournament/kesslers-koliseum-9"
+    },
+    {
+      "slug": "tournament/100-2xko-tournament-aegis-esports-x-zenmarket-10-na-server"
+    },
+    {
+      "slug": "tournament/mighty-modem-mondays-259"
+    },
+    {
+      "slug": "tournament/lily-kart-15-the-ivysour-celebration"
+    },
+    {
+      "slug": "tournament/harby-fights-75"
+    },
+    {
+      "slug": "tournament/blood-moon-xvii"
+    },
+    {
+      "slug": "tournament/godot-s-coconut-throwdown-156"
+    },
+    {
+      "slug": "tournament/the-grotto-65-road-to-the-caves-reopen"
+    },
+    {
+      "slug": "tournament/tns-guilty-gear-strive-187"
+    },
+    {
+      "slug": "tournament/the-noobtube-26"
+    },
+    {
+      "slug": "tournament/blairally-brawl-118-blair-mashers"
+    },
+    {
+      "slug": "tournament/the-gauntlet-of-practice"
+    },
+    {
+      "slug": "tournament/curry-cup-32"
+    },
+    {
+      "slug": "tournament/breakout-series-fatal-fury-cotw-week-28"
+    },
+    {
+      "slug": "tournament/100-tiara-takedown-x-smu5h-24"
+    },
+    {
+      "slug": "tournament/100-3v3-monday-8pm-est-frost-blizzard-211"
+    },
+    {
+      "slug": "tournament/gold-rush-72"
+    },
+    {
+      "slug": "tournament/showdown-in-the-shoals-173"
+    },
+    {
+      "slug": "tournament/couch-cancel-2-windsor-s-whenever-weekly"
+    },
+    {
+      "slug": "tournament/redemption-fight-cafe-26"
+    },
+    {
+      "slug": "tournament/uconn-union-of-melee-58-the-biggest-nerds-in-new-england"
+    },
+    {
+      "slug": "tournament/chain-attack-4-twas-the-night-before-oda-s-birthday"
+    },
+    {
+      "slug": "tournament/frame-trap-145-red-dragon-brewery"
+    },
+    {
+      "slug": "tournament/ultimate-tech-chase-56-7"
+    },
+    {
+      "slug": "tournament/dz-fight-club-24"
+    },
+    {
+      "slug": "tournament/movement-smash-247"
+    },
+    {
+      "slug": "tournament/heartland-c-c-smash-weekly-177"
+    },
+    {
+      "slug": "tournament/smash-sans-fronti-res-272"
+    },
+    {
+      "slug": "tournament/small-town-showdown-2025-week-37-online-street-fighter-6-tekken-8"
+    },
+    {
+      "slug": "tournament/smash-in-the-sticks-13"
+    },
+    {
+      "slug": "tournament/battlefield-swoh-37"
+    },
+    {
+      "slug": "tournament/2xko-brawl-10"
+    },
+    {
+      "slug": "tournament/victory-road-232"
+    },
+    {
+      "slug": "tournament/lvl-1-smash-tournaments-v53"
+    },
+    {
+      "slug": "tournament/torneo-chill-2"
+    },
+    {
+      "slug": "tournament/melee-mondays-the-guild-12"
+    },
+    {
+      "slug": "tournament/fuel-esports-presents-smash-bros-december-1-2025"
+    },
+    {
+      "slug": "tournament/don-t-get-tilted-176-1"
+    },
+    {
+      "slug": "tournament/birthday-bash-x3-arcadian-100-prize-pool"
+    },
+    {
+      "slug": "tournament/west-towne-brawl-170-pegasus-games"
+    },
+    {
+      "slug": "tournament/tap-rebooted-56"
+    },
+    {
+      "slug": "tournament/novel-tea-smash-league-50"
+    },
+    {
+      "slug": "tournament/cuna-de-lobos-32-fatal-fury-city-of-the-wolves-intermediate-bracket"
+    },
+    {
+      "slug": "tournament/blame-the-east-72"
+    },
+    {
+      "slug": "tournament/el-legado-de-guisante-posting-melee-argentina-geno"
+    },
+    {
+      "slug": "tournament/maverick-mondays-30-melee"
+    },
+    {
+      "slug": "tournament/smash-open-weekly-46"
+    },
+    {
+      "slug": "tournament/one-up-ultimate-12-1-25"
+    },
+    {
+      "slug": "tournament/old-school-31"
+    },
+    {
+      "slug": "tournament/uml-monkey-monday-mashers-12-1"
+    },
+    {
+      "slug": "tournament/tol-smash-masters-66-12-01-2025"
+    },
+    {
+      "slug": "tournament/protocol-11-2"
+    },
+    {
+      "slug": "tournament/fusion-276"
+    },
+    {
+      "slug": "tournament/smash-clock-120"
+    },
+    {
+      "slug": "tournament/perfect-parry-sanctuary-113"
+    },
+    {
+      "slug": "tournament/smash-epic-gaming-97"
+    },
+    {
+      "slug": "tournament/manchester-monday-season-4-finale"
+    },
+    {
+      "slug": "tournament/meaty-hut-jr-s-58"
+    },
+    {
+      "slug": "tournament/moonwalkers-102"
+    },
+    {
+      "slug": "tournament/contenderhv-smash-218"
+    },
+    {
+      "slug": "tournament/melee-monday-bumper-s-36"
+    },
+    {
+      "slug": "tournament/bloomsburg-smash-fall-s-end-free"
+    },
+    {
+      "slug": "tournament/mid-off-mondays-3"
+    },
+    {
+      "slug": "tournament/rtm-weekly-monday-163"
+    },
+    {
+      "slug": "tournament/monday-night-smashball-143-heart-of-the-game"
+    },
+    {
+      "slug": "tournament/queen-city-regalo-185-birthday-bash"
+    },
+    {
+      "slug": "tournament/no-lifes-2"
+    },
+    {
+      "slug": "tournament/zouffle-smash-bros-ladder-6"
+    },
+    {
+      "slug": "tournament/orange-crate-26-the-last-one"
+    },
+    {
+      "slug": "tournament/100-the-sundown-series-130-rivals-of-aether-2-edition"
+    },
+    {
+      "slug": "tournament/the-weekly-contender-167"
+    },
+    {
+      "slug": "tournament/morning-star-mondays-6"
+    },
+    {
+      "slug": "tournament/button-club-12-1-25"
+    },
+    {
+      "slug": "tournament/hog-shock-16-9"
+    },
+    {
+      "slug": "tournament/saint-john-smash-rewind-96"
+    },
+    {
+      "slug": "tournament/phantasm-214"
+    },
+    {
+      "slug": "tournament/downtown-throwdown-411"
+    },
+    {
+      "slug": "tournament/arena-outworld-5-edi-o-etapa-9-pontos"
+    },
+    {
+      "slug": "tournament/random-bracket-3"
+    },
+    {
+      "slug": "tournament/dunwoody-public-tourney-2"
+    },
+    {
+      "slug": "tournament/rookie-round-robin-37"
+    },
+    {
+      "slug": "tournament/lazercamp-5"
+    },
+    {
+      "slug": "tournament/kame-house-weekly-136"
+    },
+    {
+      "slug": "tournament/block-string-wonderfly-86"
+    },
+    {
+      "slug": "tournament/revel-roll-west-223"
+    },
+    {
+      "slug": "tournament/heater-2"
+    },
+    {
+      "slug": "tournament/em-s-smash-mix-n-mash-66"
+    },
+    {
+      "slug": "tournament/kombat-zone-2xko-duelo-de-elite"
+    },
+    {
+      "slug": "tournament/guaraneko-s-zone-31-smash-ultimate-brasil"
+    },
+    {
+      "slug": "tournament/break-the-lake-week-11"
+    },
+    {
+      "slug": "tournament/esg-fight-night-228"
+    },
+    {
+      "slug": "tournament/ultimate-immortal-fight-night-253"
+    },
+    {
+      "slug": "tournament/empyreal-ascension-3"
+    },
+    {
+      "slug": "tournament/fgc-nocturne-guilty-gear-xrd-rev-2-2"
+    },
+    {
+      "slug": "tournament/jreej-cup-27-s3"
+    },
+    {
+      "slug": "tournament/rushdown-league-street-fighter-6-2-week-4"
+    },
+    {
+      "slug": "tournament/gatk-night-of-kings"
+    },
+    {
+      "slug": "tournament/jam-session-online-street-fighter-6-2"
+    },
+    {
+      "slug": "tournament/le-dojo-x-battlehub-2"
+    },
+    {
+      "slug": "tournament/monday-mash-81"
+    },
+    {
+      "slug": "tournament/dat-retro-meltdown-2025"
+    },
+    {
+      "slug": "tournament/gatk-groove-is-in-the-heart-1"
+    },
+    {
+      "slug": "tournament/genesis-cup-9"
+    },
+    {
+      "slug": "tournament/thejaltaleague-override-sf6-tournament-17"
+    },
+    {
+      "slug": "tournament/weekly-bamagotchi-113"
+    },
+    {
+      "slug": "tournament/sjsu-esports-showcase-fall-2025"
+    },
+    {
+      "slug": "tournament/la-joute-112"
+    },
+    {
+      "slug": "tournament/knockout-zone-87"
+    },
+    {
+      "slug": "tournament/comala-smash-90"
+    },
+    {
+      "slug": "tournament/platform-camp-5"
+    },
+    {
+      "slug": "tournament/bristol-s-dog-zone-1st-december-2025"
+    },
+    {
+      "slug": "tournament/the-trial-11"
+    },
+    {
+      "slug": "tournament/dundee-fundies-141-the-christmas-spirit-approaches-once-again"
+    },
+    {
+      "slug": "tournament/unit-smash-54"
+    },
+    {
+      "slug": "tournament/critical-fail-62"
+    },
+    {
+      "slug": "tournament/press-start-6-1"
+    },
+    {
+      "slug": "tournament/witches-coven-knockout-10"
+    },
+    {
+      "slug": "tournament/swansee-me-in-bracket-cracker-crashout-1"
+    },
+    {
+      "slug": "tournament/bvgs-2025-26-smash-ultimate-weekly-10-1"
+    },
+    {
+      "slug": "tournament/monday-night-fighters-season-20-3"
+    },
+    {
+      "slug": "tournament/bailrigg-bitesized-109-metropolitan-furries-edition"
+    },
+    {
+      "slug": "tournament/lincoln-smash-2-1"
+    },
+    {
+      "slug": "tournament/weekly-by-vegacy-s8-16"
+    },
+    {
+      "slug": "tournament/esportrn-hinterhof-smash-21"
+    },
+    {
+      "slug": "tournament/smash-su-146-1-12-25"
+    },
+    {
+      "slug": "tournament/shieldbreakers-stockholm-weekly-128"
+    },
+    {
+      "slug": "tournament/smash-downtown-96-smash-lez-x-burnout"
+    },
+    {
+      "slug": "tournament/dsdt-deutschland-sucht-den-top-spieler-145"
+    },
+    {
+      "slug": "tournament/kit-sc-smash-weekly-99"
+    },
+    {
+      "slug": "tournament/encore-fight-night-63-an-fgc-weekly"
+    },
+    {
+      "slug": "tournament/onlyfun-2"
+    },
+    {
+      "slug": "tournament/gurula-weekly-4"
+    },
+    {
+      "slug": "tournament/pixel-smash-304"
+    },
+    {
+      "slug": "tournament/1-335"
+    },
+    {
+      "slug": "tournament/wicko-weekly-111"
+    },
+    {
+      "slug": "tournament/offstage-137"
+    },
+    {
+      "slug": "tournament/miller-hill-brawl-27"
+    },
+    {
+      "slug": "tournament/flightless-esports-tekken-8-weekly-year-2-week-45-oce"
+    },
+    {
+      "slug": "tournament/the-mixer-105"
+    },
+    {
+      "slug": "tournament/freaks-dallas-101"
+    },
+    {
+      "slug": "tournament/slug-it-out-5"
+    },
+    {
+      "slug": "tournament/midnight-mashers-228"
+    },
+    {
+      "slug": "tournament/m-i-s-t-manawatu-iron-smash-tournament-43"
+    },
+    {
+      "slug": "tournament/feira-retro-games-20-edi-o"
+    },
+    {
+      "slug": "tournament/melee-at-night-875"
+    },
+    {
+      "slug": "tournament/feira-retro-games-21-edi-ao"
+    },
+    {
+      "slug": "tournament/rbs-presents-garou-mark-of-the-wolves-fc2"
+    },
+    {
+      "slug": "tournament/last-resort-6-for-real"
+    },
+    {
+      "slug": "tournament/monthly-time"
+    },
+    {
+      "slug": "tournament/kaijubbq-harvest"
+    },
+    {
+      "slug": "tournament/4-stocked-13"
+    },
+    {
+      "slug": "tournament/burnout-street-502-noviembre-2025"
+    },
+    {
+      "slug": "tournament/tns-west-coast-umvc3-parsec-4"
+    },
+    {
+      "slug": "tournament/games-unlimited-smash-ultimate-202"
+    },
+    {
+      "slug": "tournament/10-weekend-wifi-x-smu5h-116-1"
+    },
+    {
+      "slug": "tournament/sarasaland-kingdom-battle-4"
+    },
+    {
+      "slug": "tournament/ea-fc-25-fall-tournament"
+    },
+    {
+      "slug": "tournament/torneo-insano-guilty-gear-strive-nipverio-0"
+    },
+    {
+      "slug": "tournament/pitch-s-perfect"
+    },
+    {
+      "slug": "tournament/marblio-kart-10"
+    },
+    {
+      "slug": "tournament/tgba-dead-or-alive-6-3-psn"
+    },
+    {
+      "slug": "tournament/200-pot-doubles-28-mds"
+    },
+    {
+      "slug": "tournament/rock-chalk-jab-lock-190"
+    },
+    {
+      "slug": "tournament/extras-3-miss-charlotte-special-17"
+    },
+    {
+      "slug": "tournament/skull-bash-46-1"
+    },
+    {
+      "slug": "tournament/rivals-of-aetherbama"
+    },
+    {
+      "slug": "tournament/the-silly-series-a-sillygon-tournament"
+    },
+    {
+      "slug": "tournament/paragonline-guilty-gear-strive-awt-2025-26-silver-event-na-west"
+    },
+    {
+      "slug": "tournament/idol-showdown-smackdown-5-na-only"
+    },
+    {
+      "slug": "tournament/gus-express-solo-sudamerica"
+    },
+    {
+      "slug": "tournament/tc-presents-nxko-online-2"
+    },
+    {
+      "slug": "tournament/pounce-46"
+    },
+    {
+      "slug": "tournament/sunday-funday-22-super-monthly"
+    },
+    {
+      "slug": "tournament/reaper-s-cup-150"
+    },
+    {
+      "slug": "tournament/post-thanksgiving-dream-on-pop-up"
+    },
+    {
+      "slug": "tournament/spar-kart-november-2025-alpha-championship"
+    },
+    {
+      "slug": "tournament/i-teched-that-9-1"
+    },
+    {
+      "slug": "tournament/the-bellvitational"
+    },
+    {
+      "slug": "tournament/starlight-arena-7"
+    },
+    {
+      "slug": "tournament/iron-petal-march-9"
+    },
+    {
+      "slug": "tournament/wcac-motorsport-mondays"
+    },
+    {
+      "slug": "tournament/mi-fi-1"
+    },
+    {
+      "slug": "tournament/fight-night-at-cjs-21"
+    },
+    {
+      "slug": "tournament/true-fire-tactics-smash-70"
+    },
+    {
+      "slug": "tournament/floorhug-6"
+    },
+    {
+      "slug": "tournament/afqm-at-evening"
+    },
+    {
+      "slug": "tournament/fox-nation-gaming-ssbu-mkw-14"
+    },
+    {
+      "slug": "tournament/major-rematch-championship-season-2-invitationals"
+    },
+    {
+      "slug": "tournament/coleccionismo-cabo-sjc-4"
+    },
+    {
+      "slug": "tournament/smash-station-349"
+    },
+    {
+      "slug": "tournament/chicago-punish-tournament-111-road-to-ffxviii-week-4"
+    },
+    {
+      "slug": "tournament/kaminari-tournament"
+    },
+    {
+      "slug": "tournament/heavens-edge-13"
+    },
+    {
+      "slug": "tournament/the-little-one-xxix"
+    },
+    {
+      "slug": "tournament/afternoon-on-the-island-16"
+    },
+    {
+      "slug": "tournament/arena-shadaloo-pontos"
+    },
+    {
+      "slug": "tournament/smash-kryptic-9"
+    },
+    {
+      "slug": "tournament/posty-s-party-12"
+    },
+    {
+      "slug": "tournament/ficha-final-s11e13-granblue-rising"
+    },
+    {
+      "slug": "tournament/ravens-tournament-02"
+    },
+    {
+      "slug": "tournament/brickbox-brawl-56"
+    },
+    {
+      "slug": "tournament/mr-badguy-s-wild-ride-48"
+    },
+    {
+      "slug": "tournament/neon-dreams-smash-ultimate-for-fun-3-x-dbfz-17"
+    },
+    {
+      "slug": "tournament/the-prot-g-season-iv-netplay-5"
+    },
+    {
+      "slug": "tournament/fatal-densetsu-league-fecha-4-lcq"
+    },
+    {
+      "slug": "tournament/thunder-saga-78-flip-edition"
+    },
+    {
+      "slug": "tournament/quantum-dailies-493"
+    },
+    {
+      "slug": "tournament/copa-luna-9"
+    },
+    {
+      "slug": "tournament/quincenal-azteroid-fireburn-16"
+    },
+    {
+      "slug": "tournament/burkao-1"
+    },
+    {
+      "slug": "tournament/infinite-games-smash-tournament-8"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-sunday-fight-day-32"
+    },
+    {
+      "slug": "tournament/freedom-zips-134"
+    },
+    {
+      "slug": "tournament/roll-call-15"
+    },
+    {
+      "slug": "tournament/snow-show-bracket"
+    },
+    {
+      "slug": "tournament/chains-of-fate-monthly-17-dinner-table-3v3s"
+    },
+    {
+      "slug": "tournament/fighter-s-recess-chapter-xxii-season-s-beatings-ii"
+    },
+    {
+      "slug": "tournament/tns-them-s-fightin-herds-tournament-1"
+    },
+    {
+      "slug": "tournament/normals-2-fgc-meetups"
+    },
+    {
+      "slug": "tournament/melee-oak-and-ale-3"
+    },
+    {
+      "slug": "tournament/temp-check-xxx-1"
+    },
+    {
+      "slug": "tournament/baby-deez-nebula-114"
+    },
+    {
+      "slug": "tournament/thriller-insane"
+    },
+    {
+      "slug": "tournament/darkstalkers-domingos-110"
+    },
+    {
+      "slug": "tournament/skullspace-smash-series-56-ft-ultimate-chicken-horse"
+    },
+    {
+      "slug": "tournament/talis-14"
+    },
+    {
+      "slug": "tournament/hamilton-high-grounds-the-finale"
+    },
+    {
+      "slug": "tournament/summer-fox-smackdown-22-the-unc-off-biweekly-2-3"
+    },
+    {
+      "slug": "tournament/jalisco-esports-series-10-mensual-la-perla-4"
+    },
+    {
+      "slug": "tournament/shining-silver-039"
+    },
+    {
+      "slug": "tournament/radadouble"
+    },
+    {
+      "slug": "tournament/el-rey-del-panteon-vl-2"
+    },
+    {
+      "slug": "tournament/bb-online-2"
+    },
+    {
+      "slug": "tournament/temp-check-xxx"
+    },
+    {
+      "slug": "tournament/worst-of-the-west-11"
+    },
+    {
+      "slug": "tournament/my-ultimate-is-ready-november-2025-600-pot-bonus"
+    },
+    {
+      "slug": "tournament/name-pending-103"
+    },
+    {
+      "slug": "tournament/maple-lane-smash-162"
+    },
+    {
+      "slug": "tournament/paragonline-2xko-11"
+    },
+    {
+      "slug": "tournament/spamus"
+    },
+    {
+      "slug": "tournament/2pm-free-entry-master-duel-meta-weekly-195"
+    },
+    {
+      "slug": "tournament/tsl-150-dbfz"
+    },
+    {
+      "slug": "tournament/emea-ninjas-council-3"
+    },
+    {
+      "slug": "tournament/power-play-7"
+    },
+    {
+      "slug": "tournament/usc-weekly-smash-73"
+    },
+    {
+      "slug": "tournament/beyblade-day-of-play-49-elimination-format-1"
+    },
+    {
+      "slug": "tournament/shield-breaker-rebirth-valhallan-esports"
+    },
+    {
+      "slug": "tournament/smash-on-the-harbour-251-end-of-2025-pr-season"
+    },
+    {
+      "slug": "tournament/new-smash-road-13"
+    },
+    {
+      "slug": "tournament/uvic-smash-ultimate-monthly-knee-november"
+    },
+    {
+      "slug": "tournament/100-3v3-dropshot"
+    },
+    {
+      "slug": "tournament/iron-fist-league-16"
+    },
+    {
+      "slug": "tournament/thaigeruppercut-2025-umvc3-side-tournament"
+    },
+    {
+      "slug": "tournament/shinerise-online-14"
+    },
+    {
+      "slug": "tournament/la-tea-party-6"
+    },
+    {
+      "slug": "tournament/plus-ultra-tournament-22"
+    },
+    {
+      "slug": "tournament/talk-smack-get-bodied-214"
+    },
+    {
+      "slug": "tournament/the-construct-214"
+    },
+    {
+      "slug": "tournament/kurai-2v2-teams-tournament"
+    },
+    {
+      "slug": "tournament/brighton-stock-ultimate-the-world-s-end-li"
+    },
+    {
+      "slug": "tournament/rivals-2-rookies-tournament-28"
+    },
+    {
+      "slug": "tournament/southside-sundays-152"
+    },
+    {
+      "slug": "tournament/rock-paper-scissors-tournament-2-1"
+    },
+    {
+      "slug": "tournament/sakura-shrine-2-2xko-tournament"
+    },
+    {
+      "slug": "tournament/los-de-casa-fin-de-temporada-ii"
+    },
+    {
+      "slug": "tournament/tournament-of-thrones-charlotte-edition-4"
+    },
+    {
+      "slug": "tournament/liga-juvenil-vgm-grupo-g-fecha-5"
+    },
+    {
+      "slug": "tournament/kaysan-s-showdown-viii"
+    },
+    {
+      "slug": "tournament/it-s-not-you-it-s-melee-32-friendsgiving"
+    },
+    {
+      "slug": "tournament/smash-league-2-2"
+    },
+    {
+      "slug": "tournament/uncancelable-a-montreal-melee-arcadian"
+    },
+    {
+      "slug": "tournament/salty-sunday-445"
+    },
+    {
+      "slug": "tournament/coastal-clash-31"
+    },
+    {
+      "slug": "tournament/neckoh-dojo-4"
+    },
+    {
+      "slug": "tournament/1-encontro-lbc"
+    },
+    {
+      "slug": "tournament/retro-galaxy-melee-4"
+    },
+    {
+      "slug": "tournament/super-smash-bros-arequipa-2025-break-point"
+    },
+    {
+      "slug": "tournament/gran-aether-t2-3"
+    },
+    {
+      "slug": "tournament/amateur-zone-7"
+    },
+    {
+      "slug": "tournament/ultimate-gaming-weeklies-2"
+    },
+    {
+      "slug": "tournament/playcoffee-league-s2-13"
+    },
+    {
+      "slug": "tournament/no-style-skirmish-november-2025"
+    },
+    {
+      "slug": "tournament/cierzone-43"
+    },
+    {
+      "slug": "tournament/team360-powerlifting-4-2025-tounament"
+    },
+    {
+      "slug": "tournament/funday-sunday-ep-52"
+    },
+    {
+      "slug": "tournament/taiko-turmoil-2"
+    },
+    {
+      "slug": "tournament/apasa-tournament-142"
+    },
+    {
+      "slug": "tournament/stone-city-carroll-gaming-edition"
+    },
+    {
+      "slug": "tournament/tekken-8-bazar-maracay"
+    },
+    {
+      "slug": "tournament/mkdpl-mkx-donde-inicio-todo-throwback-tournament-topsietegames"
+    },
+    {
+      "slug": "tournament/bnb-bujas-and-braga-9-o-tempo-dele"
+    },
+    {
+      "slug": "tournament/sunrise-league-5"
+    },
+    {
+      "slug": "tournament/overdrive-arena-xi"
+    },
+    {
+      "slug": "tournament/winter-wonder-fest"
+    },
+    {
+      "slug": "tournament/coliseo-smash-amateur-divisio-ii"
+    },
+    {
+      "slug": "tournament/session-se-228"
+    },
+    {
+      "slug": "tournament/okiflask-1-torneo-offline-2xko"
+    },
+    {
+      "slug": "tournament/bristol-s-basement-wild-rift-1"
+    },
+    {
+      "slug": "tournament/la-mansi-n-del-cobre-2-the-glory-4-the-copper"
+    },
+    {
+      "slug": "tournament/stockless-67"
+    },
+    {
+      "slug": "tournament/mjv-70"
+    },
+    {
+      "slug": "tournament/stomping-ground-3"
+    },
+    {
+      "slug": "tournament/smash-after-leaning-over-19"
+    },
+    {
+      "slug": "tournament/salt-weekly-au-caf-le-tourangeau-30-nov-2025"
+    },
+    {
+      "slug": "tournament/halmstad-heavies-special-the-last-weigh-in"
+    },
+    {
+      "slug": "tournament/house-of-smash-173-ultimate"
+    },
+    {
+      "slug": "tournament/0-2-smash-10"
+    },
+    {
+      "slug": "tournament/fgc-oulu-weekly-77"
+    },
+    {
+      "slug": "tournament/ranking-1309"
+    },
+    {
+      "slug": "tournament/mba-fight-series-november-tekken-8-gg-strive-granblue"
+    },
+    {
+      "slug": "tournament/battle-by-the-wey-12-festive-edition"
+    },
+    {
+      "slug": "tournament/made-up-rules-freeplay-4-sunday-30-11-2025"
+    },
+    {
+      "slug": "tournament/smash-ntnu-gl-shaugen-232"
+    },
+    {
+      "slug": "tournament/ves-padderidder-iii"
+    },
+    {
+      "slug": "tournament/smash-cup-flensburg-bonus-mini-edition-2"
+    },
+    {
+      "slug": "tournament/sonic-knuckles-tekken-8-tournament-tekken-sardegna"
+    },
+    {
+      "slug": "tournament/smash-palmanyola-5"
+    },
+    {
+      "slug": "tournament/acid-rain-1"
+    },
+    {
+      "slug": "tournament/ukc-fighters-7-wrapping-2025"
+    },
+    {
+      "slug": "tournament/smash-provence-1-du-chat-chouette-des-jeux"
+    },
+    {
+      "slug": "tournament/s-v-t-smash-vincere-tenebras-ix"
+    },
+    {
+      "slug": "tournament/-2834"
+    },
+    {
+      "slug": "tournament/geekfighters"
+    },
+    {
+      "slug": "tournament/rbb-project-15"
+    },
+    {
+      "slug": "tournament/gaming-fest-zvex-esport"
+    },
+    {
+      "slug": "tournament/lcq-dbsz-2025"
+    },
+    {
+      "slug": "tournament/beginner-beatdown-235"
+    },
+    {
+      "slug": "tournament/origin-clan-tournaments"
+    },
+    {
+      "slug": "tournament/usagi-market-23"
+    },
+    {
+      "slug": "tournament/quarks-tournament"
+    },
+    {
+      "slug": "tournament/online-onslaught-resurrection"
+    },
+    {
+      "slug": "tournament/jyp-pub-smash-chair-shot-pre-season-2"
+    },
+    {
+      "slug": "tournament/final-hit-2"
+    },
+    {
+      "slug": "tournament/uma-musume-1v1-crown-duel"
+    },
+    {
+      "slug": "tournament/midnight-mashers-doubles-d"
+    },
+    {
+      "slug": "tournament/the-venue-at-soho"
+    },
+    {
+      "slug": "tournament/midnight-on-monster-island-24"
+    },
+    {
+      "slug": "tournament/root-weekly-11-29-25"
+    },
+    {
+      "slug": "tournament/super-smash-saturday-34-1"
+    },
+    {
+      "slug": "tournament/pochisuma-8-7"
+    },
+    {
+      "slug": "tournament/5-the-athletic-combat"
+    },
+    {
+      "slug": "tournament/mindset-palooza"
+    },
+    {
+      "slug": "tournament/for-all-the-marbles-179"
+    },
+    {
+      "slug": "tournament/unga-world-warrior-2025-oceania-final"
+    },
+    {
+      "slug": "tournament/smash-after-dark-random-only-1"
+    },
+    {
+      "slug": "tournament/movistar-amateur"
+    },
+    {
+      "slug": "tournament/hollands-weekly-november-29"
+    },
+    {
+      "slug": "tournament/late-night-wifi-207"
+    },
+    {
+      "slug": "tournament/tekken-8-november-give-us-the-thanks-the-hot-spot-gaming-cafe"
+    },
+    {
+      "slug": "tournament/super-smash-saturdays-5-2"
+    },
+    {
+      "slug": "tournament/handsgiving-hov-holiday-byoc"
+    },
+    {
+      "slug": "tournament/16-22"
+    },
+    {
+      "slug": "tournament/cg-gaon-fest-2025"
+    },
+    {
+      "slug": "tournament/codename-blacksite-14"
+    },
+    {
+      "slug": "tournament/replay-rumble-30-thanksgiving-mystery"
+    },
+    {
+      "slug": "tournament/dbfz-pelea-por-los-terrenos"
+    },
+    {
+      "slug": "tournament/pacman-armada-monthly-tournament-2-1"
+    },
+    {
+      "slug": "tournament/underground-series-4"
+    },
+    {
+      "slug": "tournament/doatec-hold-that-10"
+    },
+    {
+      "slug": "tournament/kof2002-dorados-ranking-kof98"
+    },
+    {
+      "slug": "tournament/zouffl-presents-nero-s-coliseum-2"
+    },
+    {
+      "slug": "tournament/fatal-friends"
+    },
+    {
+      "slug": "tournament/chipped-out-14-singles"
+    },
+    {
+      "slug": "tournament/sf6-go-street-1"
+    },
+    {
+      "slug": "tournament/melee-at-night-874-doubles-night"
+    },
+    {
+      "slug": "tournament/tns-blazblue-central-fiction-tournament-5-pc"
+    },
+    {
+      "slug": "tournament/jcaste-turkey-circuit"
+    },
+    {
+      "slug": "tournament/rematch-competitive-series-superstar-saturday-5"
+    },
+    {
+      "slug": "tournament/110-girls-night-out-clubbing-women-characters-only"
+    },
+    {
+      "slug": "tournament/shorthop-saturday-12"
+    },
+    {
+      "slug": "tournament/the-grate-kirby-air-riders-tournament"
+    },
+    {
+      "slug": "tournament/port-4-denton-melee-12"
+    },
+    {
+      "slug": "tournament/last-stock-poyo-war-6"
+    },
+    {
+      "slug": "tournament/blast-zone-196"
+    },
+    {
+      "slug": "tournament/street-fighter-atlantic-cup-2025-lcq-nov-29th"
+    },
+    {
+      "slug": "tournament/the-losers-run-104-amateur-bracket"
+    },
+    {
+      "slug": "tournament/5-prize-the-diamond-league-15"
+    },
+    {
+      "slug": "tournament/smash-it-up-r99-1"
+    },
+    {
+      "slug": "tournament/super-smash-tourney-10"
+    },
+    {
+      "slug": "tournament/6-unibura-6"
+    },
+    {
+      "slug": "tournament/bftb-online-10-november-29-2025"
+    },
+    {
+      "slug": "tournament/training-ground-11-the-final-shot-2025-gbvsr"
+    },
+    {
+      "slug": "tournament/r-beginners-bracket-53"
+    },
+    {
+      "slug": "tournament/oops-all-blitzcrank"
+    },
+    {
+      "slug": "tournament/fwi-sea-fighters-9"
+    },
+    {
+      "slug": "tournament/100-3v3-nameless-weekly-rocket-rush-8-1"
+    },
+    {
+      "slug": "tournament/bugged-out-brawl-6-1"
+    },
+    {
+      "slug": "tournament/samurai-shodown-annual-donkey-soda-tournament-2025-x-s"
+    },
+    {
+      "slug": "tournament/rayenari-fatal-fury-cotw-01"
+    },
+    {
+      "slug": "tournament/465-prize-pool-maverick-mania-super-smash-bros-melee"
+    },
+    {
+      "slug": "tournament/the-dog-pit-11-40"
+    },
+    {
+      "slug": "tournament/gom-xlii-insert-vin-diesel-family-quote"
+    },
+    {
+      "slug": "tournament/platnite-185-thanksgiving-break"
+    },
+    {
+      "slug": "tournament/maverick-smash-33"
+    },
+    {
+      "slug": "tournament/ctm-steve-3"
+    },
+    {
+      "slug": "tournament/emicord-granblue-rising-tournament-finale"
+    },
+    {
+      "slug": "tournament/paragonline-street-fighter-6-3"
+    },
+    {
+      "slug": "tournament/boba-bird-fight-club-14"
+    },
+    {
+      "slug": "tournament/blood-for-the-blood-gods-6"
+    },
+    {
+      "slug": "tournament/rangeline-rush-3"
+    },
+    {
+      "slug": "tournament/100-take-charge-takedown"
+    },
+    {
+      "slug": "tournament/awg-bracket-reset-2-150-pot-1"
+    },
+    {
+      "slug": "tournament/weekly-tekken-team-battle-1"
+    },
+    {
+      "slug": "tournament/atonement-s23-9-11-29-25"
+    },
+    {
+      "slug": "tournament/the-farming-market-5-a-christmas-special"
+    },
+    {
+      "slug": "tournament/friday-night-saturday-176"
+    },
+    {
+      "slug": "tournament/weekly-team-battle"
+    },
+    {
+      "slug": "tournament/bodriocup-noche-del-lobo"
+    },
+    {
+      "slug": "tournament/g-weekly-saison-automne-2025-b-ta-semaine-11"
+    },
+    {
+      "slug": "tournament/city-of-mayhem-pc-86-dbfz"
+    },
+    {
+      "slug": "tournament/br-kumite-world-warrior-2025-brazil-regional-final"
+    },
+    {
+      "slug": "tournament/the-mothpit-8"
+    },
+    {
+      "slug": "tournament/fight-or-flight-113-steve-banned-region-locked-lan"
+    },
+    {
+      "slug": "tournament/phantom-series-act-cxvi"
+    },
+    {
+      "slug": "tournament/devil-may-strive-for-honor"
+    },
+    {
+      "slug": "tournament/coin-cup-2"
+    },
+    {
+      "slug": "tournament/utt-esports-smash-monthly"
+    },
+    {
+      "slug": "tournament/turnip-fest-2"
+    },
+    {
+      "slug": "tournament/smash-windu-s-222"
+    },
+    {
+      "slug": "tournament/snow-league-vol-3"
+    },
+    {
+      "slug": "tournament/tppo-night-slash-3"
+    },
+    {
+      "slug": "tournament/revival-blessing-x"
+    },
+    {
+      "slug": "tournament/gemu-no-osama-11"
+    },
+    {
+      "slug": "tournament/supa-fgc-tournament-10"
+    },
+    {
+      "slug": "tournament/tfr-weekly-7-pre-posada"
+    },
+    {
+      "slug": "tournament/kofxv-still-green-23"
+    },
+    {
+      "slug": "tournament/bec-cs2-5v5"
+    },
+    {
+      "slug": "tournament/wellington-fighting-games-meet-up-30-11-2025"
+    },
+    {
+      "slug": "tournament/left-asleep-4"
+    },
+    {
+      "slug": "tournament/mad-gear-hideout-01"
+    },
+    {
+      "slug": "tournament/uvo-local-12"
+    },
+    {
+      "slug": "tournament/lra-start-25-ba-start-arcade-and-taproom"
+    },
+    {
+      "slug": "tournament/kombat-zone-ranking-rush-top-8-tekken-8"
+    },
+    {
+      "slug": "tournament/flash-cup"
+    },
+    {
+      "slug": "tournament/finisterra-2025"
+    },
+    {
+      "slug": "tournament/tns-guilty-gear-xrd-rev-2-pc-13"
+    },
+    {
+      "slug": "tournament/team-vortex-pilot"
+    },
+    {
+      "slug": "tournament/twin-castles-55"
+    },
+    {
+      "slug": "tournament/smash-tide-x-civicon"
+    },
+    {
+      "slug": "tournament/combates-mortales-de-los-traviesos"
+    },
+    {
+      "slug": "tournament/monthly-godlike-esmond-1"
+    },
+    {
+      "slug": "tournament/the-wi-fi-side-beefvitational-10-doubles-prize-10-singles-prize"
+    },
+    {
+      "slug": "tournament/otw-melee-in-the-bank"
+    },
+    {
+      "slug": "tournament/lab-monster-79"
+    },
+    {
+      "slug": "tournament/lag-strive-league-s3-fecha-4-lcq"
+    },
+    {
+      "slug": "tournament/midnight-fight-v"
+    },
+    {
+      "slug": "tournament/the-great-socal-melting-pot-13"
+    },
+    {
+      "slug": "tournament/neon-dreams-tekken-3-1-x-tekken-8-saturday-bi-weekly-41"
+    },
+    {
+      "slug": "tournament/the-gonq-show-5"
+    },
+    {
+      "slug": "tournament/the-melee-corner-aag-5"
+    },
+    {
+      "slug": "tournament/mr-kisaragi-s-crystal-clash-8"
+    },
+    {
+      "slug": "tournament/rookie-battle-rift-s2-10-rvr"
+    },
+    {
+      "slug": "tournament/fgc-mtg-11-29-25"
+    },
+    {
+      "slug": "tournament/queen-city-grand-slam-november-2025"
+    },
+    {
+      "slug": "tournament/ubc-fgc-autumn-assault-3"
+    },
+    {
+      "slug": "tournament/palace-of-power-2"
+    },
+    {
+      "slug": "tournament/expo-kipon-xalapa-2025"
+    },
+    {
+      "slug": "tournament/the-laundromat-cycle-006"
+    },
+    {
+      "slug": "tournament/sour-stocks-1"
+    },
+    {
+      "slug": "tournament/starnin-pute-1"
+    },
+    {
+      "slug": "tournament/lunch-box-la-cueva-1"
+    },
+    {
+      "slug": "tournament/na-rivals-2-amateur-series-30"
+    },
+    {
+      "slug": "tournament/side-brawls-3"
+    },
+    {
+      "slug": "tournament/la-kame-choza-2"
+    },
+    {
+      "slug": "tournament/shrine-2"
+    },
+    {
+      "slug": "tournament/bad-habits-2"
+    },
+    {
+      "slug": "tournament/striving-at-flynn-s"
+    },
+    {
+      "slug": "tournament/gengar-smash-vortex-17"
+    },
+    {
+      "slug": "tournament/riverside-rumble-101"
+    },
+    {
+      "slug": "tournament/toy-box-s4-1"
+    },
+    {
+      "slug": "tournament/adapt-or-die"
+    },
+    {
+      "slug": "tournament/stx-battle-dojo-winter-2025-edition"
+    },
+    {
+      "slug": "tournament/shield-breaker-arcadian-2-valhallan-esports"
+    },
+    {
+      "slug": "tournament/wild-winter-tournament-november-25"
+    },
+    {
+      "slug": "tournament/da-banana-hut-2"
+    },
+    {
+      "slug": "tournament/strike-city-south-am-rica-battleground-qualifier-1"
+    },
+    {
+      "slug": "tournament/theory-of-relativity-november-2025-1"
+    },
+    {
+      "slug": "tournament/the-last-stock-part-2"
+    },
+    {
+      "slug": "tournament/venue-change-try-hards-zeus-backyard"
+    },
+    {
+      "slug": "tournament/street-fighter-6-denthreesixty-arcade-november-29th-markham-monthly"
+    },
+    {
+      "slug": "tournament/solid-c-minus-mystery-tournament-2025"
+    },
+    {
+      "slug": "tournament/pittsburgh-fgc-bi-weekly-17-hosted-by-sanctum-esports-cafe"
+    },
+    {
+      "slug": "tournament/battle-for-the-throne-48-messa"
+    },
+    {
+      "slug": "tournament/the-toledo-locals-83-cancelled"
+    },
+    {
+      "slug": "tournament/gameplay-monthly-4"
+    },
+    {
+      "slug": "tournament/nlg-miami-3"
+    },
+    {
+      "slug": "tournament/ragequit-returns-4"
+    },
+    {
+      "slug": "tournament/gold-standard-40"
+    },
+    {
+      "slug": "tournament/y-j-tourney-38-skillful-without-a-skill-tournament"
+    },
+    {
+      "slug": "tournament/lylat-quest"
+    },
+    {
+      "slug": "tournament/chicago-multiplex-flex-gaming-15"
+    },
+    {
+      "slug": "tournament/the-dumpster-135"
+    },
+    {
+      "slug": "tournament/cdg-online-4-cachorros-de-guerra"
+    },
+    {
+      "slug": "tournament/ludington-limelights-10-5"
+    },
+    {
+      "slug": "tournament/trollcup-1vs1-1"
+    },
+    {
+      "slug": "tournament/uvic-november-2025-monthly"
+    },
+    {
+      "slug": "tournament/smash-epoch-39"
+    },
+    {
+      "slug": "tournament/crater-clash-63"
+    },
+    {
+      "slug": "tournament/ssf-saturday-november-29th-2025"
+    },
+    {
+      "slug": "tournament/smash4chill"
+    },
+    {
+      "slug": "tournament/taverne-poitiers-saison-6-07"
+    },
+    {
+      "slug": "tournament/inland-empire-monthly-7"
+    },
+    {
+      "slug": "tournament/evergreen-smash-17-clip-cornucopia"
+    },
+    {
+      "slug": "tournament/tomieee-s-rumble-48"
+    },
+    {
+      "slug": "tournament/smash-od-n-2-2"
+    },
+    {
+      "slug": "tournament/sanctuary-pokemon-quarterly-november"
+    },
+    {
+      "slug": "tournament/last-stock-tournament-2025-s2-5"
+    },
+    {
+      "slug": "tournament/expo-anime-nogales-halloween-2025"
+    },
+    {
+      "slug": "tournament/torneo-con-causa-2"
+    },
+    {
+      "slug": "tournament/weekly-ni-oise-alt-f4-bar"
+    },
+    {
+      "slug": "tournament/final-duel-vendetta"
+    },
+    {
+      "slug": "tournament/euras-ii-37"
+    },
+    {
+      "slug": "tournament/tekken-8-amateur-tournament"
+    },
+    {
+      "slug": "tournament/warlock-punch-43"
+    },
+    {
+      "slug": "tournament/dal-dungeon-65"
+    },
+    {
+      "slug": "tournament/winter-gamer-cup"
+    },
+    {
+      "slug": "tournament/mid-hudson-mayhem-40"
+    },
+    {
+      "slug": "tournament/cancelled-due-to-weather-whiff-city-november-2025"
+    },
+    {
+      "slug": "tournament/smash-georgian-reborn-107-gcsa-cybergrizzlies"
+    },
+    {
+      "slug": "tournament/rising-empires-weeklies-145"
+    },
+    {
+      "slug": "tournament/fair-fest"
+    },
+    {
+      "slug": "tournament/torneo-otakut-n-2025"
+    },
+    {
+      "slug": "tournament/rinc-n-tostitos-by-jard-n-85-1"
+    },
+    {
+      "slug": "tournament/s-bado-sabadero-3"
+    },
+    {
+      "slug": "tournament/smash-potatoes-n-gravy-2025"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-smash-monthly-november"
+    },
+    {
+      "slug": "tournament/canakrn-invitational-2025"
+    },
+    {
+      "slug": "tournament/delfino-mango"
+    },
+    {
+      "slug": "tournament/the-cave-wfl-smackdown"
+    },
+    {
+      "slug": "tournament/behind-schedule-8-1"
+    },
+    {
+      "slug": "tournament/the-lounge-of-lethality"
+    },
+    {
+      "slug": "tournament/so-long-suckers-you-will-be-missed-region-gaming-s-last-event"
+    },
+    {
+      "slug": "tournament/november-29th-4v4-draft-tournament"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-beyblade-weekly-18"
+    },
+    {
+      "slug": "tournament/toguemon-tournament"
+    },
+    {
+      "slug": "tournament/clasificatorio-interpolitecnicos-3-cecyt-14"
+    },
+    {
+      "slug": "tournament/eclipse-64"
+    },
+    {
+      "slug": "tournament/nakamacon-2025-tournaments"
+    },
+    {
+      "slug": "tournament/paradox-fall-2025"
+    },
+    {
+      "slug": "tournament/ragnar-k-i"
+    },
+    {
+      "slug": "tournament/apollo-1-1"
+    },
+    {
+      "slug": "tournament/road-to-christmas-1"
+    },
+    {
+      "slug": "tournament/blu-prnt-57-1"
+    },
+    {
+      "slug": "tournament/tournoi-mariokart-8"
+    },
+    {
+      "slug": "tournament/suprem-io-topaz-tournament-2025"
+    },
+    {
+      "slug": "tournament/unite-legends-showdown-2025"
+    },
+    {
+      "slug": "tournament/world-s-end-gaming-presents-world-s-end-melee"
+    },
+    {
+      "slug": "tournament/taverna-do-smash-novembro-2025"
+    },
+    {
+      "slug": "tournament/-2825"
+    },
+    {
+      "slug": "tournament/winter-gamer-cup-1ra-edici-n"
+    },
+    {
+      "slug": "tournament/the-esg-monthly-41-the-fgc-event"
+    },
+    {
+      "slug": "tournament/the-crt-s04-ep-04"
+    },
+    {
+      "slug": "tournament/mana-brew-weekly-11-1"
+    },
+    {
+      "slug": "tournament/dash-bracket-fgc-5-read-the-payment-section"
+    },
+    {
+      "slug": "tournament/short-hop-saturdays-193"
+    },
+    {
+      "slug": "tournament/msg-tekken-gathering-tournament"
+    },
+    {
+      "slug": "tournament/umbrella-punch-7"
+    },
+    {
+      "slug": "tournament/rock-and-fights"
+    },
+    {
+      "slug": "tournament/lca-tri-mensual-fuyu-ni"
+    },
+    {
+      "slug": "tournament/encore-smash-monthly-50-250-pot-bonus"
+    },
+    {
+      "slug": "tournament/duel-links-dynasty-38"
+    },
+    {
+      "slug": "tournament/stellar-fragments"
+    },
+    {
+      "slug": "tournament/invasi-n-semanal-shadow-of-the-erdtree"
+    },
+    {
+      "slug": "tournament/norwich-knockout-2"
+    },
+    {
+      "slug": "tournament/hot-wheels-rocket-caliente-cup-clasificatorio-2"
+    },
+    {
+      "slug": "tournament/tropel-en-el-cafetal-vi"
+    },
+    {
+      "slug": "tournament/mr-mrs-vibe-s-monthly-smash-20-1"
+    },
+    {
+      "slug": "tournament/expo-color"
+    },
+    {
+      "slug": "tournament/osprey-campus-clash-57-thanksgiving-hangout"
+    },
+    {
+      "slug": "tournament/virtual-fighters-x-good-game-caf-2"
+    },
+    {
+      "slug": "tournament/mash-or-die-43"
+    },
+    {
+      "slug": "tournament/smashbyte"
+    },
+    {
+      "slug": "tournament/digisoul-17"
+    },
+    {
+      "slug": "tournament/world-warrior-2025-japan-4-1"
+    },
+    {
+      "slug": "tournament/redirect-3v3-monthly-29-100"
+    },
+    {
+      "slug": "tournament/copa-aurora-4"
+    },
+    {
+      "slug": "tournament/rogafight-online-testing-grounds-3"
+    },
+    {
+      "slug": "tournament/puglia-fgc-local-4"
+    },
+    {
+      "slug": "tournament/vspt-8-1"
+    },
+    {
+      "slug": "tournament/invicta-fighters-43-se-o-king-assim-t-o-bom-onde-est-o-king-2"
+    },
+    {
+      "slug": "tournament/ggbergen-292"
+    },
+    {
+      "slug": "tournament/tournament-tck-2-league-s2-t1"
+    },
+    {
+      "slug": "tournament/fluxr-smash-monthly-6"
+    },
+    {
+      "slug": "tournament/le-r-glement-de-comptoir-3"
+    },
+    {
+      "slug": "tournament/oracle-e-sports-ascension"
+    },
+    {
+      "slug": "tournament/enib-hagar-tradition"
+    },
+    {
+      "slug": "tournament/tws-ganon-s-castle"
+    },
+    {
+      "slug": "tournament/japan-touch-2025-by-niidfr"
+    },
+    {
+      "slug": "tournament/final-de-liga-smash-o-higgins-2025"
+    },
+    {
+      "slug": "tournament/knockaut-area-52-edition"
+    },
+    {
+      "slug": "tournament/light-the-fuse"
+    },
+    {
+      "slug": "tournament/pokeparty"
+    },
+    {
+      "slug": "tournament/nas-winner-tournament"
+    },
+    {
+      "slug": "tournament/follow-up-n-rnberg-treff-14"
+    },
+    {
+      "slug": "tournament/guilty-gear-strive-nov-2025-bundesbattle-s3-qualifier-4"
+    },
+    {
+      "slug": "tournament/battle-for-the-crown-30-squad-strike-edition"
+    },
+    {
+      "slug": "tournament/guilty-gear-strive-november-2025-bundesbattle-s3-qualifier-4-1"
+    },
+    {
+      "slug": "tournament/zoner-s-paradise-60"
+    },
+    {
+      "slug": "tournament/smashon-galleon-82"
+    },
+    {
+      "slug": "tournament/tekken-8-monthly-bern-07"
+    },
+    {
+      "slug": "tournament/2xko-mithra-s-champions-tournament-5"
+    },
+    {
+      "slug": "tournament/joutes-de-noel"
+    },
+    {
+      "slug": "tournament/european-rivals-2-championship-series-online-4"
+    },
+    {
+      "slug": "tournament/vanquished-2"
+    },
+    {
+      "slug": "tournament/fighting-game-dojo-november-25"
+    },
+    {
+      "slug": "tournament/2-powerspike-2xko"
+    },
+    {
+      "slug": "tournament/super-super-n-rre-bros"
+    },
+    {
+      "slug": "tournament/dojo-wannabe-monthly-12"
+    },
+    {
+      "slug": "tournament/aubycup-world-warrior-2025-asia-east-regional-final"
+    },
+    {
+      "slug": "tournament/super-smash-bxl-xv"
+    },
+    {
+      "slug": "tournament/downtown-smash-4-1"
+    },
+    {
+      "slug": "tournament/epitech-chase-30"
+    },
+    {
+      "slug": "tournament/atomic-buster"
+    },
+    {
+      "slug": "tournament/tales-of-the-abyss-ammirando-l-antico-bacino"
+    },
+    {
+      "slug": "tournament/marasmash-31"
+    },
+    {
+      "slug": "tournament/smashology-x-goto-10-1-10"
+    },
+    {
+      "slug": "tournament/the-bunker-6"
+    },
+    {
+      "slug": "tournament/game-de-dahu-2-1"
+    },
+    {
+      "slug": "tournament/niz-rising-35"
+    },
+    {
+      "slug": "tournament/the-queen-s-duel"
+    },
+    {
+      "slug": "tournament/bsk-season-clash-1"
+    },
+    {
+      "slug": "tournament/enib-hagar-4"
+    },
+    {
+      "slug": "tournament/japan-touch-2025-by-niidfr-1"
+    },
+    {
+      "slug": "tournament/la-table-smash-2"
+    },
+    {
+      "slug": "tournament/rayou-tournament"
+    },
+    {
+      "slug": "tournament/fgc-trollh-ttan-x-bytefest-lan-2025"
+    },
+    {
+      "slug": "tournament/chamber-champions-4-shake-your-furry-friend"
+    },
+    {
+      "slug": "tournament/sherry-showdown-8-zambomba-throne"
+    },
+    {
+      "slug": "tournament/lxg-116"
+    },
+    {
+      "slug": "tournament/mindset-2025"
+    },
+    {
+      "slug": "tournament/meteor-smash-13-2"
+    },
+    {
+      "slug": "tournament/smash-masterclass-5"
+    },
+    {
+      "slug": "tournament/tekken-8-heathaze-2025-4"
+    },
+    {
+      "slug": "tournament/sunrise-2025-2"
+    },
+    {
+      "slug": "tournament/berkeley-ultimate-smashfest-36-parry-gg-mirror"
+    },
+    {
+      "slug": "tournament/berkeley-ultimate-smashfest-37-parry-gg-mirror"
+    },
+    {
+      "slug": "tournament/offstage-bi-weeklies-70"
+    },
+    {
+      "slug": "tournament/big-bang-weekly-series-w58"
+    },
+    {
+      "slug": "tournament/footsies-tournament-tgu2025"
+    },
+    {
+      "slug": "tournament/minecraft-bed-wars-2"
+    },
+    {
+      "slug": "tournament/fdlt-x-burger-king-tournament"
+    },
+    {
+      "slug": "tournament/ea-fc-26-tournament-var37-003"
+    },
+    {
+      "slug": "tournament/melee-after-night-4"
+    },
+    {
+      "slug": "tournament/beijing-smash-ultimate-singles-235"
+    },
+    {
+      "slug": "tournament/wtx-friday-late-night-smackdown"
+    },
+    {
+      "slug": "tournament/midnight-mashers-227"
+    },
+    {
+      "slug": "tournament/inorbit-xliii"
+    },
+    {
+      "slug": "tournament/fade-friday-w88-we-are-back-again-i-swear"
+    },
+    {
+      "slug": "tournament/autopilot-club-33"
+    },
+    {
+      "slug": "tournament/midweek-melee-6-1"
+    },
+    {
+      "slug": "tournament/harveitational-2"
+    },
+    {
+      "slug": "tournament/blasting-off-again-33"
+    },
+    {
+      "slug": "tournament/29-333"
+    },
+    {
+      "slug": "tournament/making-god-s-smash"
+    },
+    {
+      "slug": "tournament/atlantis-series"
+    },
+    {
+      "slug": "tournament/hksbc-rumble-royale-13"
+    },
+    {
+      "slug": "tournament/lfg-netplay-weeklies-20"
+    },
+    {
+      "slug": "tournament/costa-combat-3"
+    },
+    {
+      "slug": "tournament/melee-at-night-873"
+    },
+    {
+      "slug": "tournament/shuuten-tokyo-25"
+    },
+    {
+      "slug": "tournament/full-steam-vengeance-homecoming-northern-migration"
+    },
+    {
+      "slug": "tournament/night-fight-kdd-7-barcelona"
+    },
+    {
+      "slug": "tournament/rtc-tounament-29-11"
+    },
+    {
+      "slug": "tournament/2-kinsai2"
+    },
+    {
+      "slug": "tournament/pokemon-league-challenges-trc-november-2025"
+    },
+    {
+      "slug": "tournament/rage-quit-4-4"
+    },
+    {
+      "slug": "tournament/the-c-stick-69"
+    },
+    {
+      "slug": "tournament/rivals-of-eros-18"
+    },
+    {
+      "slug": "tournament/ubc-weekly-177"
+    },
+    {
+      "slug": "tournament/night-of-reapers-19"
+    },
+    {
+      "slug": "tournament/zent-online-funny-edition-10"
+    },
+    {
+      "slug": "tournament/shoryu-x-tanderscon-tanders-shodown"
+    },
+    {
+      "slug": "tournament/the-30th-super-smashbowl"
+    },
+    {
+      "slug": "tournament/sumidero-relamp-go-148"
+    },
+    {
+      "slug": "tournament/uvic-smash-ultimate-99-5"
+    },
+    {
+      "slug": "tournament/run-it-back-51-1"
+    },
+    {
+      "slug": "tournament/melee-saga-54-the-return"
+    },
+    {
+      "slug": "tournament/smash-champions-7"
+    },
+    {
+      "slug": "tournament/power-shield-13-turbo-edition"
+    },
+    {
+      "slug": "tournament/usu-weekly-cache-bash-turkey-day-fall-25"
+    },
+    {
+      "slug": "tournament/fun-friday-smash-ft-reg-doubles-black-friday-edition"
+    },
+    {
+      "slug": "tournament/rok-esports-center-november-28th-120"
+    },
+    {
+      "slug": "tournament/tc-presents-nexusknockout-friday-night-fights-week-12"
+    },
+    {
+      "slug": "tournament/st-albert-arcade-42"
+    },
+    {
+      "slug": "tournament/flynn-s-arcade-182"
+    },
+    {
+      "slug": "tournament/suplex-105"
+    },
+    {
+      "slug": "tournament/totl-fight-night-36"
+    },
+    {
+      "slug": "tournament/adiel-s-fest-4-featured-leo-s-house-1-smash-burguers-presents-eliel-revenge"
+    },
+    {
+      "slug": "tournament/viernes-de-fight-club-12-royalty-house"
+    },
+    {
+      "slug": "tournament/100-double-commit-1v1-18"
+    },
+    {
+      "slug": "tournament/the-grimer-s-oasis-151"
+    },
+    {
+      "slug": "tournament/no-frames-given-tekken-8-44"
+    },
+    {
+      "slug": "tournament/snack-smash-5-1"
+    },
+    {
+      "slug": "tournament/rematch-competitive-series-footy-friday-15"
+    },
+    {
+      "slug": "tournament/11-60"
+    },
+    {
+      "slug": "tournament/sock-stars-23"
+    },
+    {
+      "slug": "tournament/andros-andromeda-fgc-23"
+    },
+    {
+      "slug": "tournament/latin-melee-club-4"
+    },
+    {
+      "slug": "tournament/rayenari-ssbu-165"
+    },
+    {
+      "slug": "tournament/tales-of-the-final-stock-4"
+    },
+    {
+      "slug": "tournament/up-the-block-109"
+    },
+    {
+      "slug": "tournament/cuna-de-lobos-31-fatal-fury-city-of-the-wolves-na-only"
+    },
+    {
+      "slug": "tournament/winners-side-60"
+    },
+    {
+      "slug": "tournament/friesday-135"
+    },
+    {
+      "slug": "tournament/dare-to-dair-2"
+    },
+    {
+      "slug": "tournament/tns-umvc3-ratio-tourney-19"
+    },
+    {
+      "slug": "tournament/strike-35"
+    },
+    {
+      "slug": "tournament/dare-to-dair-3"
+    },
+    {
+      "slug": "tournament/sct-esports-2025-26-smash-clash-thrash-4-1"
+    },
+    {
+      "slug": "tournament/live-free-or-d-i-84"
+    },
+    {
+      "slug": "tournament/altea-s-tournament"
+    },
+    {
+      "slug": "tournament/that-s-f-air-spinoff-ep-6-black-friday-ii"
+    },
+    {
+      "slug": "tournament/paragonline-gbvsr-93"
+    },
+    {
+      "slug": "tournament/csl-tekken-8-17"
+    },
+    {
+      "slug": "tournament/tfc-locals-90"
+    },
+    {
+      "slug": "tournament/do-or-di-come-ready-tucson-3"
+    },
+    {
+      "slug": "tournament/tripoint-306"
+    },
+    {
+      "slug": "tournament/freakbob-funhouse-2-black-friday-special"
+    },
+    {
+      "slug": "tournament/dominion-rivals-kingdom-of-fighters"
+    },
+    {
+      "slug": "tournament/impact-major-2"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-anime-weekly-19"
+    },
+    {
+      "slug": "tournament/mana-grounds-mk-world-extravaganza"
+    },
+    {
+      "slug": "tournament/elite-smash-fridays-248"
+    },
+    {
+      "slug": "tournament/pho-tai-melee-123"
+    },
+    {
+      "slug": "tournament/somehow-an-even-more-evil-friday"
+    },
+    {
+      "slug": "tournament/bridge-weeklies-game-night"
+    },
+    {
+      "slug": "tournament/hold-the-fort-84"
+    },
+    {
+      "slug": "tournament/battle-city-weekly-do-it-will"
+    },
+    {
+      "slug": "tournament/true-combo-weeklies-46"
+    },
+    {
+      "slug": "tournament/back-to-the-lab-again-33-blazblue-central-fiction-1"
+    },
+    {
+      "slug": "tournament/the-old-ways-2"
+    },
+    {
+      "slug": "tournament/gryphon-gaming-smash-bros-fall-2025-week-7-5"
+    },
+    {
+      "slug": "tournament/jac-smash-ultimate-167"
+    },
+    {
+      "slug": "tournament/melee-randomizer-sotw-3"
+    },
+    {
+      "slug": "tournament/vermilion-gates-november-2025"
+    },
+    {
+      "slug": "tournament/saguenay-fgc-saison-3-offline-4"
+    },
+    {
+      "slug": "tournament/aesthetic-fridays-weekly-32"
+    },
+    {
+      "slug": "tournament/lca-pre-tri-mensual-fuyu-ni"
+    },
+    {
+      "slug": "tournament/half-half-12"
+    },
+    {
+      "slug": "tournament/smash-ball-z-7"
+    },
+    {
+      "slug": "tournament/baccpack-s-brawl-guilty-gear-strive-177"
+    },
+    {
+      "slug": "tournament/dmvhs-fortnite-fridays"
+    },
+    {
+      "slug": "tournament/run-it-back-black-friday"
+    },
+    {
+      "slug": "tournament/smash-saglac-weekly-12-season-10"
+    },
+    {
+      "slug": "tournament/hog-moonlight-134"
+    },
+    {
+      "slug": "tournament/cross-up-central-4-d4l"
+    },
+    {
+      "slug": "tournament/chrome-s-colosseum-2-switcharoo"
+    },
+    {
+      "slug": "tournament/guilty-gear-strive-monthly-nov-2025"
+    },
+    {
+      "slug": "tournament/kombat-zone-king-of-iron-fist-tournament-11-tekken-8"
+    },
+    {
+      "slug": "tournament/piranha-garden-7"
+    },
+    {
+      "slug": "tournament/brock-smash-meet-195-feat-crew-battle"
+    },
+    {
+      "slug": "tournament/ace-smash-125"
+    },
+    {
+      "slug": "tournament/kingston-kerfuffle-51"
+    },
+    {
+      "slug": "tournament/quantum-dailies-492"
+    },
+    {
+      "slug": "tournament/green-door-smash-173"
+    },
+    {
+      "slug": "tournament/st-george-showdown-13-ultimate-melee"
+    },
+    {
+      "slug": "tournament/slap-happy-netplay-busters-5"
+    },
+    {
+      "slug": "tournament/melty-sweep-71"
+    },
+    {
+      "slug": "tournament/350-free-for-all-95"
+    },
+    {
+      "slug": "tournament/dayton-friday-fights-30"
+    },
+    {
+      "slug": "tournament/uca-bi-weekly-4-fin-de-semestre-2025"
+    },
+    {
+      "slug": "tournament/adventure-b-airs-511-bairs-on-the-28th"
+    },
+    {
+      "slug": "tournament/gamezone-monthly-8"
+    },
+    {
+      "slug": "tournament/fighting-monthlies-christchurch-2025-november-edition"
+    },
+    {
+      "slug": "tournament/this-is-a-test-event"
+    },
+    {
+      "slug": "tournament/mundo-cartas-8-the-last-one-of-the-year"
+    },
+    {
+      "slug": "tournament/thejaltaleague-ironclad-tekken-8-tournament-12"
+    },
+    {
+      "slug": "tournament/lanmn-sie"
+    },
+    {
+      "slug": "tournament/run-it-down-mid-weeklies-8"
+    },
+    {
+      "slug": "tournament/firebird-friday-6"
+    },
+    {
+      "slug": "tournament/fly-high-5-hosted-by-mrc-400-free-entry"
+    },
+    {
+      "slug": "tournament/primeiro-encontro-de-marombas-smasheiros"
+    },
+    {
+      "slug": "tournament/edo-rush-duel-weekly-38"
+    },
+    {
+      "slug": "tournament/chez-damien-33"
+    },
+    {
+      "slug": "tournament/newgate-41"
+    },
+    {
+      "slug": "tournament/bagarre-fest-3"
+    },
+    {
+      "slug": "tournament/stoke-smash-66-1"
+    },
+    {
+      "slug": "tournament/ooc-street-fighter-6-eu-qualifier-1"
+    },
+    {
+      "slug": "tournament/minish-x-6"
+    },
+    {
+      "slug": "tournament/aethernity-46"
+    },
+    {
+      "slug": "tournament/le-gymnase-lv-comme-louis-vuitton"
+    },
+    {
+      "slug": "tournament/weekly-fun-4-smashdown"
+    },
+    {
+      "slug": "tournament/dawnpath-s1-10"
+    },
+    {
+      "slug": "tournament/banje-guk-ju-ui-cheolgwon-daehoe-1"
+    },
+    {
+      "slug": "tournament/smash-sur-mer-weekly-204"
+    },
+    {
+      "slug": "tournament/rixe-smash-essec"
+    },
+    {
+      "slug": "tournament/bathys-mash-5"
+    },
+    {
+      "slug": "tournament/limoges-laser-league-bi-weekly-74"
+    },
+    {
+      "slug": "tournament/gts-genix-s-turnabout-smash-13"
+    },
+    {
+      "slug": "tournament/hubdies-n-275"
+    },
+    {
+      "slug": "tournament/tct-session-3-kirby-et-pok-mon"
+    },
+    {
+      "slug": "tournament/all-comers-open-tournaments"
+    },
+    {
+      "slug": "tournament/smash-night-at-prodigy-207"
+    },
+    {
+      "slug": "tournament/the-basement-40"
+    },
+    {
+      "slug": "tournament/dashdances-weekly-67"
+    },
+    {
+      "slug": "tournament/hill-top-zone-81"
+    },
+    {
+      "slug": "tournament/weekl-e-bou-s8-9"
+    },
+    {
+      "slug": "tournament/smashitoclub-4-torneo-amateur-smash-ultimate-pucv"
+    },
+    {
+      "slug": "tournament/last-hit-33-pr-ganon-s-castle"
+    },
+    {
+      "slug": "tournament/pns-bloombagarre-28-nov"
+    },
+    {
+      "slug": "tournament/pyro-series-29"
+    },
+    {
+      "slug": "tournament/la-zapater-a-44"
+    },
+    {
+      "slug": "tournament/area52-2025-ssbu-37"
+    },
+    {
+      "slug": "tournament/rogasmash-347"
+    },
+    {
+      "slug": "tournament/castlegames-friday-night-showdown-november-4"
+    },
+    {
+      "slug": "tournament/hardreads-on-fridays-week-48-2025-ultra-street-fighter-iv"
+    },
+    {
+      "slug": "tournament/ccmt-93-letzter-zauberspruch"
+    },
+    {
+      "slug": "tournament/coregamertreff-weekly-freitags-69-bonus-edition-50-pot-bonus"
+    },
+    {
+      "slug": "tournament/gran-arbol-n-17"
+    },
+    {
+      "slug": "tournament/riyadhsmashers-169-esporttent"
+    },
+    {
+      "slug": "tournament/lorem-ipsum-page-62"
+    },
+    {
+      "slug": "tournament/ajierro-weekly-series-8"
+    },
+    {
+      "slug": "tournament/wasteland-weekly-12"
+    },
+    {
+      "slug": "tournament/clandestine-tourney-online-el-mundo-al-rev-s-edition"
+    },
+    {
+      "slug": "tournament/fns-279"
+    },
+    {
+      "slug": "tournament/local-smash-dojo-173"
+    },
+    {
+      "slug": "tournament/cega-das-h-ttest-du-tekken-k-nnen-6-dhdtk-kwadrat-edition"
+    },
+    {
+      "slug": "tournament/key-to-victory-weekly-92"
+    },
+    {
+      "slug": "tournament/rivals-of-d-ren-xl"
+    },
+    {
+      "slug": "tournament/stranger-spins-pocket-edition-20"
+    },
+    {
+      "slug": "tournament/grotto-of-dreams-2"
+    },
+    {
+      "slug": "tournament/clinic-weekly-8"
+    },
+    {
+      "slug": "tournament/bayt-al-smash-3"
+    },
+    {
+      "slug": "tournament/st-paul-s-showdown-stranger-things-5"
+    },
+    {
+      "slug": "tournament/citismash-28-11-2025"
+    },
+    {
+      "slug": "tournament/torneo-de-lastima-volumen-2"
+    },
+    {
+      "slug": "tournament/anc-smashweekly-271"
+    },
+    {
+      "slug": "tournament/bremen-weekly-ultimate-186-mini-edition"
+    },
+    {
+      "slug": "tournament/bunker-fights-28-11-2025"
+    },
+    {
+      "slug": "tournament/rayan-s-pool-1"
+    },
+    {
+      "slug": "tournament/fun-times-18"
+    },
+    {
+      "slug": "tournament/la-salle-du-temps-de-luxe"
+    },
+    {
+      "slug": "tournament/kachow-kup-27-buy-one"
+    },
+    {
+      "slug": "tournament/mjolner-4"
+    },
+    {
+      "slug": "tournament/314-act"
+    },
+    {
+      "slug": "tournament/smash-114-1"
+    },
+    {
+      "slug": "tournament/sea-fighters-13"
+    },
+    {
+      "slug": "tournament/victoria-melee-end-of-year-awards"
+    },
+    {
+      "slug": "tournament/junior-college-edition"
+    },
+    {
+      "slug": "tournament/the-sitdown-3"
+    },
+    {
+      "slug": "tournament/next-level-esports-community-fgc-clash"
+    },
+    {
+      "slug": "tournament/169-1"
+    },
+    {
+      "slug": "tournament/glory-4"
+    },
+    {
+      "slug": "tournament/28-332"
+    },
+    {
+      "slug": "tournament/hitbox-2-the-cave-coffee"
+    },
+    {
+      "slug": "tournament/the-stomping-ground-72"
+    },
+    {
+      "slug": "tournament/dangle-extreme-masters-6-a-dangler-s-return"
+    },
+    {
+      "slug": "tournament/midnight-mashers-226"
+    },
+    {
+      "slug": "tournament/artic-games-ygo-duel-links"
+    },
+    {
+      "slug": "tournament/tgu-2025"
+    },
+    {
+      "slug": "tournament/thanksgiving-bracket"
+    },
+    {
+      "slug": "tournament/juicebox-28"
+    },
+    {
+      "slug": "tournament/melee-at-night-872"
+    },
+    {
+      "slug": "tournament/inacon-2"
+    },
+    {
+      "slug": "tournament/ubc-melee-weekly-77-revenge-of-the-falcos"
+    },
+    {
+      "slug": "tournament/short-hop-169"
+    },
+    {
+      "slug": "tournament/tds-x-sakura-smash-30"
+    },
+    {
+      "slug": "tournament/fatal-fury-strike-city-no-mercy-1"
+    },
+    {
+      "slug": "tournament/zent-online-internal-edition-8"
+    },
+    {
+      "slug": "tournament/sfu-rivals-thursdays-14-2025-finale"
+    },
+    {
+      "slug": "tournament/dash-attack-the-sequel-17-1"
+    },
+    {
+      "slug": "tournament/piplup-kart-34"
+    },
+    {
+      "slug": "tournament/ace-station-2025-linea-2-vigesimo-tercera-estaci-n"
+    },
+    {
+      "slug": "tournament/uwaterloo-ultimate-fall-2025-week-11-early-posting-not-my-t-o"
+    },
+    {
+      "slug": "tournament/infernal-arena-6"
+    },
+    {
+      "slug": "tournament/jungle-diff-5"
+    },
+    {
+      "slug": "tournament/2game-presenta-sushi-de-delf-n-premium-grandes-finales-noviembre-2025"
+    },
+    {
+      "slug": "tournament/kazzet-weekly-54"
+    },
+    {
+      "slug": "tournament/paragonline-tekken-8-lxxxviii"
+    },
+    {
+      "slug": "tournament/super-smash-bros-mayday-47"
+    },
+    {
+      "slug": "tournament/the-wolf-series-78"
+    },
+    {
+      "slug": "tournament/la-capsula-semanal-8"
+    },
+    {
+      "slug": "tournament/shadow-express-6"
+    },
+    {
+      "slug": "tournament/tempo-avenue-r-182-secret-santa-draw-and-reverse-mains"
+    },
+    {
+      "slug": "tournament/beyond-the-gate-79"
+    },
+    {
+      "slug": "tournament/niagara-falls-monthly-5-tournament"
+    },
+    {
+      "slug": "tournament/ne-ultimate-weekly-145-ft-rivals-of-aether-2"
+    },
+    {
+      "slug": "tournament/sigad-weekly-100"
+    },
+    {
+      "slug": "tournament/road-to-lcq-2025-novatos"
+    },
+    {
+      "slug": "tournament/sarnia-smash-series-dbe-190"
+    },
+    {
+      "slug": "tournament/ssbm-sf6-dreamhack-stockholm-2025"
+    },
+    {
+      "slug": "tournament/jinzo-frogly-22"
+    },
+    {
+      "slug": "tournament/esg-smash-ultimate-weekly-227"
+    },
+    {
+      "slug": "tournament/arena-outworld-5-edi-o-pontos-1"
+    },
+    {
+      "slug": "tournament/thanksgiving-marvel-rivals-event-18vs18-gamemode"
+    },
+    {
+      "slug": "tournament/quantum-rush-87"
+    },
+    {
+      "slug": "tournament/pst-battle-tower-pr-last-hit"
+    },
+    {
+      "slug": "tournament/local-of-lafayette-226"
+    },
+    {
+      "slug": "tournament/salt-water-smash-360"
+    },
+    {
+      "slug": "tournament/djdm-cjela-25"
+    },
+    {
+      "slug": "tournament/dsf-season-2-9"
+    },
+    {
+      "slug": "tournament/chaos-dragon-3"
+    },
+    {
+      "slug": "tournament/up-b-arn-s08-14"
+    },
+    {
+      "slug": "tournament/fragsmash-weekly-147"
+    },
+    {
+      "slug": "tournament/rebirthcup-s4-9"
+    },
+    {
+      "slug": "tournament/tangitainal-16-rising-of-the-turkey-moon"
+    },
+    {
+      "slug": "tournament/weekly-l-188-tarik-venceu-o-lxko-2025"
+    },
+    {
+      "slug": "tournament/cherbourg-weekly-7"
+    },
+    {
+      "slug": "tournament/jueves-de-tryhardear"
+    },
+    {
+      "slug": "tournament/break-em-all-4"
+    },
+    {
+      "slug": "tournament/tech-sur-la-moquette-64-1-stack-de-weekly"
+    },
+    {
+      "slug": "tournament/almancup-262"
+    },
+    {
+      "slug": "tournament/manabar-weekly-2025-46"
+    },
+    {
+      "slug": "tournament/black-country-foundry-24"
+    },
+    {
+      "slug": "tournament/weekly-kong-4"
+    },
+    {
+      "slug": "tournament/leviathan-tournament-9"
+    },
+    {
+      "slug": "tournament/set-reset-tekken-8-54"
+    },
+    {
+      "slug": "tournament/neomax-2025-47-nottingham-fgc-weekly"
+    },
+    {
+      "slug": "tournament/smash-open-world-11"
+    },
+    {
+      "slug": "tournament/jackpot-mkworld-2"
+    },
+    {
+      "slug": "tournament/strike-zone-november-27th"
+    },
+    {
+      "slug": "tournament/toblerone-tangerine-thursdays-191-eu-event"
+    },
+    {
+      "slug": "tournament/brown-thomas-thursday-12-university-of-limerick"
+    },
+    {
+      "slug": "tournament/roar-kad-4"
+    },
+    {
+      "slug": "tournament/saucismash-ng-241-ultimate-weekly-lyon"
+    },
+    {
+      "slug": "tournament/get-ready-s2-42"
+    },
+    {
+      "slug": "tournament/tud-thur2day-throwdown"
+    },
+    {
+      "slug": "tournament/slay-o-clock-30"
+    },
+    {
+      "slug": "tournament/jeden-donnerstag-reloaded-277"
+    },
+    {
+      "slug": "tournament/jokoa-161"
+    },
+    {
+      "slug": "tournament/street-fighter-6-le-dojo-club-watchparty-sfleu-56-1"
+    },
+    {
+      "slug": "tournament/mid-level-mashdown-36"
+    },
+    {
+      "slug": "tournament/nordic-arcadian-series-90"
+    },
+    {
+      "slug": "tournament/jab-check-edition-reverse-main-1"
+    },
+    {
+      "slug": "tournament/muc-allstars-9"
+    },
+    {
+      "slug": "tournament/cyanis-war-returns"
+    },
+    {
+      "slug": "tournament/daddel-donnerstag-30"
+    },
+    {
+      "slug": "tournament/alpine-warfare"
+    },
+    {
+      "slug": "tournament/cega-smash-ultimate-weekly-58-froggy-bd-eddition"
+    },
+    {
+      "slug": "tournament/frente-euskadi-12"
+    },
+    {
+      "slug": "tournament/saga-lan-party-2025"
+    },
+    {
+      "slug": "tournament/inside-the-vortex-35"
+    },
+    {
+      "slug": "tournament/ltfgc-localmotive-2511"
+    },
+    {
+      "slug": "tournament/lounge-angle-60"
+    },
+    {
+      "slug": "tournament/ssbu-le-retour"
+    },
+    {
+      "slug": "tournament/inter-linces-s-per-smash-bros-ultimate"
+    },
+    {
+      "slug": "tournament/smeshtre-training-grounds-scontri-settimanali-03-2"
+    },
+    {
+      "slug": "tournament/fun-times-17"
+    },
+    {
+      "slug": "tournament/paradise-cup-98"
+    },
+    {
+      "slug": "tournament/hit-140-maesuma-hit-140"
+    },
+    {
+      "slug": "tournament/shibuya-g-g-smash-weekly-39"
+    },
+    {
+      "slug": "tournament/fighting-spirits-netherworld-casual-fighting-games-november-2025"
+    },
+    {
+      "slug": "tournament/27-331"
+    },
+    {
+      "slug": "tournament/smash-burnside-38"
+    },
+    {
+      "slug": "tournament/launceston-smash-club-45"
+    },
+    {
+      "slug": "tournament/castle-smashers-143-thinking-of-a-funny-name-come-back-later"
+    },
+    {
+      "slug": "tournament/thrust-joven-7"
+    },
+    {
+      "slug": "tournament/smash-ultimate-11-28-2025"
+    },
+    {
+      "slug": "tournament/midnight-mashers-225"
+    },
+    {
+      "slug": "tournament/wild-smash-wednesday-165"
+    },
+    {
+      "slug": "tournament/jackrabbit-stew-channel-surfin-18"
+    },
+    {
+      "slug": "tournament/pr-sarb-11-26-vf5-revo-ws"
+    },
+    {
+      "slug": "tournament/cornerstone-84"
+    },
+    {
+      "slug": "tournament/coopers-irvine-ssbu-weekly-143"
+    },
+    {
+      "slug": "tournament/wnf-2025-online-ep-47"
+    },
+    {
+      "slug": "tournament/melee-at-night-871"
+    },
+    {
+      "slug": "tournament/for-all-the-marbles-178"
+    },
+    {
+      "slug": "tournament/guildhouse-weekly-203-norcal-ssbu-ggst-weekly"
+    },
+    {
+      "slug": "tournament/game-lab-smash-198-because-we-dont-wanna-do-it-after-thanksgiving-hangover"
+    },
+    {
+      "slug": "tournament/torneo-omg-pre-power-ranking-invierno-2025"
+    },
+    {
+      "slug": "tournament/tryhaaards-24-this-is-my-new-rage"
+    },
+    {
+      "slug": "tournament/revolution-at-pofc-15"
+    },
+    {
+      "slug": "tournament/theater-throwdown-59"
+    },
+    {
+      "slug": "tournament/giga-shad-s-big-tournament-extravaganza-5"
+    },
+    {
+      "slug": "tournament/wavedash-wednesday-179"
+    },
+    {
+      "slug": "tournament/red-deer-smash-258"
+    },
+    {
+      "slug": "tournament/fire-strike-dreamers-fight-nights-105"
+    },
+    {
+      "slug": "tournament/zent-online-open-edition-10"
+    },
+    {
+      "slug": "tournament/kpur-weekly-99"
+    },
+    {
+      "slug": "tournament/town-hall-23"
+    },
+    {
+      "slug": "tournament/tri-calamity-91"
+    },
+    {
+      "slug": "tournament/king-of-tenochtitlan-iv-nov-25"
+    },
+    {
+      "slug": "tournament/sasa-s-shine-dash-18"
+    },
+    {
+      "slug": "tournament/split-neutral-33"
+    },
+    {
+      "slug": "tournament/coyote-esports-ssbu-weekly-20-at-chandler-gilbert-community-college"
+    },
+    {
+      "slug": "tournament/valhallan-skirmish-14-turkeybowl-2025"
+    },
+    {
+      "slug": "tournament/smashing-legends-423"
+    },
+    {
+      "slug": "tournament/oc-x-oksl-nov-26th"
+    },
+    {
+      "slug": "tournament/harbour-hustle-46-viu-smash-bros-weekly"
+    },
+    {
+      "slug": "tournament/the-ducky-bowl-vi"
+    },
+    {
+      "slug": "tournament/bowu-j-j-s-133"
+    },
+    {
+      "slug": "tournament/super-smashjam-cafe-3"
+    },
+    {
+      "slug": "tournament/waddle-wednesday-199"
+    },
+    {
+      "slug": "tournament/break-the-wall-2-first-to-2"
+    },
+    {
+      "slug": "tournament/100-genesis-cup-19"
+    },
+    {
+      "slug": "tournament/phaze-fusion-43"
+    },
+    {
+      "slug": "tournament/fatal-frame-31-jfr-fatal-fury-city-of-the-wolves-na-weekly"
+    },
+    {
+      "slug": "tournament/rematch-competitive-series-well-done-wednesday-1"
+    },
+    {
+      "slug": "tournament/fight-club-la-perla-16"
+    },
+    {
+      "slug": "tournament/sneakhfest-26-i-can-t-understand-what-makes-a-man"
+    },
+    {
+      "slug": "tournament/yomi-219"
+    },
+    {
+      "slug": "tournament/next-level-battle-circuit-410"
+    },
+    {
+      "slug": "tournament/smash-cafe-512"
+    },
+    {
+      "slug": "tournament/tns-street-fighter-6-125"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-tekken-8-76"
+    },
+    {
+      "slug": "tournament/tns-x-ibuypower-sf6-finals"
+    },
+    {
+      "slug": "tournament/citigaming-presents-the-king-of-new-york-1-online-2xko-wash-em-up-wednesdays"
+    },
+    {
+      "slug": "tournament/transcendence-arcadian-2"
+    },
+    {
+      "slug": "tournament/wonderfly-weekly-237"
+    },
+    {
+      "slug": "tournament/french-bread-rumble-75"
+    },
+    {
+      "slug": "tournament/the-losers-run-103-amateur-bracket"
+    },
+    {
+      "slug": "tournament/smashons-au-vachon-169"
+    },
+    {
+      "slug": "tournament/flashback-fightclub-228"
+    },
+    {
+      "slug": "tournament/ultimate-rare-48-the-thanksgiving"
+    },
+    {
+      "slug": "tournament/anti-george-s-wifi-edition"
+    },
+    {
+      "slug": "tournament/5-prize-the-diamond-league-14"
+    },
+    {
+      "slug": "tournament/buy-me-a-drink-46"
+    },
+    {
+      "slug": "tournament/ger-123-swissbuckler"
+    },
+    {
+      "slug": "tournament/wevansgate-18-11-26-25"
+    },
+    {
+      "slug": "tournament/frievals-of-aether-online-edition-1"
+    },
+    {
+      "slug": "tournament/x-factory-umvc3-community-edition-12-east-coast"
+    },
+    {
+      "slug": "tournament/dinky-dojo-41-roa2-pot-bonus"
+    },
+    {
+      "slug": "tournament/paragonline-guilty-gear-strive-61"
+    },
+    {
+      "slug": "tournament/juicy-game-night-144"
+    },
+    {
+      "slug": "tournament/nycmelee-s-stock-exchange-26"
+    },
+    {
+      "slug": "tournament/reboot-159-wednesday"
+    },
+    {
+      "slug": "tournament/smashvania-215"
+    },
+    {
+      "slug": "tournament/pao-pao-ramen-rumble-11"
+    },
+    {
+      "slug": "tournament/town-center-tussle-online-it-s-gaming-time"
+    },
+    {
+      "slug": "tournament/game-night-at-dave-and-busters-75-50-prize-pool-ssbu"
+    },
+    {
+      "slug": "tournament/one-up-melee-11-26-25"
+    },
+    {
+      "slug": "tournament/laurier-ssbu-fall-2025-week-8-1"
+    },
+    {
+      "slug": "tournament/raptor-boost-118"
+    },
+    {
+      "slug": "tournament/hagure-storm-18"
+    },
+    {
+      "slug": "tournament/open-up-this-pit-21"
+    },
+    {
+      "slug": "tournament/ignition-385"
+    },
+    {
+      "slug": "tournament/retro-night-97-monthly"
+    },
+    {
+      "slug": "tournament/footstool-series-75-1"
+    },
+    {
+      "slug": "tournament/a-game-55-buuuuuuuurrrp"
+    },
+    {
+      "slug": "tournament/al-locals-cutthroat-week-8"
+    },
+    {
+      "slug": "tournament/grounds-n-rounds-6"
+    },
+    {
+      "slug": "tournament/icebreaker-series-8-casual-gaming-and-tournament-series-ft-fgc-tutorials"
+    },
+    {
+      "slug": "tournament/starlight-road-90"
+    },
+    {
+      "slug": "tournament/donatos-fight-night-11-26-25"
+    },
+    {
+      "slug": "tournament/cjm-chronicles-5"
+    },
+    {
+      "slug": "tournament/jab-lock-3-steve-banned"
+    },
+    {
+      "slug": "tournament/wilkes-gold-mine-40-ft-p"
+    },
+    {
+      "slug": "tournament/the-cashbox-5"
+    },
+    {
+      "slug": "tournament/jaxsmash-weekly-leaderboard-11-26-25"
+    },
+    {
+      "slug": "tournament/lancelot-games-halo-2-thanksgiving"
+    },
+    {
+      "slug": "tournament/the-roost-56"
+    },
+    {
+      "slug": "tournament/we-go-back-87"
+    },
+    {
+      "slug": "tournament/da-skor-zone-2-the-pregame-before-thanksgiving"
+    },
+    {
+      "slug": "tournament/the-next-battle-88-1"
+    },
+    {
+      "slug": "tournament/stun-city-11-26-2025-sf6-russell-rumble"
+    },
+    {
+      "slug": "tournament/hog-burn-9-22"
+    },
+    {
+      "slug": "tournament/hog-phoenix-9-6"
+    },
+    {
+      "slug": "tournament/gould-st-gauntlet-11"
+    },
+    {
+      "slug": "tournament/uw-melee-weekly-fall-25-end-perpetual-stew-3"
+    },
+    {
+      "slug": "tournament/not-dm-181-smash-bros-ultimate"
+    },
+    {
+      "slug": "tournament/kombat-klub-2xarena-semana-9-circuito-ultra-2xko"
+    },
+    {
+      "slug": "tournament/gote-rivals-2-and-more-11-26-25"
+    },
+    {
+      "slug": "tournament/nebula-vortex-32"
+    },
+    {
+      "slug": "tournament/bowl-n-brawl-36"
+    },
+    {
+      "slug": "tournament/thames-tribulations-3"
+    },
+    {
+      "slug": "tournament/don-chuy-s-big-burrito-blast-thanksgiving-break-edition"
+    },
+    {
+      "slug": "tournament/glass-shards-2"
+    },
+    {
+      "slug": "tournament/the-side-deck-smash-274-11-26-25"
+    },
+    {
+      "slug": "tournament/rebirth-48-gobble-up"
+    },
+    {
+      "slug": "tournament/roasaw-2025-32-roa2-singles"
+    },
+    {
+      "slug": "tournament/matty-tatty-ssbm-invitational-3-5"
+    },
+    {
+      "slug": "tournament/sparring-grounds-online-ep-100"
+    },
+    {
+      "slug": "tournament/fuoriclasse-plasticlash-edition-1"
+    },
+    {
+      "slug": "tournament/night-quest-weekly-32"
+    },
+    {
+      "slug": "tournament/shin-sekai-s7-11"
+    },
+    {
+      "slug": "tournament/momo-s-spontane-hauerei"
+    },
+    {
+      "slug": "tournament/road-to-invictus-cup-2"
+    },
+    {
+      "slug": "tournament/derby-dojo-2025-47-smash-weekly"
+    },
+    {
+      "slug": "tournament/lag-test-wednesdays-1"
+    },
+    {
+      "slug": "tournament/crewsti-bats-squad-strike-edition-1"
+    },
+    {
+      "slug": "tournament/weekly-spark-s4-13"
+    },
+    {
+      "slug": "tournament/lost-level-smash-4"
+    },
+    {
+      "slug": "tournament/d-lay-118"
+    },
+    {
+      "slug": "tournament/mercredi-marmelade-20"
+    },
+    {
+      "slug": "tournament/midweek-mashing-86"
+    },
+    {
+      "slug": "tournament/long-live-netplay-67th-edition"
+    },
+    {
+      "slug": "tournament/smash-stratty-121"
+    },
+    {
+      "slug": "tournament/mrc-eu-test-tourney-4"
+    },
+    {
+      "slug": "tournament/jam-session-36"
+    },
+    {
+      "slug": "tournament/smash-adventure-10"
+    },
+    {
+      "slug": "tournament/smash-delattre-interne"
+    },
+    {
+      "slug": "tournament/bushido-tai-26"
+    },
+    {
+      "slug": "tournament/river-s-smash-weekly-7-1"
+    },
+    {
+      "slug": "tournament/labyrinthe-46-edition-roue-random"
+    },
+    {
+      "slug": "tournament/thejaltaleague-edgepoint-gbvsr-tournament-9"
+    },
+    {
+      "slug": "tournament/quebra-comandos-porto-smash-weekly-133"
+    },
+    {
+      "slug": "tournament/dystril-31"
+    },
+    {
+      "slug": "tournament/vantagepoint-16"
+    },
+    {
+      "slug": "tournament/sourspot-22"
+    },
+    {
+      "slug": "tournament/clydeside-clash-5-no-nant-november"
+    },
+    {
+      "slug": "tournament/set-reset-2xko-11"
+    },
+    {
+      "slug": "tournament/teatime-218"
+    },
+    {
+      "slug": "tournament/improvisado-smash-interlinces"
+    },
+    {
+      "slug": "tournament/pixel-smash-bi-weekly-15"
+    },
+    {
+      "slug": "tournament/vienna-melee-ova-arcadian-night"
+    },
+    {
+      "slug": "tournament/durham-s-tender-loving-caerials-87-would-you-still-love-me-if-i-were-a"
+    },
+    {
+      "slug": "tournament/new-frismash-weekly-44-new-venue"
+    },
+    {
+      "slug": "tournament/raw-75"
+    },
+    {
+      "slug": "tournament/l-orl-anoise-192"
+    },
+    {
+      "slug": "tournament/teksmash-25"
+    },
+    {
+      "slug": "tournament/mew-174-munich-esports-e-v-weekly"
+    },
+    {
+      "slug": "tournament/clutch-weekly-230"
+    },
+    {
+      "slug": "tournament/sylve-strike-35"
+    },
+    {
+      "slug": "tournament/cyric-s-birthday-bash"
+    },
+    {
+      "slug": "tournament/smash-homelands-7"
+    },
+    {
+      "slug": "tournament/rebro-stockrobbers-51"
+    },
+    {
+      "slug": "tournament/encore-smash-324"
+    },
+    {
+      "slug": "tournament/arkade-smash-weekly-260"
+    },
+    {
+      "slug": "tournament/denims-dojo-60"
+    },
+    {
+      "slug": "tournament/sd-land-6-ggs"
+    },
+    {
+      "slug": "tournament/school-of-smash-uio-134"
+    },
+    {
+      "slug": "tournament/honing-traditions-tvibit-37"
+    },
+    {
+      "slug": "tournament/bliss-shock"
+    },
+    {
+      "slug": "tournament/tekken-iraq-dojo-round-2"
+    },
+    {
+      "slug": "tournament/out-of-shield-17"
+    },
+    {
+      "slug": "tournament/erau-esports-fgc-tournament-42"
+    },
+    {
+      "slug": "tournament/dsw-24-1"
+    },
+    {
+      "slug": "tournament/street-fighter6-p"
+    },
+    {
+      "slug": "tournament/college-dropout-72-johnny-fox-s"
+    },
+    {
+      "slug": "tournament/weekly-smash-party-210"
+    },
+    {
+      "slug": "tournament/pincadia-pummel-80"
+    },
+    {
+      "slug": "tournament/pixel-tekken-199"
+    },
+    {
+      "slug": "tournament/ultimate-pop-off-village-265"
+    },
+    {
+      "slug": "tournament/creature-feature-37"
+    },
+    {
+      "slug": "tournament/midweek-melee-57"
+    },
+    {
+      "slug": "tournament/clasificatorio-interpolitecnicos-2-upiicsa"
+    },
+    {
+      "slug": "tournament/p-neke-popoff-159-no-charlotte-no-p"
+    },
+    {
+      "slug": "tournament/midnight-mashers-224"
+    },
+    {
+      "slug": "tournament/egw-105"
+    },
+    {
+      "slug": "tournament/vfoc-online-na-2-regional-finals"
+    },
+    {
+      "slug": "tournament/versus-reborn-232-thanksgiving-potluck"
+    },
+    {
+      "slug": "tournament/melee-abbey-tavern-121-kegsgiving"
+    },
+    {
+      "slug": "tournament/midnight-melee-35-canceled"
+    },
+    {
+      "slug": "tournament/guildhouse-tuesday-81-norcal-2xko-tekken-weekly"
+    },
+    {
+      "slug": "tournament/smash-at-the-made-73"
+    },
+    {
+      "slug": "tournament/late-night-wifi-206"
+    },
+    {
+      "slug": "tournament/melee-at-night-870"
+    },
+    {
+      "slug": "tournament/twindly-bridge-biweekly-20"
+    },
+    {
+      "slug": "tournament/gop-fatal-fury-city-of-the-friends-14"
+    },
+    {
+      "slug": "tournament/sybre-smackdown-1"
+    },
+    {
+      "slug": "tournament/shark-tank-171-mash-the-potatoes-not-your-controller"
+    },
+    {
+      "slug": "tournament/tgz-smashing-tuesdays-205"
+    },
+    {
+      "slug": "tournament/the-smash-parade-50-11-25-25"
+    },
+    {
+      "slug": "tournament/blasting-off-again-32"
+    },
+    {
+      "slug": "tournament/wnf-x-norcal-online-episode-289"
+    },
+    {
+      "slug": "tournament/fight-night-151-las-vegas-nv"
+    },
+    {
+      "slug": "tournament/lan-king-weekly-11-25"
+    },
+    {
+      "slug": "tournament/joeys-losers-run-ladder-2"
+    },
+    {
+      "slug": "tournament/tienda-s-tournament-series-59"
+    },
+    {
+      "slug": "tournament/smash-club-uw-11-25-2025-nounsvitational-chat-qualifier"
+    },
+    {
+      "slug": "tournament/the-grail-x-last-summit-qualifier-sdcr"
+    },
+    {
+      "slug": "tournament/just-kof-92-kofxv-na-online-weekly-crossplay"
+    },
+    {
+      "slug": "tournament/barnyard-brawls-61"
+    },
+    {
+      "slug": "tournament/battlefield-xperience-67"
+    },
+    {
+      "slug": "tournament/octagon-140"
+    },
+    {
+      "slug": "tournament/mru-smash-140"
+    },
+    {
+      "slug": "tournament/mcfgc-gobble-fighter-thix"
+    },
+    {
+      "slug": "tournament/uvic-smash-ultimate-99-doubles"
+    },
+    {
+      "slug": "tournament/game-quest-weekly-89"
+    },
+    {
+      "slug": "tournament/the-prot-g-season-iv-netplay-4"
+    },
+    {
+      "slug": "tournament/knockback-33"
+    },
+    {
+      "slug": "tournament/100-1v1-tuesday-8pm-est-frostbite-70"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-street-fighter-77"
+    },
+    {
+      "slug": "tournament/genki-break-tournament-1"
+    },
+    {
+      "slug": "tournament/melee-at-reesch-s-on-tuesdays-49"
+    },
+    {
+      "slug": "tournament/d-b-arena"
+    },
+    {
+      "slug": "tournament/waiter-more-tournaments-please-44-this-jit-eats-birds"
+    },
+    {
+      "slug": "tournament/freaks-denton-195"
+    },
+    {
+      "slug": "tournament/magic-city-smash-140"
+    },
+    {
+      "slug": "tournament/bracket-about-nothing-ggst-open-30"
+    },
+    {
+      "slug": "tournament/one-up-fight-night-11-25-25"
+    },
+    {
+      "slug": "tournament/tns-tekken-8-92"
+    },
+    {
+      "slug": "tournament/breakout-series-2xko-week-12"
+    },
+    {
+      "slug": "tournament/tntech-smash-club-11-25-2025"
+    },
+    {
+      "slug": "tournament/the-retro-collection-november-25th-26th-2025"
+    },
+    {
+      "slug": "tournament/magic-pixel-weekly-126"
+    },
+    {
+      "slug": "tournament/100-anything-but-the-3-116"
+    },
+    {
+      "slug": "tournament/fate-s-domain-revival-56"
+    },
+    {
+      "slug": "tournament/g7-winter-open-1"
+    },
+    {
+      "slug": "tournament/wonderverse-weekly-11-25"
+    },
+    {
+      "slug": "tournament/rematch-competitive-series-tekkers-tuesday-2"
+    },
+    {
+      "slug": "tournament/plasma-s-dededetour-6"
+    },
+    {
+      "slug": "tournament/undiscovered-smash-376"
+    },
+    {
+      "slug": "tournament/the-phantom-ike-s-legendary-bout-19"
+    },
+    {
+      "slug": "tournament/skylab-smash-37"
+    },
+    {
+      "slug": "tournament/super-slam-2"
+    },
+    {
+      "slug": "tournament/rogue-rumble-155"
+    },
+    {
+      "slug": "tournament/make-it-click-8"
+    },
+    {
+      "slug": "tournament/freeplay-taunton-4"
+    },
+    {
+      "slug": "tournament/heaven-s-arena-20"
+    },
+    {
+      "slug": "tournament/waypoint-warriors-244"
+    },
+    {
+      "slug": "tournament/misfit-brawl-39-thanksgiving-beatdown-100-starting-prize-pool"
+    },
+    {
+      "slug": "tournament/mtg-beyblade-x-tour-4-8"
+    },
+    {
+      "slug": "tournament/tuesday-night-arena-49-giving-thanks-for-triad"
+    },
+    {
+      "slug": "tournament/the-table-2"
+    },
+    {
+      "slug": "tournament/sfu-tuesdays-106"
+    },
+    {
+      "slug": "tournament/weber-state-smash-11-25"
+    },
+    {
+      "slug": "tournament/binko-s-bottle-shop-16"
+    },
+    {
+      "slug": "tournament/more-than-friendlies-26-7"
+    },
+    {
+      "slug": "tournament/rivals-of-durham-online-20"
+    },
+    {
+      "slug": "tournament/lightheon-s-cosmic-clash-random-character"
+    },
+    {
+      "slug": "tournament/daddy-s-dungeon-14-dshc-2"
+    },
+    {
+      "slug": "tournament/rpm-68"
+    },
+    {
+      "slug": "tournament/the-boxing-ring-10"
+    },
+    {
+      "slug": "tournament/the-demon-lobby-season-5-qualifier-15-1"
+    },
+    {
+      "slug": "tournament/smash-ultimate-tr-177"
+    },
+    {
+      "slug": "tournament/tuco-tuesday-vol-12-6"
+    },
+    {
+      "slug": "tournament/200-nerow-versary-new-england-rivals-online-weekly-53"
+    },
+    {
+      "slug": "tournament/early-morning-ethernet-12-sweaty"
+    },
+    {
+      "slug": "tournament/jeffe-presents-bar-gravy-tournament"
+    },
+    {
+      "slug": "tournament/dragons-den-53"
+    },
+    {
+      "slug": "tournament/sparring-grounds-105"
+    },
+    {
+      "slug": "tournament/cooped-up-eavesdrop-brewery-13"
+    },
+    {
+      "slug": "tournament/center-stage-112-kirby-air-riders"
+    },
+    {
+      "slug": "tournament/fiu-panther-brawl-1"
+    },
+    {
+      "slug": "tournament/name-realized-9"
+    },
+    {
+      "slug": "tournament/dream-on-pop-up-bo3-rr-bo5-final-bracket-7"
+    },
+    {
+      "slug": "tournament/tatsumaki-tuesdays-101"
+    },
+    {
+      "slug": "tournament/run-the-rivals-online"
+    },
+    {
+      "slug": "tournament/umn-smash-club-69"
+    },
+    {
+      "slug": "tournament/over-drive-thru-161-t8-xrd"
+    },
+    {
+      "slug": "tournament/buster-out-154-smash-ultimate-weekly-at-refuge-gaming"
+    },
+    {
+      "slug": "tournament/socasmash-155-myrtle-s-weekly-fall-fling-edition"
+    },
+    {
+      "slug": "tournament/unc-smashgiving-mini-fest"
+    },
+    {
+      "slug": "tournament/bair-with-us-16"
+    },
+    {
+      "slug": "tournament/drive-impact-43"
+    },
+    {
+      "slug": "tournament/sterling-heights-showdown-35"
+    },
+    {
+      "slug": "tournament/gar-66-the-silly-one"
+    },
+    {
+      "slug": "tournament/cmpg-218"
+    },
+    {
+      "slug": "tournament/bg-battlefield-97-6"
+    },
+    {
+      "slug": "tournament/hog-dragon-128"
+    },
+    {
+      "slug": "tournament/smash-laboratory-tuesday-week-511"
+    },
+    {
+      "slug": "tournament/smash-dimension-30"
+    },
+    {
+      "slug": "tournament/new-game-plus-revival-9-6"
+    },
+    {
+      "slug": "tournament/phantomtheinvitational-6"
+    },
+    {
+      "slug": "tournament/tech-chase-tuesday-128"
+    },
+    {
+      "slug": "tournament/2xko-arena-tournament-5"
+    },
+    {
+      "slug": "tournament/trojan-trials-2"
+    },
+    {
+      "slug": "tournament/quantum-dailies-491"
+    },
+    {
+      "slug": "tournament/spin-to-win-97"
+    },
+    {
+      "slug": "tournament/smash-throne-2"
+    },
+    {
+      "slug": "tournament/sj-reversal-54-redux-weekly-fighting-game-tournaments"
+    },
+    {
+      "slug": "tournament/tech-that-tuesday-42-1"
+    },
+    {
+      "slug": "tournament/cfg-tuesday-trials-216-no-meaties-here-it-s-a-veganroastedturkey-thanksgiving"
+    },
+    {
+      "slug": "tournament/kombat-zone-circuito-das-lendas-2-etapa-6-mk1"
+    },
+    {
+      "slug": "tournament/mini-torneo-local-sa-test"
+    },
+    {
+      "slug": "tournament/le-hub-206"
+    },
+    {
+      "slug": "tournament/share-stock-savage-24"
+    },
+    {
+      "slug": "tournament/smash-afterclass-150"
+    },
+    {
+      "slug": "tournament/le-p-tit-p-nitencier-104"
+    },
+    {
+      "slug": "tournament/king-of-irn-fst-scottish-online-tekken-11"
+    },
+    {
+      "slug": "tournament/stock-exchange-92"
+    },
+    {
+      "slug": "tournament/warpzone-any-21"
+    },
+    {
+      "slug": "tournament/marae-weekly-online-s9-10"
+    },
+    {
+      "slug": "tournament/rush-duel-dynasty-28"
+    },
+    {
+      "slug": "tournament/the-smash-sense-118"
+    },
+    {
+      "slug": "tournament/himeko-s-arena-8"
+    },
+    {
+      "slug": "tournament/fighthouse-weeklies-140-november-25th"
+    },
+    {
+      "slug": "tournament/cathedral-clash-48"
+    },
+    {
+      "slug": "tournament/redd-s-black-market-1"
+    },
+    {
+      "slug": "tournament/magna-arena-219"
+    },
+    {
+      "slug": "tournament/your-average-dublin-weekly-28"
+    },
+    {
+      "slug": "tournament/tnj-tuesday-45"
+    },
+    {
+      "slug": "tournament/dominican-mixup-sul-maranza-veintisiete-27-el-regreso-del-payaso"
+    },
+    {
+      "slug": "tournament/hustle-hill-14"
+    },
+    {
+      "slug": "tournament/bagarre-2-bar-102"
+    },
+    {
+      "slug": "tournament/dash-dance-mash-27"
+    },
+    {
+      "slug": "tournament/bunker-smash-tournament-73"
+    },
+    {
+      "slug": "tournament/harvest-moon-2"
+    },
+    {
+      "slug": "tournament/set-reset-street-fighter-6-55"
+    },
+    {
+      "slug": "tournament/croc-voltage-1"
+    },
+    {
+      "slug": "tournament/fight-night-6-rivals-of-aether-2"
+    },
+    {
+      "slug": "tournament/nox-x-mlm-level-up-1"
+    },
+    {
+      "slug": "tournament/wanted-uni2-32"
+    },
+    {
+      "slug": "tournament/ostseeselect-134-pr-edition"
+    },
+    {
+      "slug": "tournament/dorans-season-7-class-5"
+    },
+    {
+      "slug": "tournament/up-smash-6-1"
+    },
+    {
+      "slug": "tournament/big-fish-128"
+    },
+    {
+      "slug": "tournament/oddest-office-onslaught-l-invito-di-timesup"
+    },
+    {
+      "slug": "tournament/smash-hannover-weekly-87"
+    },
+    {
+      "slug": "tournament/smash-weekly-im-xperion-43"
+    },
+    {
+      "slug": "tournament/pk-seudun-biweeklyt-39"
+    },
+    {
+      "slug": "tournament/pixel-grind"
+    },
+    {
+      "slug": "tournament/aaaaaaaaaaaa-3"
+    },
+    {
+      "slug": "tournament/torneo-amistoso-online-t8-teams-girl"
+    },
+    {
+      "slug": "tournament/cole-vs-zack-arena"
+    },
+    {
+      "slug": "tournament/101-shibuya-tatsu"
+    },
+    {
+      "slug": "tournament/estadisticas"
+    },
+    {
+      "slug": "tournament/44-ttgbvsr-25-11-25"
+    },
+    {
+      "slug": "tournament/weeklyvac-251"
+    },
+    {
+      "slug": "tournament/only-fans-yoshi"
+    },
+    {
+      "slug": "tournament/midnight-mashers-223"
+    },
+    {
+      "slug": "tournament/lan-hero-monday-94-thank-you"
+    },
+    {
+      "slug": "tournament/midweek-melee-5"
+    },
+    {
+      "slug": "tournament/mccloud-s-melee-co-34-let-it-shine"
+    },
+    {
+      "slug": "tournament/cheba-hut-thankful-for-sharkma"
+    },
+    {
+      "slug": "tournament/melee-at-night-869"
+    },
+    {
+      "slug": "tournament/mechoneros-del-aether-1"
+    },
+    {
+      "slug": "tournament/hop-on-rivals-44"
+    },
+    {
+      "slug": "tournament/costa-combat-2"
+    },
+    {
+      "slug": "tournament/smashed-on-a-monday-arcade-monsters-i-drive-11-24-2025"
+    },
+    {
+      "slug": "tournament/kavana-game-night-11"
+    },
+    {
+      "slug": "tournament/kavana-game-night-12"
+    },
+    {
+      "slug": "tournament/kavana-game-night-11-24-25"
+    },
+    {
+      "slug": "tournament/microspacing-vancouver-116"
+    },
+    {
+      "slug": "tournament/city-of-the-cream-33-fatal-fury-city-of-the-wolves-tournament-ff-cotw-garou"
+    },
+    {
+      "slug": "tournament/temporarytournament-bootleg-edition"
+    },
+    {
+      "slug": "tournament/monday-night-melee-479"
+    },
+    {
+      "slug": "tournament/rudyards-tekken-night"
+    },
+    {
+      "slug": "tournament/wgac-117"
+    },
+    {
+      "slug": "tournament/get-rushed-37"
+    },
+    {
+      "slug": "tournament/le-mel-e-bang"
+    },
+    {
+      "slug": "tournament/ultimate-tu-35-10-prize-pot"
+    },
+    {
+      "slug": "tournament/king-of-bros-4"
+    },
+    {
+      "slug": "tournament/soul-melter-smash-73-powered-by-gamer-latam-1"
+    },
+    {
+      "slug": "tournament/the-replay-runback-108"
+    },
+    {
+      "slug": "tournament/dead-zone-circuit-frozen-frenzy-season-2-week-3"
+    },
+    {
+      "slug": "tournament/motivation-academy-sf6-na-116-crossplay-happy-thanksgiving"
+    },
+    {
+      "slug": "tournament/breakout-series-fatal-fury-cotw-week-27-1"
+    },
+    {
+      "slug": "tournament/mighty-modem-mondays-258"
+    },
+    {
+      "slug": "tournament/tilters-get-it-done-melee"
+    },
+    {
+      "slug": "tournament/royale-with-cheese-20"
+    },
+    {
+      "slug": "tournament/franelobos-5-fatal-fury-city-of-the-wolves-begginer-intermediate-na-only"
+    },
+    {
+      "slug": "tournament/100-3v3-monday-8pm-est-frost-blizzard-210"
+    },
+    {
+      "slug": "tournament/100-2xko-tournament-aegis-esports-x-zenmarket-9"
+    },
+    {
+      "slug": "tournament/ace-station-2025-correspondencia-2xko-1v1"
+    },
+    {
+      "slug": "tournament/the-bair-house-21"
+    },
+    {
+      "slug": "tournament/blairally-brawl-117-blair-impact"
+    },
+    {
+      "slug": "tournament/harby-fights-74"
+    },
+    {
+      "slug": "tournament/kesslers-koliseum-8"
+    },
+    {
+      "slug": "tournament/the-grotto-64-road-to-the-caves-reopen"
+    },
+    {
+      "slug": "tournament/guilty-gear-strive-silver-rank-north-america-tns"
+    },
+    {
+      "slug": "tournament/hell-dunk-hootenanny-4"
+    },
+    {
+      "slug": "tournament/the-noobtube-25"
+    },
+    {
+      "slug": "tournament/lily-world-11-poacher-s-thanksgiving"
+    },
+    {
+      "slug": "tournament/the-beach-episode-22"
+    },
+    {
+      "slug": "tournament/downtilt-abby-8"
+    },
+    {
+      "slug": "tournament/the-contract-175"
+    },
+    {
+      "slug": "tournament/godot-s-coconut-throwdown-155"
+    },
+    {
+      "slug": "tournament/blood-moon-xvi"
+    },
+    {
+      "slug": "tournament/otw-the-undercard-1-road-to-melee-in-the-bank"
+    },
+    {
+      "slug": "tournament/oblivion-games-7"
+    },
+    {
+      "slug": "tournament/smashed-the-odd-41"
+    },
+    {
+      "slug": "tournament/frame-trap-144-red-dragon-brewery"
+    },
+    {
+      "slug": "tournament/redemption-fight-cafe-25-50-pot-bonus"
+    },
+    {
+      "slug": "tournament/heartland-c-c-smash-weekly-176-final-grv-summit-qualifier"
+    },
+    {
+      "slug": "tournament/warhawk-weekly-38"
+    },
+    {
+      "slug": "tournament/dz-fight-club-23"
+    },
+    {
+      "slug": "tournament/rookie-round-robin-36"
+    },
+    {
+      "slug": "tournament/winners-side-59"
+    },
+    {
+      "slug": "tournament/movement-smash-246"
+    },
+    {
+      "slug": "tournament/small-town-showdown-2025-week-36-smash-ultimate-melee"
+    },
+    {
+      "slug": "tournament/rg-monday-misfire-8-last-one-forever"
+    },
+    {
+      "slug": "tournament/honorable-nights-68-50-prize-pool"
+    },
+    {
+      "slug": "tournament/uml-monkey-monday-mashers-11-14-1"
+    },
+    {
+      "slug": "tournament/tol-smash-masters-65-11-24-2025"
+    },
+    {
+      "slug": "tournament/don-t-get-tilted-175-1"
+    },
+    {
+      "slug": "tournament/smash-in-the-sticks-12"
+    },
+    {
+      "slug": "tournament/smash-open-weekly-45"
+    },
+    {
+      "slug": "tournament/p-cante-finale"
+    },
+    {
+      "slug": "tournament/mcc-x-roads-25"
+    },
+    {
+      "slug": "tournament/melee-mondays-the-guild-11"
+    },
+    {
+      "slug": "tournament/novel-tea-smash-league-49-smashgiving"
+    },
+    {
+      "slug": "tournament/recovery-tdhor-112"
+    },
+    {
+      "slug": "tournament/perfect-parry-sanctuary-112"
+    },
+    {
+      "slug": "tournament/ultimate-kick-back-37"
+    },
+    {
+      "slug": "tournament/west-towne-brawl-169-pegasus-games"
+    },
+    {
+      "slug": "tournament/fusion-275-hampolo-s-birthday-bash"
+    },
+    {
+      "slug": "tournament/old-school-30"
+    },
+    {
+      "slug": "tournament/jimsville-masher-monday-183-early-start-early-end-5-9"
+    },
+    {
+      "slug": "tournament/one-up-ultimate-11-24-25"
+    },
+    {
+      "slug": "tournament/crit-hit-fight-night-66"
+    },
+    {
+      "slug": "tournament/smash-clock-119-thanksgiving-edition"
+    },
+    {
+      "slug": "tournament/protocol-10"
+    },
+    {
+      "slug": "tournament/lvl-1-smash-tournaments-v52"
+    },
+    {
+      "slug": "tournament/gee-gee-well-played-85"
+    },
+    {
+      "slug": "tournament/maverick-mondays-29-melee"
+    },
+    {
+      "slug": "tournament/bob-omb-session-7"
+    },
+    {
+      "slug": "tournament/melee-monday-bumper-s-35"
+    },
+    {
+      "slug": "tournament/chain-attack-3"
+    },
+    {
+      "slug": "tournament/manchester-monday-season-4-episode-12-1"
+    },
+    {
+      "slug": "tournament/contenderhv-smash-217"
+    },
+    {
+      "slug": "tournament/queen-city-clashtoric-184-thanksgiving-edition"
+    },
+    {
+      "slug": "tournament/meaty-hut-jr-s-57"
+    },
+    {
+      "slug": "tournament/monday-night-smashball-142-heart-of-the-game"
+    },
+    {
+      "slug": "tournament/moonwalkers-101"
+    },
+    {
+      "slug": "tournament/mid-off-mondays-2"
+    },
+    {
+      "slug": "tournament/lazercamp-4-side-bracket-squad-strike"
+    },
+    {
+      "slug": "tournament/victory-road-231"
+    },
+    {
+      "slug": "tournament/championnats-genevois-2025-cit-des-m-tiers"
+    },
+    {
+      "slug": "tournament/iuk-smash-30"
+    },
+    {
+      "slug": "tournament/morning-star-mondays-5"
+    },
+    {
+      "slug": "tournament/feelin-the-flo-216"
+    },
+    {
+      "slug": "tournament/flash-party-face-off-season-16"
+    },
+    {
+      "slug": "tournament/stock-check-94"
+    },
+    {
+      "slug": "tournament/100-the-sundown-series-129-eleven-s-birthday-bash"
+    },
+    {
+      "slug": "tournament/don-t-get-timed-out"
+    },
+    {
+      "slug": "tournament/the-weekly-contender-166"
+    },
+    {
+      "slug": "tournament/hog-shock-16-8"
+    },
+    {
+      "slug": "tournament/big-epic-14-2"
+    },
+    {
+      "slug": "tournament/shounen-anime-tournament-1"
+    },
+    {
+      "slug": "tournament/capped-11"
+    },
+    {
+      "slug": "tournament/champi-s-rie-109"
+    },
+    {
+      "slug": "tournament/rtm-weekly-monday-162"
+    },
+    {
+      "slug": "tournament/stormy-mondays-52"
+    },
+    {
+      "slug": "tournament/those-nights-at-gosu-s"
+    },
+    {
+      "slug": "tournament/chicago-rivals-6-monday-debut"
+    },
+    {
+      "slug": "tournament/esg-fight-night-227"
+    },
+    {
+      "slug": "tournament/phantasm-213"
+    },
+    {
+      "slug": "tournament/downtown-throwdown-410"
+    },
+    {
+      "slug": "tournament/saint-john-smash-rewind-95"
+    },
+    {
+      "slug": "tournament/block-string-wonderfly-85"
+    },
+    {
+      "slug": "tournament/ultimate-immortal-fight-night-252"
+    },
+    {
+      "slug": "tournament/break-the-lake-week-10"
+    },
+    {
+      "slug": "tournament/lazercamp-4"
+    },
+    {
+      "slug": "tournament/kame-house-weekly-135"
+    },
+    {
+      "slug": "tournament/gryphon-gaming-smash-bros-fall-2025-week-7"
+    },
+    {
+      "slug": "tournament/revel-roll-west-222-1"
+    },
+    {
+      "slug": "tournament/bair-trap-91-we-re-gonna-make-it"
+    },
+    {
+      "slug": "tournament/em-s-smash-mix-n-mash-65"
+    },
+    {
+      "slug": "tournament/hylian-s-arena-vamos-para-o-ganon-castle"
+    },
+    {
+      "slug": "tournament/thanksgiving-throwdown-7"
+    },
+    {
+      "slug": "tournament/retas-alienware-4-let-s-make-big-moves-2026-qlf"
+    },
+    {
+      "slug": "tournament/jreej-cup-26-s3"
+    },
+    {
+      "slug": "tournament/empyreal-ascension-2"
+    },
+    {
+      "slug": "tournament/solid-littoral-online-0-ssbu"
+    },
+    {
+      "slug": "tournament/rushdown-league-street-fighter-6-2-week-3"
+    },
+    {
+      "slug": "tournament/gatk-return-of-the-night"
+    },
+    {
+      "slug": "tournament/monday-mash-80"
+    },
+    {
+      "slug": "tournament/jam-session-online-2xko-6"
+    },
+    {
+      "slug": "tournament/brighton-tekken-new-unity-32-24-11-2025"
+    },
+    {
+      "slug": "tournament/genesis-cup-8"
+    },
+    {
+      "slug": "tournament/thejaltaleague-override-sf6-tournament-16"
+    },
+    {
+      "slug": "tournament/la-joute-111"
+    },
+    {
+      "slug": "tournament/platform-camp-4"
+    },
+    {
+      "slug": "tournament/weekly-bamagotchi-112"
+    },
+    {
+      "slug": "tournament/na2-series-2xko-6"
+    },
+    {
+      "slug": "tournament/toulouse-fighting-monday-67"
+    },
+    {
+      "slug": "tournament/comala-smash-89"
+    },
+    {
+      "slug": "tournament/witches-coven-knockout-9"
+    },
+    {
+      "slug": "tournament/the-trial-10"
+    },
+    {
+      "slug": "tournament/swansee-me-in-bracket-140"
+    },
+    {
+      "slug": "tournament/rivals-underground-16"
+    },
+    {
+      "slug": "tournament/crocoweekly-s3-3"
+    },
+    {
+      "slug": "tournament/dundee-fundies-140-there-s-a-starman"
+    },
+    {
+      "slug": "tournament/monday-night-fighters-season-20-2"
+    },
+    {
+      "slug": "tournament/rush-duel-links-custom-14"
+    },
+    {
+      "slug": "tournament/bailrigg-bitesized-108-sonyaeli-is-back-edition"
+    },
+    {
+      "slug": "tournament/bvgs-2025-26-smash-ultimate-weekly-9"
+    },
+    {
+      "slug": "tournament/unit-smash-53"
+    },
+    {
+      "slug": "tournament/critical-fail-61"
+    },
+    {
+      "slug": "tournament/lincoln-smash-1-1"
+    },
+    {
+      "slug": "tournament/knockout-zone-86"
+    },
+    {
+      "slug": "tournament/bloom-12-saison-2-foxanniversaire"
+    },
+    {
+      "slug": "tournament/weekly-by-vegacy-s8-15"
+    },
+    {
+      "slug": "tournament/esportrn-hinterhof-smash-20"
+    },
+    {
+      "slug": "tournament/nachbarschaft2025-squadstrike"
+    },
+    {
+      "slug": "tournament/smash-downtown-95-smash-lez-x-burnout"
+    },
+    {
+      "slug": "tournament/smash-su-145-24-11-25"
+    },
+    {
+      "slug": "tournament/dsdt-deutschland-sucht-den-top-spieler-144"
+    },
+    {
+      "slug": "tournament/kit-sc-smash-weekly-98"
+    },
+    {
+      "slug": "tournament/wavedasheverywhere-6-s2"
+    },
+    {
+      "slug": "tournament/fgcafe-haarlem-1"
+    },
+    {
+      "slug": "tournament/torneo-santo-tomas"
+    },
+    {
+      "slug": "tournament/gurula-weekly-3"
+    },
+    {
+      "slug": "tournament/elysium-league-65"
+    },
+    {
+      "slug": "tournament/168-1"
+    },
+    {
+      "slug": "tournament/pixel-smash-303"
+    },
+    {
+      "slug": "tournament/wicko-weekly-110"
+    },
+    {
+      "slug": "tournament/offstage-136"
+    },
+    {
+      "slug": "tournament/flightless-esports-tekken-8-weekly-year-2-week-44-oce"
+    },
+    {
+      "slug": "tournament/freaks-dallas-100-with-200-pot-bonus"
+    },
+    {
+      "slug": "tournament/rundown-showdown"
+    },
+    {
+      "slug": "tournament/legends-collide-11"
+    },
+    {
+      "slug": "tournament/22-prize-midnight-mashers-222"
+    },
+    {
+      "slug": "tournament/the-guild-trials-33"
+    },
+    {
+      "slug": "tournament/innosuma-21"
+    },
+    {
+      "slug": "tournament/fukuoka-3"
+    },
+    {
+      "slug": "tournament/retro-rumble-7"
+    },
+    {
+      "slug": "tournament/sunday-sunday-sunday-smash-59"
+    },
+    {
+      "slug": "tournament/melee-at-night-868"
+    },
+    {
+      "slug": "tournament/the-fenix-revenge"
+    },
+    {
+      "slug": "tournament/ng-s-gamer-tourney-7"
+    },
+    {
+      "slug": "tournament/8-stocked-1-2"
+    },
+    {
+      "slug": "tournament/claremont-clash-109"
+    },
+    {
+      "slug": "tournament/mystery-bracket-singles-1"
+    },
+    {
+      "slug": "tournament/semanal-tehuasmash"
+    },
+    {
+      "slug": "tournament/fatal-fury-strike-city-grand-finale"
+    },
+    {
+      "slug": "tournament/64-sp-1"
+    },
+    {
+      "slug": "tournament/orange-syrup"
+    },
+    {
+      "slug": "tournament/140-pot-awe-presents-t-u-f-f-5-tekken-unified-fighting-federation"
+    },
+    {
+      "slug": "tournament/skyfare-sho-5"
+    },
+    {
+      "slug": "tournament/flyhigh-20-192-1124"
+    },
+    {
+      "slug": "tournament/street-s-bros-35"
+    },
+    {
+      "slug": "tournament/ice-and-shine-18-birthday-edition"
+    },
+    {
+      "slug": "tournament/tns-melty-blood-type-lumina-2-pc"
+    },
+    {
+      "slug": "tournament/marblio-kart-9"
+    },
+    {
+      "slug": "tournament/10-weekend-wifi-x-smu5h-115-1"
+    },
+    {
+      "slug": "tournament/49-kurobra49"
+    },
+    {
+      "slug": "tournament/this-isn-t-melee-2"
+    },
+    {
+      "slug": "tournament/the-jeekly-2xko-3"
+    },
+    {
+      "slug": "tournament/rock-chalk-jab-lock-189"
+    },
+    {
+      "slug": "tournament/200-pot-27-mds"
+    },
+    {
+      "slug": "tournament/extras-3-miss-charlotte-special-16"
+    },
+    {
+      "slug": "tournament/el-cyber-4-especial-buen-fin"
+    },
+    {
+      "slug": "tournament/weekly-worldfire-fighters-100"
+    },
+    {
+      "slug": "tournament/lgbt-s6e9-i-hate-gay-thanksgiving-what-do-you-mean-you-re-the-turkey"
+    },
+    {
+      "slug": "tournament/the-elusive-awesome-series-19"
+    },
+    {
+      "slug": "tournament/the-rivals-reekers-14-air-characters-only-on-air-armada-julesvale"
+    },
+    {
+      "slug": "tournament/pacific-rumble-3v3-barcode"
+    },
+    {
+      "slug": "tournament/ringling-rollout-5-fall-2025-100-pot-bonus"
+    },
+    {
+      "slug": "tournament/mashing-is-my-business-and-business-is-good-sudamerica-edition-5"
+    },
+    {
+      "slug": "tournament/bcs-burnout-online-uni2-1"
+    },
+    {
+      "slug": "tournament/pounce-45"
+    },
+    {
+      "slug": "tournament/zenith-2-4"
+    },
+    {
+      "slug": "tournament/reaper-s-cup-149"
+    },
+    {
+      "slug": "tournament/last-resort-6"
+    },
+    {
+      "slug": "tournament/empr-in-house-tourney-sf6"
+    },
+    {
+      "slug": "tournament/smash-the-galaxy-186"
+    },
+    {
+      "slug": "tournament/smash-station-348"
+    },
+    {
+      "slug": "tournament/chicago-punish-tournament-110-road-to-ffxviii-week-3"
+    },
+    {
+      "slug": "tournament/da-skor-zone"
+    },
+    {
+      "slug": "tournament/kofxv-still-green-ratio-edition-3"
+    },
+    {
+      "slug": "tournament/the-bluffs-biweekly-66"
+    },
+    {
+      "slug": "tournament/city-of-the-cream-32-mark-of-the-lucas-garou-motw-online-tournament"
+    },
+    {
+      "slug": "tournament/fight-night-at-cjs-20"
+    },
+    {
+      "slug": "tournament/iacon-cel-s-7-uni-2-psn"
+    },
+    {
+      "slug": "tournament/sunday-smash-at-time-vault"
+    },
+    {
+      "slug": "tournament/the-little-one-xxviii"
+    },
+    {
+      "slug": "tournament/true-fire-tactics-69"
+    },
+    {
+      "slug": "tournament/el-grande-smasher-7"
+    },
+    {
+      "slug": "tournament/arena-shadaloo-vaga-direta"
+    },
+    {
+      "slug": "tournament/afternoon-on-the-island-15"
+    },
+    {
+      "slug": "tournament/charleston-showdown-8"
+    },
+    {
+      "slug": "tournament/navson-smash-last-frappe"
+    },
+    {
+      "slug": "tournament/mr-badguy-s-wild-ride-47"
+    },
+    {
+      "slug": "tournament/tm10-technical-melee"
+    },
+    {
+      "slug": "tournament/ae-mario-kart-world-tournament"
+    },
+    {
+      "slug": "tournament/burning-river-battle-3"
+    },
+    {
+      "slug": "tournament/torneo-de-super-smash-bros-ultimate-en-el-refugio-de-carton-6-2"
+    },
+    {
+      "slug": "tournament/brickbox-brawl-55"
+    },
+    {
+      "slug": "tournament/sandbag-circuit-36-for-60-wr-mid-levels-only"
+    },
+    {
+      "slug": "tournament/battle-rift-v4-27"
+    },
+    {
+      "slug": "tournament/melee-at-recess-3"
+    },
+    {
+      "slug": "tournament/blueberry-league-2-torneio-de-iniciantes-ssbu-brasil"
+    },
+    {
+      "slug": "tournament/nca-live-online-edition-vol-62-1"
+    },
+    {
+      "slug": "tournament/wooden-nickel"
+    },
+    {
+      "slug": "tournament/ice-box-battles-primo-21"
+    },
+    {
+      "slug": "tournament/smash-attack-tgl-event"
+    },
+    {
+      "slug": "tournament/ficha-final-s11e12-2xko"
+    },
+    {
+      "slug": "tournament/thunder-saga-78"
+    },
+    {
+      "slug": "tournament/quantum-dailies-490"
+    },
+    {
+      "slug": "tournament/new-souls-on-the-block-16"
+    },
+    {
+      "slug": "tournament/dig-deep-14-1"
+    },
+    {
+      "slug": "tournament/cwu-fall-bi-weekly-5"
+    },
+    {
+      "slug": "tournament/last-round-ring-out-2"
+    },
+    {
+      "slug": "tournament/smash-cafe-plus-46"
+    },
+    {
+      "slug": "tournament/fun-times-16"
+    },
+    {
+      "slug": "tournament/got-good-gala-2-1"
+    },
+    {
+      "slug": "tournament/roll-call-14"
+    },
+    {
+      "slug": "tournament/the-alley-25-presented-by-hampton-inn"
+    },
+    {
+      "slug": "tournament/4o4-by-sh33rz-sunday-fight-day-31"
+    },
+    {
+      "slug": "tournament/freedom-zips-133"
+    },
+    {
+      "slug": "tournament/torneo-sudoroso-08"
+    },
+    {
+      "slug": "tournament/tns-mortal-kombat-1-56-krossplay"
+    },
+    {
+      "slug": "tournament/low-tier-summit-35"
+    },
+    {
+      "slug": "tournament/smasheville-141"
+    },
+    {
+      "slug": "tournament/tsl-149-dbfz"
+    },
+    {
+      "slug": "tournament/smash-bong-z-1"
+    },
+    {
+      "slug": "tournament/strike-city-south-am-rica-battleground"
+    },
+    {
+      "slug": "tournament/queen-city-fiesta"
+    },
+    {
+      "slug": "tournament/mine-crime-14"
+    },
+    {
+      "slug": "tournament/megacon-2025-2"
+    },
+    {
+      "slug": "tournament/smash-cafe-plus-45"
+    },
+    {
+      "slug": "tournament/ranked-hoops-2v2-11-23-24"
+    },
+    {
+      "slug": "tournament/formula4o4-mario-kart-monthly-13"
+    },
+    {
+      "slug": "tournament/normals-fgc-meetups"
+    },
+    {
+      "slug": "tournament/darkstalkers-domingos-109"
+    },
+    {
+      "slug": "tournament/baby-deez-nebula-113"
+    },
+    {
+      "slug": "tournament/monthly-mash-13"
+    },
+    {
+      "slug": "tournament/mms-5-mazza-mazza-smash-5"
+    },
+    {
+      "slug": "tournament/rest-pok-mon-showdown-vol-1"
+    },
+    {
+      "slug": "tournament/post-shell-clarity-3"
+    },
+    {
+      "slug": "tournament/shining-silver-038"
+    },
+    {
+      "slug": "tournament/clark-kick-punch-saga-season-5-8"
+    },
+    {
+      "slug": "tournament/bronco-brawl-fall-2025"
+    },
+    {
+      "slug": "tournament/davo-mendez-56-28-14-2"
+    },
+    {
+      "slug": "tournament/run-the-set-17-1"
+    },
+    {
+      "slug": "tournament/melee-oak-and-ale-2"
+    },
+    {
+      "slug": "tournament/skullspace-third-sunday-4-ggst-gbvsr"
+    },
+    {
+      "slug": "tournament/claim-the-crown-127-2"
+    },
+    {
+      "slug": "tournament/circuito17-7"
+    },
+    {
+      "slug": "tournament/paragonline-2xko-10"
+    },
+    {
+      "slug": "tournament/dmgc-sunday-edition-smash-bros-local-1"
+    },
+    {
+      "slug": "tournament/sanctuary-pokemon-monthly-november"
+    },
+    {
+      "slug": "tournament/npsc-fall-2025-weekly-8"
+    },
+    {
+      "slug": "tournament/temp-check-xxix"
+    },
+    {
+      "slug": "tournament/funda-series-2xko-vol-2"
+    },
+    {
+      "slug": "tournament/leviathan-tournament-random"
+    },
+    {
+      "slug": "tournament/power-play-6"
+    },
+    {
+      "slug": "tournament/smash-knights-fall-25-12"
+    },
+    {
+      "slug": "tournament/talk-smack-get-bodied-213"
+    },
+    {
+      "slug": "tournament/timbo-s-the-last-one-before-the-arcadian"
+    },
+    {
+      "slug": "tournament/plus-ultra-tournament-21"
+    },
+    {
+      "slug": "tournament/rivals-2-rookies-tournament-27"
+    },
+    {
+      "slug": "tournament/bowled-over-2"
+    },
+    {
+      "slug": "tournament/mythical-market-smash-30"
+    },
+    {
+      "slug": "tournament/smash-on-the-harbour-250-post-sunrise-trials-grind"
+    },
+    {
+      "slug": "tournament/mcmona-youth-tourney-3"
+    },
+    {
+      "slug": "tournament/tokyo-fights-2"
+    },
+    {
+      "slug": "tournament/level-152-vgm-y-rookiepower-presentan-sushi-de-delf-n-presencial-aniversario-1"
+    },
+    {
+      "slug": "tournament/new-smash-road-12"
+    },
+    {
+      "slug": "tournament/piramide-11"
+    },
+    {
+      "slug": "tournament/torneo-mario-kart-final-2025"
+    },
+    {
+      "slug": "tournament/yeli-s-mansion-4-mariooooo"
+    },
+    {
+      "slug": "tournament/nook-knockout-16"
+    },
+    {
+      "slug": "tournament/usm-esports-monthly-nov"
+    },
+    {
+      "slug": "tournament/iron-fist-league-15"
+    },
+    {
+      "slug": "tournament/tekken-rise-of-champions"
+    },
+    {
+      "slug": "tournament/clasificatoria-sf6-2026"
+    },
+    {
+      "slug": "tournament/impossible-dust-9"
+    },
+    {
+      "slug": "tournament/mass-mayhem-8"
+    },
+    {
+      "slug": "tournament/ultimate-gaming-weeklies-1"
+    },
+    {
+      "slug": "tournament/recharged-x-253-melee-forever"
+    },
+    {
+      "slug": "tournament/bar-room-blitz-6-100-singles-50-doubles-pot-bonus"
+    },
+    {
+      "slug": "tournament/beco-do-bermud-o-6"
+    },
+    {
+      "slug": "tournament/heading-for-tomorrow"
+    },
+    {
+      "slug": "tournament/name-pending-102"
+    },
+    {
+      "slug": "tournament/cubo-do-celio-4"
+    },
+    {
+      "slug": "tournament/torneo-newcomer-noviembre-23"
+    },
+    {
+      "slug": "tournament/gameshotz-league-6"
+    },
+    {
+      "slug": "tournament/smash-alianza-pre-final"
+    },
+    {
+      "slug": "tournament/the-smash-unicorn-10"
+    },
+    {
+      "slug": "tournament/kutztown-university-monthly-2-kum-again"
+    },
+    {
+      "slug": "tournament/amateur-zone-6"
+    },
+    {
+      "slug": "tournament/arkade-smash-weekly-259"
+    },
+    {
+      "slug": "tournament/rva-sm-sh-198"
+    },
+    {
+      "slug": "tournament/cierzone-42"
+    },
+    {
+      "slug": "tournament/rivals-rising-09-all-random-2"
+    },
+    {
+      "slug": "tournament/flaming-3"
+    },
+    {
+      "slug": "tournament/ovo-torneo-monterrey"
+    },
+    {
+      "slug": "tournament/funday-sunday-ep-51"
+    },
+    {
+      "slug": "tournament/concordia-factory-8"
+    },
+    {
+      "slug": "tournament/ingage-crucible-series-super-smash-bros-ultimate"
+    },
+    {
+      "slug": "tournament/hurry-up-12"
+    },
+    {
+      "slug": "tournament/iron-fist-vi-presented-by-fightbox"
+    },
+    {
+      "slug": "tournament/lb-cup-1"
+    },
+    {
+      "slug": "tournament/tavern-brawl-32-stronger-braver-drunker-hearter"
+    },
+    {
+      "slug": "tournament/apasa-tournament-141"
+    },
+    {
+      "slug": "tournament/ducky-s-quickies-hanggang-sa-huli"
+    },
+    {
+      "slug": "tournament/torneo-kplay-2"
+    },
+    {
+      "slug": "tournament/session-se-227"
+    },
+    {
+      "slug": "tournament/low-tier-s-way"
+    },
+    {
+      "slug": "tournament/noobs-chance-ssbu-16"
+    },
+    {
+      "slug": "tournament/sk-vde-smash-21"
+    },
+    {
+      "slug": "tournament/sonntagsplausch-90"
+    },
+    {
+      "slug": "tournament/soft-landing-smash-124-5"
+    },
+    {
+      "slug": "tournament/tournoi-au-caf-le-tourangeau"
+    },
+    {
+      "slug": "tournament/smash-after-leaning-over-18"
+    },
+    {
+      "slug": "tournament/fighters-dojo-world-warrior-2025-asia-south-regional-final"
+    },
+    {
+      "slug": "tournament/roll-for-grind-gold-storm"
+    },
+    {
+      "slug": "tournament/tekken-8-monthly-basel-04"
+    },
+    {
+      "slug": "tournament/dnkappa-tournoi-4"
+    },
+    {
+      "slug": "tournament/heihachi-s-sons"
+    },
+    {
+      "slug": "tournament/nfc-59-sf6-t8-2xko-gg-st-ki-sailor-moon-s-the-bridge-hotel"
+    },
+    {
+      "slug": "tournament/shieldbreakers-stockholm-weekly-127"
+    },
+    {
+      "slug": "tournament/house-of-smash-172-melee-rrr-crews"
+    },
+    {
+      "slug": "tournament/wasteman-weeklies-532"
+    },
+    {
+      "slug": "tournament/critical-hit-18"
+    },
+    {
+      "slug": "tournament/le-celestial"
+    },
+    {
+      "slug": "tournament/mmbn-osnyc-11-23-25"
+    },
+    {
+      "slug": "tournament/fgc-oulu-weekly-76"
+    },
+    {
+      "slug": "tournament/the-melting-pot-17"
+    },
+    {
+      "slug": "tournament/starlight-colosseum-38"
+    },
+    {
+      "slug": "tournament/crimescene-35"
+    },
+    {
+      "slug": "tournament/smash-ntnu-gl-shaugen-231"
+    },
+    {
+      "slug": "tournament/jindama-smash-series-3"
+    },
+    {
+      "slug": "tournament/granblue-fantasy-versus-rising-silver-rank-europe-starfall"
+    },
+    {
+      "slug": "tournament/dex-annusu-11-pigad-custu"
+    },
+    {
+      "slug": "tournament/haki-club-tournament-2"
+    },
+    {
+      "slug": "tournament/lol300-aniversario-2"
+    },
+    {
+      "slug": "tournament/astra-nova-monthly-7"
+    },
+    {
+      "slug": "tournament/winds-of-piracy-11"
+    },
+    {
+      "slug": "tournament/cross-ouest-11"
+    },
+    {
+      "slug": "tournament/superdrykai-online"
+    },
+    {
+      "slug": "tournament/murcia-se-remanga-sal-n-del-manga-xvii"
+    },
+    {
+      "slug": "tournament/lxg-115"
+    },
+    {
+      "slug": "tournament/la-suite-7"
+    },
+    {
+      "slug": "tournament/beginner-beatdown-234"
+    },
+    {
+      "slug": "tournament/9-changos-en-un-set-up"
+    },
+    {
+      "slug": "tournament/pollo-castle-1"
+    },
+    {
+      "slug": "tournament/maverick-smash-32-sunday-edition-11pm"
+    },
+    {
+      "slug": "tournament/ikaris-funny-fest"
+    },
+    {
+      "slug": "tournament/esports-4-rgp-shenzhen"
+    },
+    {
+      "slug": "tournament/3-123"
+    },
+    {
+      "slug": "tournament/sweet-sour-spot-delicious-last-course"
+    },
+    {
+      "slug": "tournament/blu-prnt-56"
+    },
+    {
+      "slug": "tournament/root-weekly-11-22-25"
+    },
+    {
+      "slug": "tournament/midnight-mashers-221"
+    },
+    {
+      "slug": "tournament/tpc-monthly-tournament-part-04-mini"
+    },
+    {
+      "slug": "tournament/templee-31"
+    },
+    {
+      "slug": "tournament/sunday-games-series-month-13-week-4"
+    },
+    {
+      "slug": "tournament/teelee-tekken-kumite-volume-2"
+    },
+    {
+      "slug": "tournament/manoa-monthlies-95-online"
+    },
+    {
+      "slug": "tournament/late-night-wifi-205"
+    },
+    {
+      "slug": "tournament/pre-torneo-premier-smash-league"
+    },
+    {
+      "slug": "tournament/fafo-75"
+    },
+    {
+      "slug": "tournament/golden-gauntlet-v5-1"
+    },
+    {
+      "slug": "tournament/hollands-november-22"
+    },
+    {
+      "slug": "tournament/de-la-calle-world-warrior-2025-sa-east-final"
+    },
+    {
+      "slug": "tournament/swag-showdown-80"
+    },
+    {
+      "slug": "tournament/2xko-season-zero-day-2-tourney-the-hot-spot-gaming-cafe"
+    },
+    {
+      "slug": "tournament/yakikagen-kongari"
+    },
+    {
+      "slug": "tournament/c2gs-fall-2025-epic-4"
+    },
+    {
+      "slug": "tournament/for-all-the-marbles-177"
+    },
+    {
+      "slug": "tournament/jericho-biola-32"
+    },
+    {
+      "slug": "tournament/battle-for-brazil-45-not-locked-to-brazil"
+    },
+    {
+      "slug": "tournament/super-smash-saturdays-4-1"
+    },
+    {
+      "slug": "tournament/snappa"
+    },
+    {
+      "slug": "tournament/codename-blacksite-13"
+    },
+    {
+      "slug": "tournament/irage-invitational-2"
+    },
+    {
+      "slug": "tournament/clash-at-the-crossroads-7-1"
+    },
+    {
+      "slug": "tournament/change-the-game-53-last-hurrah"
+    },
+    {
+      "slug": "tournament/harveitational-1"
+    },
+    {
+      "slug": "tournament/settle-it-in-deemo-6"
+    },
+    {
+      "slug": "tournament/lethal-tempo-6-a-league-of-legends-lan-online-gaming-event"
+    },
+    {
+      "slug": "tournament/saucy-saturday-83-sf6"
+    },
+    {
+      "slug": "tournament/knockout-series-november-late-edition-2025-monthly"
+    },
+    {
+      "slug": "tournament/retroverse-x-retrocorp-gun-game-bo2"
+    }
+  ]
+}
