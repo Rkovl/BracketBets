@@ -13,7 +13,6 @@ fetch("../../data/data.json")
     eventName = data.tournament.eventName;
 
     playersArray = data.entrants;
-    console.log(playersArray);
     dataLoaded();
     
 });
@@ -56,16 +55,10 @@ const dataLoaded = () => {
         inputGrid[1].innerHTML += innerHTMLString;
       }
     }
-
-    // let inputContainers = document.getElementsByClassName("inputContainer");
     playersArray.forEach(player => {
         playerList.innerHTML += `<button onclick="selectPlayer('${player.name}')" class="playerButton">${player.name}</button>`
-        // inputContainers.forEach(container => {
-        //   container.innerHTML += `<button>${player.name}</button>`
-        // })
         playerDictionary[player.name] = player.standing.placement;
     });
-    
     
 }
 
@@ -127,14 +120,7 @@ $(document).on('input', '#searchInput', event => {
       playerList.innerHTML += `<button onclick="selectPlayer('${player.name}')" class="playerButton">${player.name}</button>`;
     }
   });
-})
-// .on('mouseover', '.placementSearch', event => {
-//   positionSearchBox($(event.target));
-//   $("#playerList").slideDown();
-// })
-// .on('mouseleave', '#playerList', event => {
-//   $("#playerList").slideUp();
-// });
+});
 
 
 $("#submitButton").click(() => {
