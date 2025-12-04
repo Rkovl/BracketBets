@@ -153,6 +153,8 @@ nav{
   font-family: "Diskoteque";
   font-size: 2em;
   font-weight: 100;
+  transition: all 0.5s ease;
+  
 }
 
 nav a{
@@ -350,14 +352,15 @@ nav a:hover:not(#navLogo){
 }
 
 #submitButton{
-  height: 4em;
-  min-width: 6em;
+  /* height: 4em; */
+  /* min-width: 6em; */
   padding: 10px 20px;
   font-size: 1.5em;
   background-color: gold;
   border: none;
   border-radius: 20px;
   transition: all 0.4s ease;
+  font-weight: bold;
 }
 
 .placementSearch{
@@ -368,11 +371,11 @@ nav a:hover:not(#navLogo){
 }
 
 #pointsTitle{
-  font-size: 3em;
+  font-size: 4em;
   font-weight: bold;
 }
 
 #bigPoints{
-  font-size: 5em;
+  font-size: 6em;
   font-weight: bold;
 }

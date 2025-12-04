@@ -47,7 +47,7 @@ const dataLoaded = () => {
       let innerHTMLString = "";
       innerHTMLString += `<div class="inputContainer col-12 col-md-6">
       <h3 class="fw-semibold">${namingScheme[i]}</h3>
-      <button id="buttonPlace${i+1}" class="placementSearch" onclick="openOverlay(event)" placeholder="Search player name...">Search player name...</button>
+      <button id="buttonPlace${i+1}" class="placementSearch btn btn-light " onclick="openOverlay(event)" placeholder="Search player name...">Search player name...</button>
       </div>`;
       if (i<4) { 
         inputGrid[0].innerHTML += innerHTMLString;
@@ -202,8 +202,7 @@ function setCookie(name, value) {
 
 function updatePointsDisplay() {
   const points = getCookie("tournamentPoints") || 0;
-  document.getElementById("pointsDisplay").innerText = `Points: ${points}`;
-}
+  $('.pointsValue').text(points);}
 
 function getCookie(name) {
   const value = `; ${document.cookie}`;
@@ -212,3 +211,7 @@ function getCookie(name) {
 }
 
 updatePointsDisplay();
+
+function didDaily(){
+  setCookie("didDaily", "true");
+}
