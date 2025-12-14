@@ -234,6 +234,21 @@ async function checkNewDay(file) {
     }
 }
 
+/**
+ * Method created to encapsulate tournament generation logic for use outside of this class
+ * @returns {Promise<void>}
+ */
+async function tournamentLogic() {
+    let data;
+    let tournamentSlug;
+    do {
+        console.log("Fetching tournament slug...")
+        tournamentSlug = await getNewTournament();
+        data = await getEntrants(tournamentSlug);
+    } while (data.entrants.length !== 16);
+    await writeFile(OUTPUT_FILE, data);
+}
+
 // ------------------------------- MAIN METHOD ---------------------------
 
 /**
@@ -242,17 +257,17 @@ async function checkNewDay(file) {
  * @returns {Promise<void>}
  */
 async function main() {
-    let data;
-    let tournamentSlug;
     if(await checkNewDay(OUTPUT_FILE)) {
-        do {
-            console.log("Fetching tournament slug...")
-            tournamentSlug = await getNewTournament();
-            data = await getEntrants(tournamentSlug);
-        } while (data.entrants.length !== 16);
-        await writeFile(OUTPUT_FILE, data);
+        await tournamentLogic();
     }
     console.log("Up to date")
 }
 
 main();
+
+const entryFile = require.main ? path.basename(require.main.filename) : '';
+const allowedFileName = 'adminDash.js'
+
+if(entryFile === allowedFileName) {
+    tournamentLogic();
+}
