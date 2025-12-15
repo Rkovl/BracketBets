@@ -26,6 +26,7 @@
   --bgdarkgold: #42402c;
 }
 
+/* Fonts*/
 @font-face {
     font-family: 'Diskoteque';
     src: url('../public/fonts/Diskoteque.woff2') format('woff2');
@@ -41,11 +42,12 @@
   font-weight: normal;
 }
 @font-face{font-family:'Zeitung Pro Regular'; src:url('/fonts/webfonts/ZeitungProBeta.woff2');}
+
+/* General stuff */
 *{
   overscroll-behavior: none;
 }
 
-/* Page Layout */
 body{
   margin: 0;
   user-select: none;
@@ -73,29 +75,6 @@ body{
       transition: transform 0.1s ease-out;
 }
 
-.vbox{
-  display: flex;
-  flex-direction: column;
-}
-
-.hbox{
-  display: flex;
-}
-
-.vbox > *,
-.hbox > * {
-  flex: 1
-}
-
-.edgePadding{
-  flex: 0.3
-}
-
-section {
-  min-height: 100vh;
-  width: 100%;
-}
-
 #backroundVideo {
   position: absolute;
   top: 0;
@@ -121,6 +100,31 @@ section {
   background: rgba(114, 112, 7, 0.2);
 }
 
+/* Utility classes for flexbox and stuff */
+.vbox{
+  display: flex;
+  flex-direction: column;
+}
+
+.hbox{
+  display: flex;
+}
+
+.vbox > *,
+.hbox > * {
+  flex: 1
+}
+
+.edgePadding{
+  flex: 0.3
+}
+
+section {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Navigation*/
 nav{
   position: fixed;
   top: 0;
@@ -182,6 +186,7 @@ nav a:hover:not(#navLogo){
   color: gold;
 }
 
+/* Main title and tagline*/
 #mainTitle{
   text-align: center;
   font-family: "Diskoteque";
@@ -214,11 +219,7 @@ nav a:hover:not(#navLogo){
 
 }
 
-#tutorialSec{
-  min-height: 150vh;
-  background: linear-gradient(155deg, white 50%, gold 50%, gold 85%, white 85%);
-}
-
+/* Overlays */
 #overlay {
   position: fixed;
   top: 0; left: 0;
@@ -271,6 +272,7 @@ nav a:hover:not(#navLogo){
   position: relative;
 }
 
+/* Search input and player list */
 #searchInput {
   width: 100%;
   height: 25px;
@@ -294,6 +296,7 @@ nav a:hover:not(#navLogo){
   color: black;
 }
 
+/* Event display section */
 #eventDisplay{
   margin-top: 25px; 
   text-align: center;
@@ -329,6 +332,7 @@ nav a:hover:not(#navLogo){
   
 }
 
+/* Tournament body layout */
 #tournamentBody{
   gap: 20px;
   margin-top: 20px;
@@ -339,6 +343,7 @@ nav a:hover:not(#navLogo){
   
 }
 
+/* Submit button */
 #submitButton{
   padding: 10px 20px;
   font-size: 1.5em;
@@ -349,6 +354,7 @@ nav a:hover:not(#navLogo){
   font-weight: bold;
 }
 
+/* Placement search buttons */
 .placementSearch{
   cursor: pointer;
   text-align: center;
@@ -356,6 +362,7 @@ nav a:hover:not(#navLogo){
   height: 3em;
 }
 
+/* Admin Page Extras*/
 #pointsTitle{
   font-size: 4em;
   font-weight: bold;

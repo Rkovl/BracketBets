@@ -3,7 +3,7 @@ let eventName = null;
 let playersArray = [];
 let playerDictionary = {};
 
-
+//fectching data from JSON
 fetch("../../data/data.json")
 .then(response => response.json())
 .then(data =>{
@@ -13,14 +13,11 @@ fetch("../../data/data.json")
 
     playersArray = data.entrants;
 
-    dataLoaded();
     
 });
 
-const dataLoaded = () => {
 
-}
-
+// Overlay functionality
 let activePlacementButton = null;
 
 function openOverlay(event) {
@@ -45,6 +42,7 @@ function handleOverlayClick(event) {
   }
 }
 
+// Selecting a player from the Modal
 function selectPlayer(playerName) {
   if (activePlacementButton) {
     activePlacementButton.innerHTML = playerName;
@@ -69,6 +67,7 @@ function positionSearchBox(target) {
 
 }
 
+// Search functionality in Modal
 $(document).on('input', '#searchInput', event => {
   const searchTerm = event.target.value.toLowerCase();
   const playerList = document.getElementById("playerList");
@@ -80,7 +79,7 @@ $(document).on('input', '#searchInput', event => {
   });
 })
 
-
+// Points functionality and cookies
 $('#customAddBtn').on('click', () => {
     const customPoints = parseInt($('#customAdd').val());
     $('#customAdd').val('');
