@@ -98,18 +98,6 @@ function selectPlayer(playerName) {
   }
 }
 
-// function positionSearchBox(target) {
-//   const offset = target.offset();
-//   const height = target.outerHeight();
- 
-  
-//   $("#playerList").css({
-//     position: 'absolute',
-//     top: offset.top + height + 'px',
-//     left: offset.left + 'px'
-//   });
-
-// }
 
 $(document).on('input', '#searchInput', event => {
   const searchTerm = event.target.value.toLowerCase();
@@ -125,7 +113,6 @@ $(document).on('input', '#searchInput', event => {
 
 $("#submitButton").click(() => {
   let points = 0;
-  // console.log($(".placementSearch"));
   for (let i = 0; i < $(".placementSearch").length; i++) {
     let player = $(".placementSearch").eq(i);
     let playerName = player.text();
@@ -174,7 +161,7 @@ $("#submitButton").click(() => {
     }
   }
   savePoints(points);
-  $("#currentWinnings").text(`${points}`);
+  $("#currentWinnings").text(`Your Points Today: ${points}`);
   $(".dailyOverlay").css("display", "flex");
   didDaily();
   $('#submitButton').prop('disabled', true);

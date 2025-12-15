@@ -1,5 +1,3 @@
-const { tournamentLogic } = require('./getData.js');
-
 let tournamentName = null;
 let eventName = null;
 let playersArray = [];
@@ -14,12 +12,10 @@ fetch("../../data/data.json")
     eventName = data.tournament.eventName;
 
     playersArray = data.entrants;
-    console.log(playersArray);
+
     dataLoaded();
     
 });
-
-
 
 const dataLoaded = () => {
 
@@ -83,13 +79,7 @@ $(document).on('input', '#searchInput', event => {
     }
   });
 })
-// .on('mouseover', '.placementSearch', event => {
-//   positionSearchBox($(event.target));
-//   $("#playerList").slideDown();
-// })
-// .on('mouseleave', '#playerList', event => {
-//   $("#playerList").slideUp();
-// });
+
 
 $('#customAddBtn').on('click', () => {
     const customPoints = parseInt($('#customAdd').val());
@@ -127,10 +117,6 @@ function getCookie(name) {
 }
 
 updatePointsDisplay();
-
-function getTournament() {
-    tournamentLogic();
-}
 
 function resetDaily(){
     setCookie("didDaily", "");
