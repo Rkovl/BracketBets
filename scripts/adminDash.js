@@ -1,3 +1,5 @@
+const { tournamentLogic } = require('./getData.js');
+
 let tournamentName = null;
 let eventName = null;
 let playersArray = [];
@@ -125,6 +127,10 @@ function getCookie(name) {
 }
 
 updatePointsDisplay();
+
+function getTournament() {
+    tournamentLogic();
+}
 
 function resetDaily(){
     setCookie("didDaily", "");

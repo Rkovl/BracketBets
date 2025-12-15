@@ -1,123 +1,123 @@
 {
-  "dateRetrieved": "12/3/2025",
+  "dateRetrieved": "12/14/2025",
   "tournament": {
-    "tournamentName": "Lag Strive League S3 - Fecha 4 (LCQ)",
-    "tournamentId": 836769,
-    "endAt": 1764466200,
-    "eventId": 1474669,
-    "eventName": "Torneo Clasificatorio / LCQ"
+    "tournamentName": "MINISH X-7",
+    "tournamentId": 860405,
+    "endAt": 1765584000,
+    "eventId": 1520494,
+    "eventName": "Ultimate Singles"
   },
   "entrants": [
     {
-      "id": 21993167,
-      "name": "WG | Whisp",
+      "id": 22107497,
+      "name": "Vivi/Pazuzu",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 22107416,
+      "name": "ADC | Crapaucalypse",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 22106934,
+      "name": "ADC | Aspin",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 22106731,
+      "name": "pouaçon",
+      "standing": {
+        "placement": 13
+      }
+    },
+    {
+      "id": 22106634,
+      "name": "BrinyPilot",
       "standing": {
         "placement": 5
       }
     },
     {
-      "id": 21986689,
-      "name": "INK | linkealo",
-      "standing": {
-        "placement": 4
-      }
-    },
-    {
-      "id": 21994542,
-      "name": "GRP | ALT8 | Hamsterdie",
-      "standing": {
-        "placement": 7
-      }
-    },
-    {
-      "id": 21992742,
-      "name": "INK | smol",
-      "standing": {
-        "placement": 2
-      }
-    },
-    {
-      "id": 21981712,
-      "name": "BBC | BooShy",
-      "standing": {
-        "placement": 1
-      }
-    },
-    {
-      "id": 21979320,
-      "name": "Darkii",
+      "id": 22103055,
+      "name": "ADC / ARK | Cibowg",
       "standing": {
         "placement": 5
       }
     },
     {
-      "id": 21988215,
-      "name": "ALT8 | Kyrura",
-      "standing": {
-        "placement": 9
-      }
-    },
-    {
-      "id": 21972445,
-      "name": "ZLG | Jubilado Armado",
-      "standing": {
-        "placement": 7
-      }
-    },
-    {
-      "id": 21961135,
-      "name": "IW | chupamafabla",
+      "id": 22103032,
+      "name": "RS | Kazzers",
       "standing": {
         "placement": 3
       }
     },
     {
-      "id": 21993183,
-      "name": "VAL | Goldyr",
-      "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21993165,
-      "name": "behoimi",
+      "id": 22102798,
+      "name": "ADC | Grannest",
       "standing": {
         "placement": 9
       }
     },
     {
-      "id": 21994948,
-      "name": "Reisakuma",
+      "id": 22101999,
+      "name": "ARK | Myst",
+      "standing": {
+        "placement": 7
+      }
+    },
+    {
+      "id": 22094268,
+      "name": "RS | lekib",
+      "standing": {
+        "placement": 4
+      }
+    },
+    {
+      "id": 22086372,
+      "name": "ADC | KilouKil",
       "standing": {
         "placement": 9
       }
     },
     {
-      "id": 21994836,
-      "name": "GGA | Order Kyo",
+      "id": 22083524,
+      "name": "SVB | S1L3nCe",
       "standing": {
-        "placement": 13
+        "placement": 7
       }
     },
     {
-      "id": 21964500,
-      "name": "TioBruno",
+      "id": 22082745,
+      "name": "BSK | Yoshisaure",
+      "standing": {
+        "placement": 1
+      }
+    },
+    {
+      "id": 22082298,
+      "name": "BSK | RS | PhapVo",
+      "standing": {
+        "placement": 2
+      }
+    },
+    {
+      "id": 22081375,
+      "name": "ARK | Samnexoras",
       "standing": {
         "placement": 9
       }
     },
     {
-      "id": 21989636,
-      "name": "X7 | Remy",
+      "id": 22080409,
+      "name": "SVB | SHYvyy",
       "standing": {
-        "placement": 13
-      }
-    },
-    {
-      "id": 21981884,
-      "name": "GGA | Draxzorg",
-      "standing": {
-        "placement": 13
+        "placement": 9
       }
     }
   ]

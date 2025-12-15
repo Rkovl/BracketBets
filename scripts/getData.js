@@ -1,6 +1,7 @@
 // ------------------------------- IMPORTS -------------------------------
 const fs = require('fs');
 const cd = require("./customDate.js");
+const {basename} = require("node:path");
 
 // ------------------------------- CONSTANT VARIABLES --------------------
 const API_URL = "https://api.start.gg/gql/alpha";
@@ -265,7 +266,7 @@ async function main() {
 
 main();
 
-const entryFile = require.main ? path.basename(require.main.filename) : '';
+const entryFile = require.main ? basename(require.main.filename) : '';
 const allowedFileName = 'adminDash.js'
 
 if(entryFile === allowedFileName) {
